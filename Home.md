@@ -24,4 +24,18 @@
 
 [Gradle](https://github.com/hncgc/pccbAndroidApp/wiki/Gradle)  
 
-[VPN镜像服务器资源](https://github.com/hncgc/pccbAndroidApp/wiki/VPN%E9%95%9C%E5%83%8F%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%B5%84%E6%BA%90)
+[VPN镜像服务器资源](https://github.com/hncgc/pccbAndroidApp/wiki/VPN%E9%95%9C%E5%83%8F%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%B5%84%E6%BA%90)  
+
+[Android 动画](https://github.com/hncgc/pccbAndroidApp/wiki/Android-%E5%8A%A8%E7%94%BB)
+
+
+
+
+
+
+
+
+
+
+
+
