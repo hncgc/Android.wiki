@@ -34,7 +34,7 @@
 
 [GreenDao3.0](https://github.com/hncgc/pccbAndroidApp/wiki/GreenDao3.0)  
 
-
+[Android-Studio-3](https://github.com/hncgc/pccbAndroidApp/wiki/Android-Studio-3)
 
 
 
