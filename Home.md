@@ -28,7 +28,7 @@
 
 [Android 动画](https://github.com/hncgc/pccbAndroidApp/wiki/Android-%E5%8A%A8%E7%94%BB)
 
-
+[安卓专栏](https://github.com/hncgc/pccbAndroidApp/wiki/%E5%AE%89%E5%8D%93%E4%B8%93%E6%A0%8F)  
 
 
 
