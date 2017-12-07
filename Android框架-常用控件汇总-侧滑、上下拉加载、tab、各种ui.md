@@ -1,21 +1,22 @@
 Android框架+常用控件汇总-侧滑、上下拉加载、tab、各种ui
 ---------------------------------------------------
-http://www.apkbus.com/thread-585366-1-1.html
-国人写的Android开发框架 AndBase
-http://blog.csdn.net/oguohui12/article/details/48895407
-Android开发用过的十大框架
-https://www.cnblogs.com/ldq2016/p/6255770.html
+Android框架+常用控件汇总-侧滑、上下拉加载、tab、各种ui  
+http://www.apkbus.com/thread-585366-1-1.html  
+国人写的Android开发框架 AndBase  
+http://blog.csdn.net/oguohui12/article/details/48895407  
+Android开发用过的十大框架  
+https://www.cnblogs.com/ldq2016/p/6255770.html  
 
-你一定会用到的RxJava常用操作符 
-http://www.apkbus.com/blog-873055-76488.html
+你一定会用到的RxJava常用操作符  
+http://www.apkbus.com/blog-873055-76488.html  
 
-[83→100]Android好用的日历控件——MaterialCalendarView
-http://www.jianshu.com/p/8396a4d39c01
-https://github.com/prolificinteractive/material-calendarview
+[83→100]Android好用的日历控件——MaterialCalendarView  
+http://www.jianshu.com/p/8396a4d39c01  
+https://github.com/prolificinteractive/material-calendarview  
 
-Material Calendar View 开源项目学习（一）- 总览
-http://www.jianshu.com/p/365f00b04256
-Material Calendar View 开源项目学习（二）- 日历的视图
-http://www.jianshu.com/p/a1ce6330df1b
-Material Calendar View 开源项目学习（三）- 日期的相关算法
-http://www.jianshu.com/p/ec6234c22722
+Material Calendar View 开源项目学习（一）- 总览  
+http://www.jianshu.com/p/365f00b04256  
+Material Calendar View 开源项目学习（二）- 日历的视图  
+http://www.jianshu.com/p/a1ce6330df1b  
+Material Calendar View 开源项目学习（三）- 日期的相关算法  
+http://www.jianshu.com/p/ec6234c22722  
