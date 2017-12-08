@@ -18,7 +18,6 @@ android.support.v7.widget.Toolbar
         app:title="标题"
         app:titleTextColor="#fff"/> //子标题颜色
 
-
 [Android ToolBar 使用完全解析](http://www.jianshu.com/p/ae0013a4f71a)  
 创建了android.support.v7.widget.Toolbar，同时我们在内部放了一个TextView，这是与ActionBar最大的不同，因为ToolBar实际上是一个ViewGroup，支持在其内部放入子View。
 
