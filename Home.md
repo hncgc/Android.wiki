@@ -42,3 +42,4 @@
 
 [百度地图开发资源](https://github.com/hncgc/pccbAndroidApp/wiki/%E7%99%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE%E5%BC%80%E5%8F%91%E8%B5%84%E6%BA%90)
 
+[Android 的图案密码](https://github.com/hncgc/pccbAndroidApp/wiki/Android-%E7%9A%84%E5%9B%BE%E6%A1%88%E5%AF%86%E7%A0%81)
