@@ -24,17 +24,14 @@ Kotlin
 [Kotlin Primer·第五章·函数与闭包](https://kymjs.com/code/2017/04/09/01/)   
 [Kotlin Primer·第六章·集合泛型与操作符](https://kymjs.com/code/2017/06/06/01/)   
 
-
-Kotlin专题
----
-
+### Kotlin专题
 [谷歌宣布 Kotlin 成安卓开发一级语言，我们如何来学习它](https://juejin.im/entry/591cffb82f301e006bd9407a)   
 [Kotlin是什么](http://blog.csdn.net/abc6368765/article/details/72494075)   
 [Kotlin（一）-->Android Studio配置Kotlin开发环境](http://blog.csdn.net/qq_23547831/article/details/52857346)
 [使用Kotlin开发Android应用](http://blog.csdn.net/cuiran/article/details/50681473)   
 [Kotlin如何成为我们Android开发的主要语言](http://www.infoq.com/cn/articles/how-kotlin-become-our-android-develop-language)   
-Kotlin相关网址
----
+
+### Kotlin相关网址
 Kotlin官网:http://kotlinlang.org
 官网文档：
 http://kotlinlang.org/docs/reference/android-overview.html
