@@ -64,3 +64,8 @@
 
 [Android 热修复](https://github.com/hncgc/pccbAndroidApp/wiki/Android-%E7%83%AD%E4%BF%AE%E5%A4%8D)
 
+[沉浸式状态栏](https://github.com/hncgc/pccbAndroidApp/wiki/%E6%B2%89%E6%B5%B8%E5%BC%8F%E7%8A%B6%E6%80%81%E6%A0%8F) 
+
+
+
+  
