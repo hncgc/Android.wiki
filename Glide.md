@@ -24,3 +24,8 @@ Glide 知识梳理(5) - 自定义GlideModule
 http://www.jianshu.com/p/156b8b742155  
 
 http://hot.guanaitong.com/index.html  
+
+[Glide v4 介绍](http://www.apkbus.com/blog-873055-75797.html)  
+Glide 支持拉取，解码和展示视频快照，图片，和GIF动画
+
+[Glide v4 使用教程与详细文档](http://www.apkbus.com/blog-873055-75813.html)
