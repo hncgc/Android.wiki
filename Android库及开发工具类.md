@@ -1,0 +1,35 @@
+Android库及开发工具类
+---
+CommonUtilLibrary
+[快速开发工具类收集，史上最全的开发工具类](https://github.com/AbrahamCaiJin/CommonUtilLibrary)
+
+
+[lib常用工作空间](https://github.com/yline/as_lib_sdk)  
+https://github.com/yline/as_lib_sdk/tree/master/_LibSDK/LibSDK/src/main/java/com/yline/utils  
+https://github.com/yline/as_lib_sdk.git  
+$ git clone https://github.com/yline/as_lib_sdk.git  
+
+LibSDK 是一个Android开发基类库，提供一些基础功能；主要功能分为：  
+* 常用工具类包  
+* AppUtil 获取程序名称、版本信息  
+* FileSizeUtil 获取文件、文件夹大小  
+* FileUtil 文件操作帮助类  
+* IOUtil IO流帮助类  
+* KeyBoardUtil 键盘帮助类  
+* LogUtil 打印日志类
+* PermissionUtil 权限帮助类  
+* SDCardUtil SDCard帮助类  
+* SPUtil SP读、存的帮助类  
+* TimeConvertUtil 时间转换类  
+* TimeStampUtil 时间戳、时间相互转换  
+* UIResizeUtil 对View设置成固定大小  
+* UIScreenUtil 单位转换、获取屏幕信息  
+
+[新鲜出炉的26个Android库，你关注了吗？](http://www.sohu.com/a/201764376_608959)
+
+[包含所有Android library的数据库](https://android-arsenal.com/)  
+
+[最佳library的列表](https://snowdream.github.io/awesome-android/)  
+
+[Android Studio 60个插件整理](http://www.apkbus.com/home.php?mod=space&uid=719059&do=blog&id=63008)  
+
