@@ -1,5 +1,28 @@
 Android ToolBar
 ---
+Android中Toolbar的使用
+http://blog.csdn.net/wsdssss/article/details/51276715
+android.support.v7.widget.Toolbar
+
+android之Toolbar使用详解
+http://blog.csdn.net/listeners_gao/article/details/52736008
+
+Android5.0之Toolbar详解
+http://blog.csdn.net/leonduhua/article/details/54604208
+基本属性设置
+
+<android.support.v7.widget.Toolbar
+    android:id="@+id/toolbar"
+    android:layout_width="match_parent"
+    android:layout_height="?attr/actionBarSize"
+    android:background="@color/colorPrimary"
+    app:navigationIcon="@mipmap/title_bar_back"//左侧图标
+    app:subtitle="子标题"
+    app:subtitleTextColor="#fff" //标题颜色
+    app:title="标题"
+    app:titleTextColor="#fff"/> //子标题颜色
+
+
 [Android ToolBar 使用完全解析](http://www.jianshu.com/p/ae0013a4f71a)  
 创建了android.support.v7.widget.Toolbar，同时我们在内部放了一个TextView，这是与ActionBar最大的不同，因为ToolBar实际上是一个ViewGroup，支持在其内部放入子View。
 
