@@ -48,5 +48,5 @@
 
 [SSL HTTPS连接](https://github.com/hncgc/pccbAndroidApp/wiki/SSL-HTTPS%E8%BF%9E%E6%8E%A5)  
 
-
+[EventBus](https://github.com/hncgc/pccbAndroidApp/wiki/EventBus)
 
