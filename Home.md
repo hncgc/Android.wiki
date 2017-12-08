@@ -54,7 +54,7 @@
 
 [国内顶尖团队的开源地址](https://github.com/hncgc/pccbAndroidApp/wiki/%E5%9B%BD%E5%86%85%E9%A1%B6%E5%B0%96%E5%9B%A2%E9%98%9F%E7%9A%84%E5%BC%80%E6%BA%90%E5%9C%B0%E5%9D%80)
 
-
+[输入过滤](https://github.com/hncgc/pccbAndroidApp/wiki/%E8%BE%93%E5%85%A5%E8%BF%87%E6%BB%A4)
 
 
   
