@@ -62,5 +62,5 @@
 
 [Android 权限管理](https://github.com/hncgc/pccbAndroidApp/wiki/%E6%9D%83%E9%99%90%E7%AE%A1%E7%90%86)
 
-
+[Android 热修复](https://github.com/hncgc/pccbAndroidApp/wiki/Android-%E7%83%AD%E4%BF%AE%E5%A4%8D)
 
