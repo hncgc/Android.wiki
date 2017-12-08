@@ -1,14 +1,10 @@
-[百度地图开发资源](https://github.com/hncgc/pccbAndroidApp/wiki/%E7%99%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE%E5%BC%80%E5%8F%91%E8%B5%84%E6%BA%90)
-
 [Git教程](https://github.com/hncgc/pccbAndroidApp/wiki/Git%E6%95%99%E7%A8%8B)
 
-[Android ToolBar](https://github.com/hncgc/pccbAndroidApp/wiki/Android-ToolBar)
+[Android-Studio-3](https://github.com/hncgc/pccbAndroidApp/wiki/Android-Studio-3)
 
-[Fragment](https://github.com/hncgc/pccbAndroidApp/wiki/Fragment)
+[Glide](https://github.com/hncgc/pccbAndroidApp/wiki/Glide)
 
-[下拉刷新上拉加载](https://github.com/hncgc/pccbAndroidApp/wiki/%E4%B8%8B%E6%8B%89%E5%88%B7%E6%96%B0%E4%B8%8A%E6%8B%89%E5%8A%A0%E8%BD%BD)
-
-[Rxjava2.x](https://github.com/hncgc/pccbAndroidApp/wiki/Rxjava2.x)
+[Gradle](https://github.com/hncgc/pccbAndroidApp/wiki/Gradle)  
 
 [JUnit教程](https://github.com/hncgc/pccbAndroidApp/wiki/JUnit%E6%95%99%E7%A8%8B)  
 
@@ -16,28 +12,33 @@
 
 [老罗Android](https://github.com/hncgc/pccbAndroidApp/wiki/%E8%80%81%E7%BD%97Android)  
 
-[Android框架+常用控件汇总-侧滑、上下拉加载、tab、各种ui](https://github.com/hncgc/pccbAndroidApp/wiki/Android%E6%A1%86%E6%9E%B6-%E5%B8%B8%E7%94%A8%E6%8E%A7%E4%BB%B6%E6%B1%87%E6%80%BB-%E4%BE%A7%E6%BB%91%E3%80%81%E4%B8%8A%E4%B8%8B%E6%8B%89%E5%8A%A0%E8%BD%BD%E3%80%81tab%E3%80%81%E5%90%84%E7%A7%8Dui)
-
 [Rxjava & Rxjava2](https://github.com/hncgc/pccbAndroidApp/wiki/Rxjava-&-Rxjava2)  
 
-[Glide](https://github.com/hncgc/pccbAndroidApp/wiki/Glide)
-
-[Gradle](https://github.com/hncgc/pccbAndroidApp/wiki/Gradle)  
+[Rxjava2.x](https://github.com/hncgc/pccbAndroidApp/wiki/Rxjava2.x)
 
 [VPN镜像服务器资源](https://github.com/hncgc/pccbAndroidApp/wiki/VPN%E9%95%9C%E5%83%8F%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%B5%84%E6%BA%90)  
 
-[Android 动画](https://github.com/hncgc/pccbAndroidApp/wiki/Android-%E5%8A%A8%E7%94%BB)
-
 [安卓专栏](https://github.com/hncgc/pccbAndroidApp/wiki/%E5%AE%89%E5%8D%93%E4%B8%93%E6%A0%8F)  
 
-[矢量图 & 动画](https://github.com/hncgc/pccbAndroidApp/wiki/%E7%9F%A2%E9%87%8F%E5%9B%BE-&-%E5%8A%A8%E7%94%BB)
-
 [GreenDao3.0](https://github.com/hncgc/pccbAndroidApp/wiki/GreenDao3.0)  
-
-[Android-Studio-3](https://github.com/hncgc/pccbAndroidApp/wiki/Android-Studio-3)
 
 [Butter-Knife](https://github.com/hncgc/pccbAndroidApp/wiki/Butter-Knife)  
 
 [二维码](https://github.com/hncgc/pccbAndroidApp/wiki/%E4%BA%8C%E7%BB%B4%E7%A0%81)
 
+[Android ToolBar](https://github.com/hncgc/pccbAndroidApp/wiki/Android-ToolBar)
+
+[底部菜单 & 部导航栏](https://github.com/hncgc/pccbAndroidApp/wiki/%E5%BA%95%E9%83%A8%E8%8F%9C%E5%8D%95-&-%E9%83%A8%E5%AF%BC%E8%88%AA%E6%A0%8F)  
+
+[Android框架+常用控件汇总-侧滑、上下拉加载、tab、各种ui](https://github.com/hncgc/pccbAndroidApp/wiki/Android%E6%A1%86%E6%9E%B6-%E5%B8%B8%E7%94%A8%E6%8E%A7%E4%BB%B6%E6%B1%87%E6%80%BB-%E4%BE%A7%E6%BB%91%E3%80%81%E4%B8%8A%E4%B8%8B%E6%8B%89%E5%8A%A0%E8%BD%BD%E3%80%81tab%E3%80%81%E5%90%84%E7%A7%8Dui)
+
+[下拉刷新上拉加载](https://github.com/hncgc/pccbAndroidApp/wiki/%E4%B8%8B%E6%8B%89%E5%88%B7%E6%96%B0%E4%B8%8A%E6%8B%89%E5%8A%A0%E8%BD%BD)
+
+[Fragment](https://github.com/hncgc/pccbAndroidApp/wiki/Fragment)
+
+[Android 动画](https://github.com/hncgc/pccbAndroidApp/wiki/Android-%E5%8A%A8%E7%94%BB)
+
+[矢量图 & 动画](https://github.com/hncgc/pccbAndroidApp/wiki/%E7%9F%A2%E9%87%8F%E5%9B%BE-&-%E5%8A%A8%E7%94%BB)
+
+[百度地图开发资源](https://github.com/hncgc/pccbAndroidApp/wiki/%E7%99%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE%E5%BC%80%E5%8F%91%E8%B5%84%E6%BA%90)
 
