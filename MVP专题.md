@@ -1,6 +1,8 @@
 MVP专题
 ---
 
+[MVP架构开发，一篇让你从看懂到会使用](http://www.apkbus.com/blog-865069-76595.html)  
+
 [一套完整的Android通用框架](http://mp.weixin.qq.com/s?__biz=MzI4MTQyNDg3Mg==&mid=2247483693&idx=1&sn=e2b39eecec435f6a135e52b60c17fb6d#rd)
 github地址: https://github.com/WuXiaolong/AndroidMVPSample
 
