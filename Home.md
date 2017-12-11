@@ -20,6 +20,8 @@
 
 [Retrofit-2.0](https://github.com/hncgc/pccbAndroidApp/wiki/Retrofit-2.0)  
 
+[Dagger2](https://github.com/hncgc/pccbAndroidApp/wiki/Dagger2)  
+
 [RxJava-RxAndroid-RxBus-Retrofit2-OkHttp3-Dagger2](https://github.com/hncgc/pccbAndroidApp/wiki/RxJava-RxAndroid-RxBus-Retrofit2-OkHttp3-Dagger2)  
 
 [MVP专题](https://github.com/hncgc/pccbAndroidApp/wiki/MVP%E4%B8%93%E9%A2%98)  
