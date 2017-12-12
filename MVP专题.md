@@ -48,8 +48,8 @@ https://github.com/xitu/gold-miner/blob/master/TODO/android-basic-project-archit
 
 [android MVP模式介绍与实战](http://www.apkbus.com/blog-705730-61194.html)  
 谷歌官网给了我们一个MVP模式实战的例子，它是一个类似记事本的app，源码地址在
-https://github.com/googlesamples/android-architecture
-demo源码地址：https://github.com/halibobo/AndroidMvpExample
+https://github.com/googlesamples/android-architecture  
+demo源码地址：https://github.com/halibobo/AndroidMvpExample  
 
 androidmvp	用例(展示Android端Mvp设计的demo)	https://github.com/antoniolg/androidmvp
 mosby	MVP(提供构建MVP项目能力)	https://github.com/sockeqwe/mosby
@@ -88,10 +88,10 @@ MVP+Retrofit+RxJava实践小结，一点经验之谈，希望您看完这篇文�
 
 推荐阅读
 ---
-1、[Android MVP 实例](http://wuxiaolong.me/2015/09/23/AndroidMVPSample/)  
-2、[Android Retrofit 2.0使用](http://wuxiaolong.me/2016/01/15/retrofit/)  
-3、[RxJava](http://wuxiaolong.me/2016/01/18/rxjava/)  
-4、[RxBus](http://wuxiaolong.me/2016/04/07/rxbus/)  
+* 1、[Android MVP 实例](http://wuxiaolong.me/2015/09/23/AndroidMVPSample/)  
+* 2、[Android Retrofit 2.0使用](http://wuxiaolong.me/2016/01/15/retrofit/)  
+* 3、[RxJava](http://wuxiaolong.me/2016/01/18/rxjava/)  
+* 4、[RxBus](http://wuxiaolong.me/2016/04/07/rxbus/)  
 
 [Android MVP 详解（上）](http://www.jianshu.com/p/9a6845b26856/)  
 [Android MVP 详解（下） 分模块](http://www.jianshu.com/p/0590f530c617)  
@@ -107,7 +107,8 @@ https://github.com/kaedea/Android-MVP-Pattern
 
 [如何更高效的使用MVP以及官方MVP架构解析](http://www.2cto.com/kf/201605/510402.html)  
 关于presenter一直持有Activity对象导致的内存泄漏问题
-只要用过mvp这个问题可能很多人都知道。写mvp的时候，presenter会持有view，如果presenter有后台异步的长时间的动作，比如网络请求，这时如果返回退出了Activity，后台异步的动作不会立即停止，这里就会有内存泄漏的隐患，所以会在presenter中加入一个销毁view的方法。现在就在之前的项目中做一下修改   
+只要用过mvp这个问题可能很多人都知道。写mvp的时候，presenter会持有view，如果presenter有后台异步的长时间的动作，比如网络请求，这时如果返回退出了Activity，后台异步的动作不会立即停止，这里就会有内存泄漏的隐患，所以会在presenter中加入一个销毁view的方法。现在就在之前的项目中做一下修改 
+  
     //presenter中添加mvpView 置为null的方法   
     public void onDestroy(){    
         mvpView = null;
