@@ -1,26 +1,15 @@
 RxJava2 实战系列文章
---------------------
-
-给初学者的RxJava2.0教程
-http://www.jianshu.com/u/c50b715ccaeb
-给初学者的RxJava2.0教程(一)
-http://www.jianshu.com/p/464fa025229e
-给初学者的RxJava2.0教程(二)
-http://www.jianshu.com/p/8818b98c44e2
-给初学者的RxJava2.0教程(三)
-http://www.jianshu.com/p/128e662906af
-给初学者的RxJava2.0教程(四)
-http://www.jianshu.com/p/bb58571cdb64
-给初学者的RxJava2.0教程(五)
-http://www.jianshu.com/p/0f2d6c2387c9
-给初学者的RxJava2.0教程(六)
-http://www.jianshu.com/p/e4c6d7989356
-给初学者的RxJava2.0教程(七)
-http://www.jianshu.com/p/9b1304435564
-给初学者的RxJava2.0教程(八)
-http://www.jianshu.com/p/a75ecf461e02
-给初学者的RxJava2.0教程(九)
-http://www.jianshu.com/p/36e0f7f43a51
+---
+[给初学者的RxJava2.0教程](http://www.jianshu.com/u/c50b715ccaeb)  
+[给初学者的RxJava2.0教程(一)](http://www.jianshu.com/p/464fa025229e)  
+[给初学者的RxJava2.0教程(二)](http://www.jianshu.com/p/8818b98c44e2)  
+[给初学者的RxJava2.0教程(三)](http://www.jianshu.com/p/128e662906af) 
+[给初学者的RxJava2.0教程(四)](http://www.jianshu.com/p/bb58571cdb64)  
+[给初学者的RxJava2.0教程(五)](http://www.jianshu.com/p/0f2d6c2387c9)  
+[给初学者的RxJava2.0教程(六)](http://www.jianshu.com/p/e4c6d7989356)  
+[给初学者的RxJava2.0教程(七)](http://www.jianshu.com/p/9b1304435564)  
+[给初学者的RxJava2.0教程(八)](http://www.jianshu.com/p/a75ecf461e02)  
+[给初学者的RxJava2.0教程(九)](http://www.jianshu.com/p/36e0f7f43a51)  
 
 RxJava2 实战知识梳理
 ---
@@ -57,14 +46,11 @@ https://github.com/kaushikgopal/RxJava-Android-Samples
 
 RxJava
 ------
-我所理解的RxJava——上手其实很简单（一）
-http://www.jianshu.com/p/5e93c9101dc5
+[我所理解的RxJava——上手其实很简单（一）](http://www.jianshu.com/p/5e93c9101dc5)  
 
-我所理解的RxJava——上手其实很简单（一）
-http://www.jianshu.com/p/5e93c9101dc5
+[RxJava 创建操作符 timer与interval](http://blog.csdn.net/axuanqq/article/details/50687490)  
 
-android官方侧滑菜单DrawerLayout详解
-http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2014/0925/1713.html
+[王学岗RxJava(十二)————————interval，timer，取消Observable](http://blog.csdn.net/qczg_wxg/article/details/53131146)  
 
 V - Layout：淘宝、天猫都在用的Android UI框架 完全解析
 https://juejin.im/post/5a0107816fb9a0452b48a205
@@ -76,7 +62,6 @@ http://www.jianshu.com/p/b339c2d2d500
 
 RxJava/RxAndroid 使用实例实践
 http://www.jianshu.com/p/031745744bfa
-
 
 [Learning RxJava(RxJava详解)](https://github.com/xinghongfei/Hello-RxJava)  
 https://github.com/xinghongfei/Hello-RxJava  
@@ -90,8 +75,7 @@ compile 'io.reactivex:rxandroid:1.0.1'
 
 http://blog.csdn.net/lzyzsd?viewmode=contents
 
-[深入浅出RxJava（一：基础篇）](http://blog.csdn.net/lzyzsd/article/details/41833541/)
-
+[深入浅出RxJava（一：基础篇）](http://blog.csdn.net/lzyzsd/article/details/41833541/)  
 [深入浅出RxJava(二：操作符)](http://blog.csdn.net/lzyzsd/article/details/44094895)  
 [深入浅出RxJava三--响应式的好处](http://blog.csdn.net/lzyzsd/article/details/44891933)  
 [深入浅出RxJava四-在Android中使用响应式编程](http://blog.csdn.net/lzyzsd/article/details/45033611)  
@@ -108,7 +92,6 @@ http://blog.csdn.net/lzyzsd?viewmode=contents
 [RxJava操作符（八）Aggregate ](http://blog.chinaunix.net/uid-20771867-id-5209862.html)  
 
 [Rx Android实战之项目重构详解](http://www.maiziedu.com/article/10771/)  
-
 
 [RxJava 混淆配置](http://blog.csdn.net/soslinken/article/details/51375036)  
 
