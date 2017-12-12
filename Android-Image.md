@@ -75,8 +75,6 @@ GifView是一个可以播放GIF图片的自定义view，并且提供了开始／
 GifImageView的特点是你可以针对每一帧进行操作，例如添加模糊效果等。  
 项目地址：https://github.com/felipecsl/GifImageView  
 
-android图片缓存框架
----
 Android四大图片缓存框架
 ---
 [Android四大图片缓存框架之-Picasso和Glide](http://blog.csdn.net/qq_21430549/article/details/49406575)  
@@ -158,6 +156,17 @@ https://github.com/nostra13/Android-Universal-Image-Loader
             .cacheOnDisc(true)                          // 设置下载的图片是否缓存在SD卡中  
             .displayer(new RoundedBitmapDisplayer(20))  // 设置成圆角图片  
             .build();                                   // 创建配置过得DisplayImageOption对象  
+
+
+Android图片加载框架Glide用法
+http://www.cnblogs.com/guilin-hu/p/5706916.html
+> 图片的缩放，centerCrop()和fitCenter()： 
+> 1)使用centerCrop是利用图片图填充ImageView设置的大小，如果ImageView的Height是match_parent则图片就会被拉伸填充
+> 
+> Glide.with(context).load(imageUrl).centerCrop().into(imageView);
+> 2)使用fitCenter即缩放图像让图像都测量出来等于或小于 ImageView 的边界范围,该图像将会完全显示，但可能不会填满整个ImageView。
+
+> Glide.with(context).load(imageUrl).fitCenter().into(imageView);
 
 内存泄露  
 ---
