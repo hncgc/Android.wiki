@@ -297,3 +297,10 @@ https://github.com/jczmdeveloper/XCRecyclerView
 [Android官方侧滑菜单DrawerLayout详解](http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2014/0925/1713.html)  
 
 
+[Android编辑信息界面，组合控件的封装](http://www.jianshu.com/p/cde81809c24a)  
+https://github.com/zhouxu88/ItemGroup
+
+[介绍几个工作开发中封装的好用的android自定义控件](http://www.cnblogs.com/Jaylong/p/3641027.html)  
+下载地址：http://www.eoeandroid.com/forum.php?mod=attachment&aid=MTIwMDM1fDM5NTYzZjQ3fDEzOTY0Mjc4NDF8NzU4MzI1fDMyODQyNw%3D%3D
+
+
