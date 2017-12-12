@@ -60,6 +60,8 @@
 
 [Android 的图案密码](https://github.com/hncgc/pccbAndroidApp/wiki/Android-%E7%9A%84%E5%9B%BE%E6%A1%88%E5%AF%86%E7%A0%81)
 
+[Android 选择城市](https://github.com/hncgc/pccbAndroidApp/wiki/Android-%E9%80%89%E6%8B%A9%E5%9F%8E%E5%B8%82)  
+
 [SSL HTTPS连接](https://github.com/hncgc/pccbAndroidApp/wiki/SSL-HTTPS%E8%BF%9E%E6%8E%A5)  
 
 [EventBus](https://github.com/hncgc/pccbAndroidApp/wiki/EventBus)
