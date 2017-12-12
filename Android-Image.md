@@ -136,6 +136,17 @@ DisplayOption参数的配置
     .cacheInMemory(true)
     .build();
 
+[Android 开源框架Universal-Image-Loader完全解析（一）--- 基本介绍及使用](http://blog.csdn.net/xiaanming/article/details/26810303/)  
+https://github.com/nostra13/Android-Universal-Image-Loader
+
+[Android 开源框架Universal-Image-Loader完全解析（二）--- 图片缓存策略详解](http://blog.csdn.net/xiaanming/article/details/27525741)  
+
+[Universal-Image-Loader（android图片缓存）](http://blog.csdn.net/liu1164316159/article/details/38728259)  
+
+[android universal-image-loader disk 缓存 存在本地什么位置](https://zhidao.baidu.com/question/1306133363278940059.html)  
+
+[Android 图片缓存处理](http://blog.csdn.net/weiyidemaomao/article/details/21237833)  
+
 [Android开源框架ImageLoader的完美例子](http://www.cnblogs.com/zgz345/p/3502315.html)  
 很完善的一个例子下载地址：http://download.csdn.net/detail/wwj_748/5975847  
         // 使用DisplayImageOptions.Builder()创建DisplayImageOptions  
