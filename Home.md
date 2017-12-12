@@ -54,6 +54,8 @@
 
 [Android控件与自定义控件](https://github.com/hncgc/pccbAndroidApp/wiki/Android%E6%8E%A7%E4%BB%B6%E4%B8%8E%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8E%A7%E4%BB%B6)  
 
+[Android 图表](https://github.com/hncgc/pccbAndroidApp/wiki/Android-%E5%9B%BE%E8%A1%A8)  
+
 [百度地图开发资源](https://github.com/hncgc/pccbAndroidApp/wiki/%E7%99%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE%E5%BC%80%E5%8F%91%E8%B5%84%E6%BA%90)
 
 [Android 的图案密码](https://github.com/hncgc/pccbAndroidApp/wiki/Android-%E7%9A%84%E5%9B%BE%E6%A1%88%E5%AF%86%E7%A0%81)
