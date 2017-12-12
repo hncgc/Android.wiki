@@ -193,3 +193,6 @@ UniversalImageLoader
 
 [UniversalImageLoader源码解读07-内存泄漏和bug](http://blog.csdn.net/mtaxot/article/details/51383991)  
 
+
+[android photoview 图片放大缩放功能 ImageView](http://blog.csdn.net/aaawqqq/article/details/43128111)  
+https://github.com/chrisbanes/PhotoView  
