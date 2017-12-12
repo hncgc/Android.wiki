@@ -1,12 +1,13 @@
 Material Design
 ---
-[模仿网易云音乐UI来完成一个基于Material Design +Rxjava + Retrofit + dagger2 + MVP构架的项目](https://github.com/laotan7237/EasyReader)  
+[Material Design 中文版](http://wiki.jikexueyuan.com/project/material-design/)  
 
 [Material Design 中文版](http://design.1sters.com/)  
 
-Android design support library
-Materail Design
-compile 'com.android.support:design:23.2.1'
+[模仿网易云音乐UI来完成一个基于Material Design +Rxjava + Retrofit + dagger2 + MVP构架的项目](https://github.com/laotan7237/EasyReader)   
+Android design support library 
+Materail Design 
+compile 'com.android.support:design:23.2.1' 
 
 [Material Design 入门（一）——TextInputLayout和TextInputEditText](http://blog.csdn.net/u012230055/article/details/52354111)  
 
@@ -24,3 +25,4 @@ https://github.com/xuyisheng/DesignSupportLibraryDemo
 [Android Design TextInputLayout 解析,带你深入TextInputLayout](http://blog.csdn.net/u011051627/article/details/48177095)  
 
 [如何使用Android Design中的TextInputLayout](http://www.jianshu.com/p/35080eb5a28f)
+
