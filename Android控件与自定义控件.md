@@ -303,4 +303,37 @@ https://github.com/zhouxu88/ItemGroup
 [介绍几个工作开发中封装的好用的android自定义控件](http://www.cnblogs.com/Jaylong/p/3641027.html)  
 下载地址：http://www.eoeandroid.com/forum.php?mod=attachment&aid=MTIwMDM1fDM5NTYzZjQ3fDEzOTY0Mjc4NDF8NzU4MzI1fDMyODQyNw%3D%3D
 
+DateTimePicker
+--------------
+日期选择部件(Google Agenda 的样式风格)
+项目地址：https://github.com/flavienlaurent/datetimepicker
+
+PickerView
+------------
+仿 iOS 的 PickerView 控件，有时间选择和选项选择并支持一二三级联动效果，TimePopupWindow 时间选择器，支持年月日时分，年月日，时分等格式；OptionsPopupWindow 选项选择器，支持一，二，三级选项选择，并且可以设置是否联动
+项目地址：https://github.com/saiwu-bigkoo/Android-PickerView
+
+提示框Dialog
+---
+#### material-dialogs
+[一个简单易用的material风格的dialog](项目地址：https://github.com/afollestad/material-dialogs)  
+
+#### sweet-alert-dialog
+这个项目最后维护时间是两年前，现在可能都没人维护了，但是实现的效果还是挺好的
+项目地址：[https://github.com/pedant/sweet-alert-dialog]](https://github.com/pedant/sweet-alert-dialog])
+
+指示器Indicator
+指示器用来提示用户当前操作到了哪一步。
+
+#### StepView
+提示操作步骤的巅峰之作，非常符合我的审美。
+项目地址：https://github.com/baoyachi/StepView
+
+#### stepper-indicator
+> 一个和StepView差不多效果的步骤指示器。
+项目地址：https://github.com/badoualy/stepper-indicator
+
+#### SpringIndicator
+> 一个切换使用了贝塞尔曲线的indicator，说实话作者给的示例图很丑，我不是很喜欢，但是我很喜欢贝塞尔曲线，所以这个也拿来放在这里，学习 用，实际使用我还是会使用上面两个。
+项目地址：https://github.com/chenupt/SpringIndicator
 
