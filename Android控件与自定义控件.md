@@ -319,21 +319,21 @@ PickerView
 [一个简单易用的material风格的dialog](项目地址：https://github.com/afollestad/material-dialogs)  
 
 #### sweet-alert-dialog
-这个项目最后维护时间是两年前，现在可能都没人维护了，但是实现的效果还是挺好的
+> 这个项目最后维护时间是两年前，现在可能都没人维护了，但是实现的效果还是挺好的  
 项目地址：[https://github.com/pedant/sweet-alert-dialog]](https://github.com/pedant/sweet-alert-dialog])
 
 指示器Indicator
-指示器用来提示用户当前操作到了哪一步。
+> 指示器用来提示用户当前操作到了哪一步。
 
 #### StepView
-提示操作步骤的巅峰之作，非常符合我的审美。
+> 提示操作步骤的巅峰之作，非常符合我的审美。  
 项目地址：https://github.com/baoyachi/StepView
 
 #### stepper-indicator
-> 一个和StepView差不多效果的步骤指示器。
+> 一个和StepView差不多效果的步骤指示器。  
 项目地址：https://github.com/badoualy/stepper-indicator
 
 #### SpringIndicator
-> 一个切换使用了贝塞尔曲线的indicator，说实话作者给的示例图很丑，我不是很喜欢，但是我很喜欢贝塞尔曲线，所以这个也拿来放在这里，学习 用，实际使用我还是会使用上面两个。
+> 一个切换使用了贝塞尔曲线的indicator，说实话作者给的示例图很丑，我不是很喜欢，但是我很喜欢贝塞尔曲线，所以这个也拿来放在这里，学习 用，实际使用我还是会使用上面两个。  
 项目地址：https://github.com/chenupt/SpringIndicator
 
