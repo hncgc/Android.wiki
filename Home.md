@@ -52,6 +52,8 @@
 
 [矢量图 & 动画](https://github.com/hncgc/pccbAndroidApp/wiki/%E7%9F%A2%E9%87%8F%E5%9B%BE-&-%E5%8A%A8%E7%94%BB)
 
+[Android-vector](https://github.com/hncgc/pccbAndroidApp/wiki/Android-vector)  
+
 [Android控件与自定义控件](https://github.com/hncgc/pccbAndroidApp/wiki/Android%E6%8E%A7%E4%BB%B6%E4%B8%8E%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8E%A7%E4%BB%B6)  
 
 [Android WebView](https://github.com/hncgc/pccbAndroidApp/wiki/WebView)  
