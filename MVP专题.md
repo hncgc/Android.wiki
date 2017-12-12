@@ -1,5 +1,7 @@
 MVP专题
 ---
+[详解Android中的MVP架构分解和实现,android mvp架构](http://www.apkbus.com/thread-588757-1-1.html)  
+登录 回调
 
 [MVP架构开发，一篇让你从看懂到会使用](http://www.apkbus.com/blog-865069-76595.html)  
 
@@ -80,17 +82,16 @@ MVP+Retrofit+RxJava实践小结，此Sample最初是Android MVP示例，后来�
 
 MVP+Retrofit+RxJava实践小结，一点经验之谈，希望您看完这篇文章，有所收获！
 
-# 详见博客
+详见博客
+---
 [Android MVP+Retrofit+RxJava实践小结](http://wuxiaolong.me/2016/06/12/mvpRetrofitRxjava/)
 
-# 推荐阅读
-1、[Android MVP 实例](http://wuxiaolong.me/2015/09/23/AndroidMVPSample/)
-
-2、[Android Retrofit 2.0使用](http://wuxiaolong.me/2016/01/15/retrofit/)
-
-3、[RxJava](http://wuxiaolong.me/2016/01/18/rxjava/)
-
-4、[RxBus](http://wuxiaolong.me/2016/04/07/rxbus/)
+推荐阅读
+---
+1、[Android MVP 实例](http://wuxiaolong.me/2015/09/23/AndroidMVPSample/)  
+2、[Android Retrofit 2.0使用](http://wuxiaolong.me/2016/01/15/retrofit/)  
+3、[RxJava](http://wuxiaolong.me/2016/01/18/rxjava/)  
+4、[RxBus](http://wuxiaolong.me/2016/04/07/rxbus/)  
 
 [Android MVP 详解（上）](http://www.jianshu.com/p/9a6845b26856/)  
 [Android MVP 详解（下） 分模块](http://www.jianshu.com/p/0590f530c617)  
@@ -105,22 +106,25 @@ https://github.com/VectorYi/MVPSample
 https://github.com/kaedea/Android-MVP-Pattern
 
 [如何更高效的使用MVP以及官方MVP架构解析](http://www.2cto.com/kf/201605/510402.html)  
-
 关于presenter一直持有Activity对象导致的内存泄漏问题
-只要用过mvp这个问题可能很多人都知道。写mvp的时候，presenter会持有view，如果presenter有后台异步的长时间的动作，比如网络请求，这时如果返回退出了Activity，后台异步的动作不会立即停止，这里就会有内存泄漏的隐患，所以会在presenter中加入一个销毁view的方法。现在就在之前的项目中做一下修改
+只要用过mvp这个问题可能很多人都知道。写mvp的时候，presenter会持有view，如果presenter有后台异步的长时间的动作，比如网络请求，这时如果返回退出了Activity，后台异步的动作不会立即停止，这里就会有内存泄漏的隐患，所以会在presenter中加入一个销毁view的方法。现在就在之前的项目中做一下修改   
+    //presenter中添加mvpView 置为null的方法   
+    public void onDestroy(){    
+        mvpView = null;
+    }
 
-//presenter中添加mvpView 置为null的方法
-public void onDestroy(){    
-    mvpView = null;
-}
+    //退出时销毁持有Activity
+    @Override
+    protected void onDestroy() {    
+       mvpPresenter.onDestroy();    
+        super.onDestroy();
+    }
 
-//退出时销毁持有Activity
-@Override
-protected void onDestroy() {    
-    mvpPresenter.onDestroy();    
-    super.onDestroy();
-}
-
+RxBus
+---
+[Android之RxBus详解](http://blog.csdn.net/caben_/article/details/52786184)
 
 [我们为什么要使用RecyclerView](http://www.apkbus.com/blog-705730-61699.html)  
+
+
 
