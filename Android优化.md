@@ -1,0 +1,30 @@
+Android优化
+---
+
+[Android的性能优化](http://www.jianshu.com/p/be05874965d4)  
+
+[Android APK瘦身经验总结](http://www.jianshu.com/p/bfe44ef18aca)  
+
+[android之as自动化删除无用资源为apk瘦身](http://blog.csdn.net/zhongwn/article/details/52769927)  
+
+[使用Android Studio的lint清除无用的资源文件](http://waychel.com/shi-yong-android-studiode-lintqing-chu-wu-yong-de-zi-yuan-wen-jian/)  
+
+[Android studio 之ANalyze 清理无用资源](http://blog.csdn.net/qulonglong110/article/details/51911261)  
+
+[如何获取Android唯一标识（唯一序列号）](http://blog.csdn.net/ljz2009y/article/details/22895297)  
+
+65K的问题
+---
+[彻底解决Android 应用方法数不能超过65K的问题](http://www.itnose.net/detail/6168594.html)  
+
+[Android开发方法数超过64k（65k）解决办法](http://www.jianshu.com/p/271668909cc6)  
+
+[Android Studio 运行出现 Multiple dex files define Landroid/support/annotation/AnimRes 解决方法](http://www.cnblogs.com/liulipeng/p/4345179.html)  
+
+流量  
+---
+自己开发的Android APP消耗流量过多，如何解决？
+http://bbs.csdn.net/topics/390790742
+
+安卓居然比苹果更费流量?轻松几招教你如何节省流量
+http://www.360doc.com/content/16/0404/22/11613470_547885459.shtml
