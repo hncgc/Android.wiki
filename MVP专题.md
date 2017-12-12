@@ -5,7 +5,7 @@ MVP专题
 
 [MVP架构开发，一篇让你从看懂到会使用](http://www.apkbus.com/blog-865069-76595.html)  
 
-[一套完整的Android通用框架](http://mp.weixin.qq.com/s?__biz=MzI4MTQyNDg3Mg==&mid=2247483693&idx=1&sn=e2b39eecec435f6a135e52b60c17fb6d#rd)
+[一套完整的Android通用框架](http://mp.weixin.qq.com/s?__biz=MzI4MTQyNDg3Mg==&mid=2247483693&idx=1&sn=e2b39eecec435f6a135e52b60c17fb6d#rd)  
 github地址: https://github.com/WuXiaolong/AndroidMVPSample
 
 [MVP 模式简单易懂的介绍方式](http://www.apkbus.com/blog-705730-61724.html)  
@@ -13,10 +13,10 @@ android-mvp-pattern https://github.com/kaedea/Android-MVP-Pattern
 
 ### Android MVP+Retrofit+RxJava实践小结
 
-[Android Studio插件之MVPHelper，一键生成MVP代码](http://androidwing.net/index.php/27)
+[Android Studio插件之MVPHelper，一键生成MVP代码](http://androidwing.net/index.php/27)  
 
 [EasyMvp项目-Rxjava+retrofit+okhttp+greendao 3.0](http://www.apkbus.com/thread-272112-1-1.html)  
-项目源码 https://github.com/DingMouRen/EasyMvp
+项目源码 https://github.com/DingMouRen/EasyMvp  
 
 [Android--带你一点点封装项目 MVP+BaseActivity+Retrofit+Dagger+RxJava（一）](http://www.cnblogs.com/wjtaigwh/p/6043829.html)  
 [Android--带你一点点封装项目 MVP+BaseActivity+Retrofit+Dagger+RxJava（二）](http://www.cnblogs.com/wjtaigwh/p/6047853.html)
