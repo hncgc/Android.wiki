@@ -9,6 +9,8 @@ Fragment
 6. [《Fragment详解之六——如何监听fragment中的回退事件与怎样保存fragment状态》](http://blog.csdn.net/harvic880925/article/details/45013501)
 
 
+[Fragments之间的交互](http://hukai.me/android-training-course-in-chinese/basics/fragments/communicating.html)  
+
 [切换Fragment时实现数据保持](http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2014/0313/1591.html)  
 public void switchContent(Fragment from, Fragment to) {
         if (mContent != to) {
