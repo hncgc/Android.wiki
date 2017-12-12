@@ -15,10 +15,8 @@ https://github.com/madongqiang2201/views
 [Android自定义带百分比的水平和圆形进度条](http://www.apkbus.com/blog-865196-75794.html)  
 代码已上传至 http://www.apkbus.com/thread-565022-1-1.html
 
-
 圆角矩形进度条，包含带图标和不带图标两种形式
 Android-RoundCornerProgressBar
-
 
 GridPasswordView
 ---
@@ -41,11 +39,21 @@ RichText
 
 [FlycoTabLayout UI(多种多样指示器效果)](https://github.com/H07000223/FlycoTabLayout)  
 
-7种形式的Android Dialog使用举例
-https://www.oschina.net/question/54100_32486
+[7种形式的Android Dialog使用举例](https://www.oschina.net/question/54100_32486)  
 
 android 围绕中心旋转动画
 https://my.oschina.net/janson2013/blog/118558
+
+
+#### DrawerLayout
+[android官方侧滑菜单DrawerLayout详解](http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2014/0925/1713.html)  
+
+[AppBar布局的使用方式](http://www.jianshu.com/p/4ce0f3419ca8)  
+
+[玩转AppBarLayout，更酷炫的顶部栏](http://www.jianshu.com/p/d159f0176576)  
+
+[CoordinatorLayout的使用如此简单](http://blog.csdn.net/huachao1001/article/details/51554608)  
+
 
 Android ConstraintLayout详解
 http://www.jianshu.com/p/a8b49ff64cd3
@@ -337,3 +345,19 @@ PickerView
 > 一个切换使用了贝塞尔曲线的indicator，说实话作者给的示例图很丑，我不是很喜欢，但是我很喜欢贝塞尔曲线，所以这个也拿来放在这里，学习 用，实际使用我还是会使用上面两个。  
 项目地址：https://github.com/chenupt/SpringIndicator
 
+
+Bubble-Notification
+一个模仿qq未读消息小红点拖动消失效果的控件。
+项目地址：https://github.com/dkmeteor/Bubble-Notification
+
+DraggableFlagView
+另一个模仿qq未读消息小红点拖动消失效果的控件。
+项目地址：https://github.com/wangjiegulu/DraggableFlagView
+
+BezierDemo
+又一个模仿qq未读消息小红点拖动消失效果的控件。
+项目地址：https://github.com/chenupt/BezierDemo
+
+轻量级底部导航栏
+http://www.apkbus.com/thread-463190-1-1.html
+源码地址 https://github.com/chaychan/BottomBarLayout
