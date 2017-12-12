@@ -26,3 +26,17 @@ https://github.com/xuyisheng/DesignSupportLibraryDemo
 
 [如何使用Android Design中的TextInputLayout](http://www.jianshu.com/p/35080eb5a28f)
 
+TabLayout
+---
+[android design library提供的TabLayout的用法](http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2015/0731/3247.html)  
+
+[Android开发之设置TabLayout下方下划线的宽度](http://blog.csdn.net/sheajin/article/details/59104205)  
+
+[Design库-TabLayout属性详解](http://www.jianshu.com/p/2b2bb6be83a8)  
+在清单文件中设置如下代码即可：
+android:theme="@style/Theme.AppCompat"
+
+[TabLayout用法详解及自定义样式](http://www.jb51.net/article/101912.htm)  
+
+[TabLayout高端用法（一）](http://www.jianshu.com/p/be1e8a1da639?nomobile=yes)  
+
