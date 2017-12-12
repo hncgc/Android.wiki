@@ -21,3 +21,34 @@ eclipse 迁移 Android Studio 证书问题
 >keytool -list -v -keystore 签名证书的路径
 >
 >Eclipse 生成的签名证书是.keystore结尾的，Android Studio 生成的签名证书是.jks结尾的，这一点要注意哦
+
+
+
+Android几种常见的多渠道(批量)打包方式介绍
+http://www.itnose.net/detail/6614021.html
+
+通过ant脚本，编译打包android工程
+http://blog.csdn.net/chenzhiqin20/article/details/8191889
+
+#下面这句是自动生成的
+sdk.dir=D:\\Program Files\\Android\\android-sdk
+#数字签名文件
+key.store=jingchen.keystore
+#别名alias
+key.alias=jingchen
+#数字签名的密码
+key.store.password=111111
+#alias的密码
+key.alias.password=111111
+#这里设置混淆代码，在当前项目的proguard-project.txt中编写混淆规则
+proguard.config=${sdk.dir}/tools/proguard/proguard-android.txt:proguard-project.txt
+
+[ProGuard代码混淆技术详解](http://www.cnblogs.com/cr330326/p/5534915.html)  
+
+Eclipse下Ant自动打包，混淆和签名
+http://www.aiuxian.com/article/p-1675466.html
+
+Eclipse下使用Ant多渠道批量打包
+http://www.aiuxian.com/article/p-1675467.html
+
+
