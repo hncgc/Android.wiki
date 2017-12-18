@@ -11,6 +11,8 @@ Android优化
 
 [Android studio 之ANalyze 清理无用资源](http://blog.csdn.net/qulonglong110/article/details/51911261)  
 
+[Android 性能优化：使用 Lint 优化代码、去除多余资源](http://blog.csdn.net/u011240877/article/details/54141714)  
+
 [如何获取Android唯一标识（唯一序列号）](http://blog.csdn.net/ljz2009y/article/details/22895297)  
 
 65K的问题
