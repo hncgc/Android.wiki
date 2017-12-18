@@ -4,6 +4,7 @@ Android优化
 [Android的性能优化](http://www.jianshu.com/p/be05874965d4)  
 
 [Android APK瘦身经验总结](http://www.jianshu.com/p/bfe44ef18aca)  
+AndResGuard: https://github.com/shwenzhang/AndResGuard
 
 [android之as自动化删除无用资源为apk瘦身](http://blog.csdn.net/zhongwn/article/details/52769927)  
 
