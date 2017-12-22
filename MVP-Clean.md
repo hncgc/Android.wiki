@@ -1,6 +1,6 @@
 Clean
 ===
-[The Clean Architecture] (https://8thlight.com/blog/uncle-bob/2012/08/13/the-clean-architecture.html)  
+[The Clean Architecture](https://8thlight.com/blog/uncle-bob/2012/08/13/the-clean-architecture.html)  
 
 [使用Clean架构开发Android应用详细指南](http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2016/0218/3979.html?utm_source=tuicool) 
 
