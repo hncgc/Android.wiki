@@ -1,13 +1,21 @@
 Kotlin
 ===
 [Kotlin学习资料汇总](http://www.apkbus.com/blog-261991-68033.html)  
+
 [学习 Kotlin 的 20 个实用资源](http://www.apkbus.com/blog-866962-76616.html)  
+
 [不可错过的 Kotlin 资源列表](https://github.com/KotlinBy/awesome-kotlin)  
+
 [使用Kotlin来开发Android【安卓巴士博文大赛】](http://www.apkbus.com/blog-780485-68062.html)  
+
 [Kotlin如何实现MVP架构](http://www.apkbus.com/blog-847095-68637.html)  
+
 [使用Kotlin封装RecycleView和重构](http://www.apkbus.com/blog-822415-68616.html)  
+
 [使用Kotlin开发Android项目-Kibo【安卓巴士博文大赛】](http://www.apkbus.com/blog-780485-68292.html)  
+
 [让你的 Kotlin 代码远离 !!](http://www.apkbus.com/blog-822717-68438.html)  
+
 [Kotlin编程之Glide v4 Generated API  ](http://www.apkbus.com/blog-847095-68125.html)  
 
 [Kotlin语言文档翻译项目](https://github.com/kymjs/KotlinDoc-cn)   
