@@ -1,5 +1,8 @@
 Kotlin
 ===
+
+[Kotlin 资源大全 - 学 Kotlin 看这一篇教程就够了](http://blog.csdn.net/cenzr/article/details/72674849)  
+
 [Kotlin学习资料汇总](http://www.apkbus.com/blog-261991-68033.html)  
 
 [学习 Kotlin 的 20 个实用资源](http://www.apkbus.com/blog-866962-76616.html)  
