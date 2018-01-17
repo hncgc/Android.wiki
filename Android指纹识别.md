@@ -28,7 +28,9 @@ startActivity(intent); // 打开系统设置界面
 Intent mIntent = new Intent(android.provider.Settings.ACTION_BLUETOOTH_SETTINGS);  
 startActivity(mIntent);  // 打开蓝牙设置界面 （实际上也在wifi设置中）  
 
-
+参考：  
+Settings | Android Developers  
+http://developer.android.com/reference/android/provider/Settings.htm
 
 
 
