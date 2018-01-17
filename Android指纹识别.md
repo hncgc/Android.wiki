@@ -1,0 +1,15 @@
+android.support.v4.hardware.fingerprint.FingerprintManagerCompat
+
+[Android中的指纹识别](http://blog.csdn.net/wl9739/article/details/52444671)  
+
+[Android下的指纹识别及登陆](http://blog.csdn.net/Jacky_Can/article/details/73849789)  
+
+[Android 指纹验证api](http://blog.csdn.net/a2855090/article/details/50724809)  
+
+[Android 6.0+指纹识别心得](http://blog.csdn.net/lhj1076880929/article/details/52297812)  
+
+[dialog.setCancelable与setCanceledOnTouchOutside的区别](http://blog.csdn.net/u012255016/article/details/49888881)
+
+[Android开发学习之路-指纹识别api](https://www.cnblogs.com/Fndroid/p/5204986.html)  
+
+[FingerprintManager](http://blog.csdn.net/lintcgirl/article/details/51354250)  
