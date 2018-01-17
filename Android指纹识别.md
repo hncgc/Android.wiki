@@ -13,3 +13,7 @@ android.support.v4.hardware.fingerprint.FingerprintManagerCompat
 [Android开发学习之路-指纹识别api](https://www.cnblogs.com/Fndroid/p/5204986.html)  
 
 [FingerprintManager](http://blog.csdn.net/lintcgirl/article/details/51354250)  
+
+[Android指纹识别深入浅出分析到实战（6.0以下系统适配方案）](https://www.cnblogs.com/popfisher/p/6063835.html)  
+
+
