@@ -18,6 +18,7 @@ android.support.v4.hardware.fingerprint.FingerprintManagerCompat
 
 [Android指纹识别](https://www.jianshu.com/p/f12514bbdd4f)  
 界面控制工具：http://www.cnblogs.com/popfisher/p/5996799.html  
+             http://www.xiaoluobei.com/  
 项目地址: Github地址：https://github.com/PopFisher/FingerprintRecognition
 
 
