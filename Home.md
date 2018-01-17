@@ -38,6 +38,8 @@
 
 [二维码](https://github.com/hncgc/pccbAndroidApp/wiki/%E4%BA%8C%E7%BB%B4%E7%A0%81)
 
+[Android指纹识别](https://github.com/hncgc/Android/wiki/Android%E6%8C%87%E7%BA%B9%E8%AF%86%E5%88%AB)
+
 [Material Design](https://github.com/hncgc/pccbAndroidApp/wiki/Material-Design)  
 
 [Android ToolBar](https://github.com/hncgc/pccbAndroidApp/wiki/Android-ToolBar)  
