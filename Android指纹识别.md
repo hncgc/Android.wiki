@@ -21,6 +21,12 @@ android.support.v4.hardware.fingerprint.FingerprintManagerCompat
              http://www.xiaoluobei.com/  
 项目地址: Github地址：https://github.com/PopFisher/FingerprintRecognition
 
+[Android系统设置— android.provider.Settings](https://www.cnblogs.com/bluestorm/p/3665596.html)  
+Intent intent = new Intent(android.provider.Settings.ACTION_SETTINGS);  
+startActivity(intent); // 打开系统设置界面  
+
+Intent mIntent = new Intent(android.provider.Settings.ACTION_BLUETOOTH_SETTINGS);  
+startActivity(mIntent);  // 打开蓝牙设置界面 （实际上也在wifi设置中）  
 
 
 
