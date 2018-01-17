@@ -16,4 +16,22 @@ android.support.v4.hardware.fingerprint.FingerprintManagerCompat
 
 [Android指纹识别深入浅出分析到实战（6.0以下系统适配方案）](https://www.cnblogs.com/popfisher/p/6063835.html)  
 
+[Android指纹识别](https://www.jianshu.com/p/f12514bbdd4f)  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
