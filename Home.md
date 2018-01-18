@@ -1,5 +1,7 @@
 [Git教程](https://github.com/hncgc/pccbAndroidApp/wiki/Git%E6%95%99%E7%A8%8B)
 
+[Lambda](https://github.com/hncgc/Android/wiki/Lambda)  
+
 [Android-Studio-3](https://github.com/hncgc/pccbAndroidApp/wiki/Android-Studio-3)
 
 [Glide](https://github.com/hncgc/pccbAndroidApp/wiki/Glide)
