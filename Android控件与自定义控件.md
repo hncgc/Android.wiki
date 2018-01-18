@@ -1,5 +1,12 @@
 Android控件与自定义控件
 ---
+xmlCustomView
+https://github.com/ctmwd/xmlCustomView
+
+[Android为CustomView在xml中设置属性](https://www.jianshu.com/p/c453b8748975)  
+
+[Android 自定义view 基本实现方式和自定义属性](http://blog.csdn.net/jjwwmlp456/article/details/38728519)  
+
 [简单易用的星级控件](http://www.apkbus.com/thread-268891-1-1.html)  
 
 [android一个可以上拉下滑的Ui效果源码](http://www.apkbus.com/thread-465680-1-1.html)  
@@ -361,3 +368,216 @@ BezierDemo
 轻量级底部导航栏
 http://www.apkbus.com/thread-463190-1-1.html
 源码地址 https://github.com/chaychan/BottomBarLayout
+
+[WebView控件中的onConsoleMessage方法不被调用](https://my.oschina.net/xmlspyspring/blog/126045)  
+http://www.blogjava.net/xmlspy/archive/2013/04/28/398522.html
+
+[shouldOverrideUrlLoading相关说明](https://my.oschina.net/u/1446273/blog/200968)  
+
+[Android实战技巧：ViewStub的应用](http://blog.csdn.net/hitlion2008/article/details/6737537/)  
+
+[Android布局优化之ViewStub、include、merge使用与源码分析](http://blog.csdn.net/bboyfeiyu/article/details/45869393)  
+
+[RecyclerView 定制item 分割线](http://blog.csdn.net/jxxfzgy/article/details/43736385)  
+
+
+[使用Spannable或Html.fromHtml设置字体、颜色、超链接等](http://blog.csdn.net/lindonghai/article/details/49613895)  
+
+[andorid中Html.fromHtml方法](http://blog.csdn.net/joebaby_/article/details/7954495)  
+
+android 动态添加view
+--------------------------
+
+[Android 在程序中动态添加 View 布局或控件](http://blog.csdn.net/q610098308/article/details/49998457)  
+
+http://blog.csdn.net/a15838319826/article/details/70808771
+
+有时我们需要在程序中动态添加布局或控件等，下面用程序来展示一下相应的方法：
+1、addView
+添加View到布局容器
+2、removeView
+在布局容器中删掉已有的View
+3、LayoutParams 
+设置View的大小位置
+
+Android在布局中动态添加view的两种方法
+https://www.2cto.com/kf/201407/314958.html
+添加视图文件的时候有两种方式:1、通过在xml文件定义layout；2、java代码编写
+
+1.构造xml文件
+
+2.LayoutInflater
+
+提到addview，首先要了解一下LayoutInflater类。这个类最主要的功能就是实现将xml表述的layout转化为View的功能。为了便于理解，我们可以将它与findViewById()作一比较，二者都是实例化某一对象，不同的是findViewById()是找xml布局文件下的具体widget控件实例化，而LayoutInflater找res/layout/下的xml布局文件来实例化的。
+
+(1)创建
+
+LayoutInflater inflater=(LayoutInflater)context.getSystemService(Context.LAYOUT_INFLATER_SERVICE);或
+
+LayoutInflater inflater = LayoutInflater.from(Activity.this);或
+
+LayoutInflater inflater = getLayoutInflater();
+
+这三种方法本质是相同的。
+
+(2)inflate()
+
+用LayoutInflater.inflate() 将LayOut文件转化成VIew。
+
+View view = inflater.inflate(R.layout.block_gym_album_list_item, null);
+
+3.添加视图文件
+
+三、步骤
+1、通过在xml文件定义layout(block_gym_album_list_item.xml)
+
+block_gym_album_list_item.xml
+
+<!--?xml version="1.0" encoding="utf-8"?-->
+<linearlayout xmlns:android="https://schemas.android.com/apk/res/android" 
+    xmlns:core="https://schemas.android.com/apk/res/com.gxtag.gym"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:orientation="vertical"
+    android:padding="5dp">
+ 
+    <imageview 
+        android:id="@+id/iv_head_album"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/defaulthead">
+ 
+    </imageview>
+</linearlayout>
+
+
+main.xml
+
+<!--?xml version="1.0" encoding="utf-8"?-->
+<linearlayout xmlns:android="https://schemas.android.com/apk/res/android"
+    android:id="@+id/ll_parent"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+ 
+    <include
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        layout="@layout/block_head_back">
+ 
+    </include>
+</linearlayout>
+
+DynamicViewActivity.java
+
+package com.gxtag.gym.ui;
+ 
+import android.app.Activity;
+import android.content.Context;
+import android.os.Bundle;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.View.OnClickListener;
+import android.view.ViewGroup;
+import android.widget.LinearLayout;
+import android.widget.LinearLayout.LayoutParams;
+import android.widget.TextView;
+ 
+import com.gxtag.gym.R;
+import com.icq.app.widget.StatedButton;
+ 
+public class DynamicViewActivity extends Activity implements OnClickListener{
+ 
+    private Context mContext;
+    private TextView mTv_title;
+    private String title = "动态添加布局";
+    private StatedButton mSbtn_back;
+    private LinearLayout mLl_parent;
+ 
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_dynamic);
+        mContext=this;
+        initView();
+        mLl_parent.addView(addView1());
+        mLl_parent.addView(addView2());
+ 
+    }
+     
+    private void initView() {
+        // TODO 初始化视图
+        mLl_parent=(LinearLayout) findViewById(R.id.ll_parent);
+        mTv_title = (TextView) findViewById(R.id.tv_title);
+        mTv_title.setText(String.format(String.format(
+                getResources().getString(R.string.title), title)));
+        mSbtn_back = (StatedButton) findViewById(R.id.sbtn_navback);
+        mSbtn_back.setOnClickListener(this);
+         
+         
+    }
+     
+    private View addView1() {
+        // TODO 动态添加布局(xml方式)
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams( 
+                    LayoutParams.FILL_PARENT, LayoutParams.WRAP_CONTENT); 
+//      LayoutInflater inflater1=(LayoutInflater)mContext.getSystemService(Context.LAYOUT_INFLATER_SERVICE);
+//      LayoutInflater inflater2 = getLayoutInflater();
+        LayoutInflater inflater3 = LayoutInflater.from(mContext);
+        View view = inflater3.inflate(R.layout.block_gym_album_list_item, null);
+        view.setLayoutParams(lp);
+        return view;
+         
+    }
+     
+    private View addView2() {
+        // TODO 动态添加布局(java方式)
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams( 
+                    LayoutParams.FILL_PARENT, LayoutParams.WRAP_CONTENT); 
+        LinearLayout view = new LinearLayout(this); 
+        view.setLayoutParams(lp);//设置布局参数 
+        view.setOrientation(LinearLayout.HORIZONTAL);// 设置子View的Linearlayout// 为垂直方向布局 
+        //定义子View中两个元素的布局 
+        ViewGroup.LayoutParams vlp = new ViewGroup.LayoutParams( 
+                ViewGroup.LayoutParams.WRAP_CONTENT, 
+                ViewGroup.LayoutParams.WRAP_CONTENT); 
+        ViewGroup.LayoutParams vlp2 = new ViewGroup.LayoutParams( 
+                ViewGroup.LayoutParams.WRAP_CONTENT, 
+                ViewGroup.LayoutParams.WRAP_CONTENT); 
+          
+        TextView tv1 = new TextView(this); 
+        TextView tv2 = new TextView(this); 
+        tv1.setLayoutParams(vlp);//设置TextView的布局 
+        tv2.setLayoutParams(vlp2); 
+        tv1.setText("姓名:"); 
+        tv2.setText("李四"); 
+        tv2.setPadding(calculateDpToPx(50), 0, 0, 0);//设置边距 
+        view.addView(tv1);//将TextView 添加到子View 中 
+        view.addView(tv2);//将TextView 添加到子View 中 
+        return view; 
+    }
+ 
+    private int calculateDpToPx(int padding_in_dp){ 
+        final float scale = getResources().getDisplayMetrics().density; 
+        return  (int) (padding_in_dp * scale + 0.5f); 
+    } 
+     
+ 
+    @Override
+    public void onClick(View v) {
+        // TODO 控件单击事件
+        switch (v.getId()) {
+        case R.id.sbtn_navback:
+            this.finish();
+            break;
+        default:
+            break;
+        }
+    }
+ 
+}
+
+ANDROID 实现布局动态加载
+--------------------------
+[ANDROID 实现布局动态加载](http://www.cnblogs.com/Greenwood/archive/2011/03/02/1969340.html)  
+
