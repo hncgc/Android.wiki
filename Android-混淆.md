@@ -16,4 +16,15 @@ Android Studio自身集成Java语言的ProGuard作为压缩，优化和混淆工
         }
     }
 
+[为什么这么多商业Android开发者不混淆代码？](https://www.zhihu.com/question/37446729)  
+
+[Android ProGuard 混淆 详解](http://blog.csdn.net/chen930724/article/details/49687067)  
+
+
+
+
+
+
+
+
 
