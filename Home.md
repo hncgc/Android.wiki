@@ -32,6 +32,8 @@
 
 [安卓专栏](https://github.com/hncgc/pccbAndroidApp/wiki/%E5%AE%89%E5%8D%93%E4%B8%93%E6%A0%8F)  
 
+[Android 设计规范](https://github.com/hncgc/Android/wiki/Android-%E8%AE%BE%E8%AE%A1%E8%A7%84%E8%8C%83)  
+
 [GreenDao3.0](https://github.com/hncgc/pccbAndroidApp/wiki/GreenDao3.0)  
 
 [Butter-Knife](https://github.com/hncgc/pccbAndroidApp/wiki/Butter-Knife)  
