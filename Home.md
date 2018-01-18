@@ -8,6 +8,8 @@
 
 [Gradle](https://github.com/hncgc/pccbAndroidApp/wiki/Gradle)  
 
+[Android 混淆](https://github.com/hncgc/Android/wiki/Android-%E6%B7%B7%E6%B7%86)  
+
 [JUnit教程](https://github.com/hncgc/pccbAndroidApp/wiki/JUnit%E6%95%99%E7%A8%8B)  
 
 [Kotlin](https://github.com/hncgc/pccbAndroidApp/wiki/Kotlin)  
