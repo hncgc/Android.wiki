@@ -1,3 +1,17 @@
+开发框架
+---
+[简洁、直观、强悍的前端开发框架，让web开发更迅速、简单](http://www.bootcss.com/)  
+
+[ZLayer Android企业级应用开发框架(直播代码版)](http://www.eoeandroid.com/thread-923392-1-1.html?_dsign=214604da)  
+https://github.com/z-android/ZLayer
+
+[Android开源框架收集大全，包含描述和效果图](http://www.eoeandroid.com/thread-922412-1-1.html?_dsign=b3e2d5df)  
+http://xybcoder.github.io/ANDROID/
+
+[Android 程序框架设计](http://itindex.net/detail/44207-android-程序-框架)  
+
+[Android App 代码架构](http://frank-zhu.github.io/2014-11-22-android-app-code-architecture.html)  
+
 Android框架+常用控件汇总-侧滑、上下拉加载、tab、各种ui
 ---
 [Android框架+常用控件汇总-侧滑、上下拉加载、tab、各种ui  ](http://www.apkbus.com/thread-585366-1-1.html  )  
