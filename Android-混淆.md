@@ -24,10 +24,10 @@ Android Studio自身集成Java语言的ProGuard作为压缩，优化和混淆工
 
     未混淆代码的反编译操作非常简单，网上有很多教程, 也可以通过使用Android Studio自带的apk分析工具(Build---Analyze APK)直接看到未混淆Apk的源代码和原始的资源文件
 
----------
+
 
 生成混淆规则
----
+---  
 
 通过使用Android Studio自带的apk分析工具(Build---Analyze APK)生成混淆规则：
 
