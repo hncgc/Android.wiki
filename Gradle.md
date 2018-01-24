@@ -2,6 +2,9 @@ Gradle
 ---
 [中文官网构建指南](https://developer.android.google.cn/studio/build/index.html)  
 
+[Gradle 详解](http://blog.csdn.net/xu_song/article/details/52050092)  
+http://www.infoq.com/cn/articles/android-in-depth-gradle
+
 [使用resConfigs去除无用语言资源](https://www.jianshu.com/p/8796ad90fcc6)  
 
 当应用不需要支持几十种语言时，可以通过配置 resConfigs 去除无用的语言资源。
