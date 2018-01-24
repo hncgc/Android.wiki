@@ -47,6 +47,13 @@ Gradle 教程
 
 [【Gradle教程】第三章：教程](http://ask.android-studio.org/?/article/15)  
 
+Android Gradle权威指南
+---
+[Android Gradle权威指南](https://yuedu.baidu.com/ebook/14a722970740be1e640e9a3e)
+
+[第八章 自定义Android Gradle工程](https://www.jianshu.com/p/560cecfb20da)  
+
+[第九章 Android Gradle高级自定义](https://www.jianshu.com/p/8b2c3a3789e4)  
 
 
 
