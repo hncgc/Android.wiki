@@ -1,13 +1,48 @@
 Gradle 教程
 -----------
-Gradle 教程  
-http://ask.android-studio.org/?/topic/Gradle%E6%95%99%E7%A8%8B
+[Gradle 教程](http://ask.android-studio.org/?/topic/Gradle%E6%95%99%E7%A8%8B)  
 
-【Gradle教程】第一章：引言  
-http://ask.android-studio.org/?/article/7  
+[【Gradle教程】第一章：引言](http://ask.android-studio.org/?/article/7)  
  
-【Gradle教程】第二章：概述  
-http://ask.android-studio.org/?/article/6  
+[【Gradle教程】第二章：概述](http://ask.android-studio.org/?/article/6)  
 
-【Gradle教程】第三章：教程  
-http://ask.android-studio.org/?/article/15  
+[【Gradle教程】第三章：教程](http://ask.android-studio.org/?/article/15)  
+
+[使用resConfigs去除无用语言资源](https://www.jianshu.com/p/8796ad90fcc6)  
+
+当应用不需要支持几十种语言时，可以通过配置 resConfigs 去除无用的语言资源。
+例如下面的代码就只保留了中文和英文的语言资源：
+    defaultConfig {
+        resConfigs "zh","en"
+    }
+
+
+[让你的APK瘦成一道闪电](https://www.cnblogs.com/tianzhijiexian/p/4505312.html)  
+
+[Android Studio利用Gradle删除没有使用到的资源和代码文件](http://www.cnblogs.com/tianzhijiexian/p/4457763.html)  
+
+    buildTypes {
+            debug {
+                minifyEnabled true // 是否混淆
+                shrinkResources true // 是否去除无效的资源文件
+                proguardFiles getDefaultProguardFile('proguard-android.txt'),'debug-proguard-rules.pro'
+            }
+            release {
+                minifyEnabled true // 是否混淆
+                shrinkResources true // 是否去除无效的资源文件
+                // 混淆的配置文件
+                proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            }
+        }
+ 
+
+[在Android Stuido中使用Lint](http://www.cnblogs.com/tianzhijiexian/p/4504768.html)  
+
+
+[Android Studio项目Gradle构建实践](http://blog.csdn.net/s402178946/article/details/54140200)  
+
+
+
+
+
+
