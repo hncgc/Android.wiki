@@ -12,9 +12,9 @@ Gradle 教程
 
 当应用不需要支持几十种语言时，可以通过配置 resConfigs 去除无用的语言资源。
 例如下面的代码就只保留了中文和英文的语言资源：  
-    defaultConfig {  
-        resConfigs "zh","en"  
-    }  
+        defaultConfig {
+            resConfigs "zh","en"
+        }  
 
 
 [让你的APK瘦成一道闪电](https://www.cnblogs.com/tianzhijiexian/p/4505312.html)  
