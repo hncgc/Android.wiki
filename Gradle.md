@@ -1,12 +1,6 @@
-Gradle 教程
------------
-[Gradle 教程](http://ask.android-studio.org/?/topic/Gradle%E6%95%99%E7%A8%8B)  
-
-[【Gradle教程】第一章：引言](http://ask.android-studio.org/?/article/7)  
- 
-[【Gradle教程】第二章：概述](http://ask.android-studio.org/?/article/6)  
-
-[【Gradle教程】第三章：教程](http://ask.android-studio.org/?/article/15)  
+Gradle
+---
+[中文官网构建指南](https://developer.android.google.cn/studio/build/index.html)  
 
 [使用resConfigs去除无用语言资源](https://www.jianshu.com/p/8796ad90fcc6)  
 
@@ -39,9 +33,19 @@ Gradle 教程
 
 [在Android Stuido中使用Lint](http://www.cnblogs.com/tianzhijiexian/p/4504768.html)  
 
-
 [Android Studio项目Gradle构建实践](http://blog.csdn.net/s402178946/article/details/54140200)  
 
+[android Studio中关于Gradle的使用注解](http://blog.csdn.net/zouchengxufei/article/details/50417271)  
+
+Gradle 教程
+---
+[Gradle 教程](http://ask.android-studio.org/?/topic/Gradle%E6%95%99%E7%A8%8B)  
+
+[【Gradle教程】第一章：引言](http://ask.android-studio.org/?/article/7)  
+ 
+[【Gradle教程】第二章：概述](http://ask.android-studio.org/?/article/6)  
+
+[【Gradle教程】第三章：教程](http://ask.android-studio.org/?/article/15)  
 
 
 
