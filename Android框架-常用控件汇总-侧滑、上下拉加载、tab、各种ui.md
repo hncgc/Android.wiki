@@ -1,5 +1,13 @@
 开发框架
 ---
+
+[最新Android框架排行榜](http://blog.csdn.net/qq_34262695/article/details/78501191)  
+https://www.cnblogs.com/jincheng-yangchaofan/articles/7018780.html  
+
+[震撼发布2017年Android百大框架排行榜](http://blog.csdn.net/qq_33265437/article/details/73740864)  
+
+[2017 Android开发 GitHub 常用开源框架汇总](http://www.apkbus.com/blog-914653-68513.html)  
+
 [简洁、直观、强悍的前端开发框架，让web开发更迅速、简单](http://www.bootcss.com/)  
 
 [ZLayer Android企业级应用开发框架(直播代码版)](http://www.eoeandroid.com/thread-923392-1-1.html?_dsign=214604da)  
