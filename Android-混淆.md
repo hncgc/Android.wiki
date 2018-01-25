@@ -6,6 +6,9 @@
 
 [Android混淆总结篇(二)](http://blog.csdn.net/yk377657321/article/details/63257783)  
 
+[Android 混淆总结（直接copy）](http://blog.csdn.net/u012188405/article/details/51985273) 
+
+
 [Android混淆从入门到精通](https://www.jianshu.com/p/7436a1a32891)  
 
 Android Studio自身集成Java语言的ProGuard作为压缩，优化和混淆工具，配合Gradle构建工具使用很简单，只需要在工程应用目录的gradle文件中设置minifyEnabled为true即可。然后我们就可以到proguard-rules.pro文件中加入我们的混淆规则了。
