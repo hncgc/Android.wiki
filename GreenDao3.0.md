@@ -1,3 +1,12 @@
+LitePal
+---
+[Android数据库框架 - LitePal学习笔记](https://www.jianshu.com/p/bc68e763c7a2)  
+github:https://github.com/LitePalFramework/LitePal  
+郭霖       https://github.com/guolindev  
+          《第一行代码 第2版》全书源代码  
+
+[LitePal详解](http://blog.csdn.net/fuzhongbin/article/details/51217944)  
+
 GreenDao3.0
 ---
 
