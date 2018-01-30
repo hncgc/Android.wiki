@@ -7,6 +7,8 @@ github:https://github.com/LitePalFramework/LitePal
 
 [LitePal详解](http://blog.csdn.net/fuzhongbin/article/details/51217944)  
 
+[开源数据库 LitePal 学习，强大好使的 CRUD](https://segmentfault.com/p/1210000008884257/read)  
+
 GreenDao3.0
 ---
 
