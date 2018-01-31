@@ -7,6 +7,15 @@ https://www.ettoday.net/
 Android学习资料
 https://www.jianshu.com/p/3ac0a23b0f81
 
+Android最佳学习网站
+---
+程序相关的IT技术问答网站  
+https://stackoverflow.com/  
+https://segmentfault.com/android  
+
+代码托管，可以在上面找到很多有用源码  
+https://github.com/  
+https://gitee.com/  
 
 Android开发之漫漫长途
 http://www.cnblogs.com/wangle12138/tag/Android/
