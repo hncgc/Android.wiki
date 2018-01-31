@@ -1,11 +1,9 @@
 Android 收藏
 ---
 
-ETTody新闻云
-https://www.ettoday.net/
+[ETTody新闻云](https://www.ettoday.net/)  
 
-Android学习资料
-https://www.jianshu.com/p/3ac0a23b0f81
+[Android学习资料](https://www.jianshu.com/p/3ac0a23b0f81)  
 
 Android最佳学习网站
 ---
@@ -17,98 +15,62 @@ https://segmentfault.com/android
 https://github.com/  
 https://gitee.com/  
 
-Android开发之漫漫长途
-http://www.cnblogs.com/wangle12138/tag/Android/
-Android开发之漫漫长途 Ⅰ——Android系统的创世之初以及Activity的生命周期
-https://www.jianshu.com/p/5ae787cbb480
-Android开发之漫漫长途 Ⅱ——Activity的显示之Window和View（1）
-https://www.jianshu.com/p/70cf64d3a74a
-Android开发之漫漫长途 Ⅲ——Activity的显示之Window和View（2）
-https://www.jianshu.com/p/cb14219e6d5c
-Android开发之漫漫长途 Ⅳ——Activity的显示之ViewRootImpl初探
-https://www.jianshu.com/p/4f3b22ed24c4
-Android开发之漫漫长途 Ⅴ——Activity的显示之ViewRootImpl的PreMeasure、WindowLayout、EndMeasure、Layout、Draw
-https://www.jianshu.com/p/c41c9db830cf
-Android开发之漫漫长途 Ⅵ——图解Android事件分发机制
-https://www.cnblogs.com/wangle12138/p/7929068.html
-Android开发之漫漫长途 Ⅶ——Android消息机制(Looper Handler MessageQueue Message)
-http://www.cnblogs.com/wangle12138/p/8032687.html
-Android开发之漫漫长途 Ⅷ——Android Binder（也许是最容易理解的）
-https://www.cnblogs.com/wangle12138/p/8087709.html
-Android开发之漫漫长途 IX——彻底掌握Binder
-http://www.cnblogs.com/wangle12138/p/8192638.html
-Android开发之漫漫长途 X——Android序列化
-https://www.cnblogs.com/wangle12138/p/8257016.html
-Android开发之漫漫长途 XI——从I到X的小结 
-http://www.cnblogs.com/wangle12138/p/8303911.html
-Android开发之漫漫长途 XII——Fragment详解
-https://segmentfault.com/a/1190000012991082
-http://www.cnblogs.com/wangle12138/p/8351907.html
-Android开发之漫漫长途 XIII——Fragment最佳实践
-https://www.tuicool.com/articles/BzYnaur
-http://www.cnblogs.com/wangle12138/p/8385990.html
-源码地址：https://github.com/mafeibiao/TestApplication
+[Android开发之漫漫长途](http://www.cnblogs.com/wangle12138/tag/Android/)  
+[Android开发之漫漫长途 Ⅰ——Android系统的创世之初以及Activity的生命周期](https://www.jianshu.com/p/5ae787cbb480)  
+[Android开发之漫漫长途 Ⅱ——Activity的显示之Window和View（1）](https://www.jianshu.com/p/70cf64d3a74a)  
+[Android开发之漫漫长途 Ⅲ——Activity的显示之Window和View（2）](https://www.jianshu.com/p/cb14219e6d5c)  
+[Android开发之漫漫长途 Ⅳ——Activity的显示之ViewRootImpl初探](https://www.jianshu.com/p/4f3b22ed24c4)  
+[Android开发之漫漫长途 Ⅴ——Activity的显示之ViewRootImpl的PreMeasure、WindowLayout、EndMeasure、Layout、Draw](https://www.jianshu.com/p/c41c9db830cf)  
+[Android开发之漫漫长途 Ⅵ——图解Android事件分发机制](https://www.cnblogs.com/wangle12138/p/7929068.html)  
+[Android开发之漫漫长途 Ⅶ——Android消息机制(Looper Handler MessageQueue Message)](http://www.cnblogs.com/wangle12138/p/8032687.html)  
+[Android开发之漫漫长途 Ⅷ——Android Binder（也许是最容易理解的）](https://www.cnblogs.com/wangle12138/p/8087709.html)  
+[Android开发之漫漫长途 IX——彻底掌握Binder](http://www.cnblogs.com/wangle12138/p/8192638.html)  
+[Android开发之漫漫长途 X——Android序列化](https://www.cnblogs.com/wangle12138/p/8257016.html)  
+[Android开发之漫漫长途 XI——从I到X的小结](http://www.cnblogs.com/wangle12138/p/8303911.html)  
+[Android开发之漫漫长途 XII——Fragment详解](https://segmentfault.com/a/1190000012991082)  
+http://www.cnblogs.com/wangle12138/p/8351907.html  
+[Android开发之漫漫长途 XIII——Fragment最佳实践](https://www.tuicool.com/articles/BzYnaur)  
+http://www.cnblogs.com/wangle12138/p/8385990.html  
+源码地址：https://github.com/mafeibiao/TestApplication  
 
-Android开发之漫漫长途 番外篇——自定义View的各种姿势1
-https://www.jianshu.com/p/b9d3f56c71de
-Android开发之漫漫长途 番外篇——自定义View的各种姿势2
-https://www.jianshu.com/p/0a1ce27b4a7e
-Android开发之漫漫长途 番外篇——内存泄漏分析与解决
-https://www.jianshu.com/p/7bf61653ee16
+[Android开发之漫漫长途 番外篇——自定义View的各种姿势1](https://www.jianshu.com/p/b9d3f56c71de)  
+[Android开发之漫漫长途 番外篇——自定义View的各种姿势2](https://www.jianshu.com/p/0a1ce27b4a7e)  
+[Android开发之漫漫长途 番外篇——内存泄漏分析与解决](https://www.jianshu.com/p/7bf61653ee16)  
 
+[GitHub上受欢迎的Android UI Library](https://www.jianshu.com/p/2a9cd3cbee6a)  
 
-GitHub上受欢迎的Android UI Library
-https://www.jianshu.com/p/2a9cd3cbee6a
+[Android 开源项目及库汇总](https://www.jianshu.com/p/383468f58fe1)  
 
+[【转】Android 开源项目分类汇总](https://www.jianshu.com/p/e1df480726be)  
+来源：https://github.com/Trinea/android-open-project  
 
-Android 开源项目及库汇总
-https://www.jianshu.com/p/383468f58fe1
+[Android 开源库获取途径整理](http://www.trinea.cn/android/android-open-project-summary/)  
 
-【转】Android 开源项目分类汇总
-https://www.jianshu.com/p/e1df480726be
-来源：https://github.com/Trinea/android-open-project
+[GitHub上史上最全的Android开源项目分类汇总](https://www.jianshu.com/p/4b307a94ee79)  
 
-Android 开源库获取途径整理
-http://www.trinea.cn/android/android-open-project-summary/
-
-GitHub上史上最全的Android开源项目分类汇总
-https://www.jianshu.com/p/4b307a94ee79
-
-Android 开源组件和第三方库汇总
-https://www.jianshu.com/p/ecce85b3ef70
+[Android 开源组件和第三方库汇总](https://www.jianshu.com/p/ecce85b3ef70)  
 https://www.jianshu.com/p/634f18d74ab0
 
-Android - 收藏集
-https://www.jianshu.com/p/dad51f6c9c4d
+[Android - 收藏集](https://www.jianshu.com/p/dad51f6c9c4d)  
 
-Android - 收藏集 - 掘金
-https://www.jianshu.com/p/5ad013eb5364
+[Android - 收藏集 - 掘金](https://www.jianshu.com/p/5ad013eb5364)  
 
-必读的android 文章- 收藏集 - 掘金
-https://www.jianshu.com/p/c8488cc14ffe
+[必读的android 文章- 收藏集 - 掘金](https://www.jianshu.com/p/c8488cc14ffe)  
 
+[面向忙碌开发者的 Android 知识点收录](https://www.jianshu.com/p/274a64b8a78f)  
 
-面向忙碌开发者的 Android 知识点收录
-https://www.jianshu.com/p/274a64b8a78f
+[面向忙碌开发者的 Android](https://www.jianshu.com/p/a6de3c44e15d)  
 
-面向忙碌开发者的 Android
-https://www.jianshu.com/p/a6de3c44e15d
+[好东西（Android开发人员不得不收集的代码）](https://www.jianshu.com/p/1bdd3a0c8897)  
 
-好东西（Android开发人员不得不收集的代码）
-https://www.jianshu.com/p/1bdd3a0c8897
-
-Android 8.0 Oreo 开发者常见问题 | Android 开发者 FAQ Vol.7
-https://www.jianshu.com/p/238165b223f0
+[Android 8.0 Oreo 开发者常见问题 | Android 开发者 FAQ Vol.7](https://www.jianshu.com/p/238165b223f0)  
 
 
 Android伸手党系列之六：Android开发进阶
 https://www.jianshu.com/p/bc0ec28a2b57
 
-Android 开发从入门到精通-学习文档
-https://www.jianshu.com/p/8e73248d52f5
+[Android 开发从入门到精通-学习文档](https://www.jianshu.com/p/8e73248d52f5)  
 
-《Android编程权威指南》读书笔记
-https://www.jianshu.com/p/f29680c9fd40
+[《Android编程权威指南》读书笔记](https://www.jianshu.com/p/f29680c9fd40)  
 
-七本一下午就能读完的经典小说
-https://www.jianshu.com/p/9d716371de0d
+[七本一下午就能读完的经典小说](https://www.jianshu.com/p/9d716371de0d)  
