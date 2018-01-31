@@ -15,27 +15,18 @@ https://segmentfault.com/android
 https://github.com/  
 https://gitee.com/  
 
-[Android开发之漫漫长途](http://www.cnblogs.com/wangle12138/tag/Android/)  
-[Android开发之漫漫长途 Ⅰ——Android系统的创世之初以及Activity的生命周期](https://www.jianshu.com/p/5ae787cbb480)  
-[Android开发之漫漫长途 Ⅱ——Activity的显示之Window和View（1）](https://www.jianshu.com/p/70cf64d3a74a)  
-[Android开发之漫漫长途 Ⅲ——Activity的显示之Window和View（2）](https://www.jianshu.com/p/cb14219e6d5c)  
-[Android开发之漫漫长途 Ⅳ——Activity的显示之ViewRootImpl初探](https://www.jianshu.com/p/4f3b22ed24c4)  
-[Android开发之漫漫长途 Ⅴ——Activity的显示之ViewRootImpl的PreMeasure、WindowLayout、EndMeasure、Layout、Draw](https://www.jianshu.com/p/c41c9db830cf)  
-[Android开发之漫漫长途 Ⅵ——图解Android事件分发机制](https://www.cnblogs.com/wangle12138/p/7929068.html)  
-[Android开发之漫漫长途 Ⅶ——Android消息机制(Looper Handler MessageQueue Message)](http://www.cnblogs.com/wangle12138/p/8032687.html)  
-[Android开发之漫漫长途 Ⅷ——Android Binder（也许是最容易理解的）](https://www.cnblogs.com/wangle12138/p/8087709.html)  
-[Android开发之漫漫长途 IX——彻底掌握Binder](http://www.cnblogs.com/wangle12138/p/8192638.html)  
-[Android开发之漫漫长途 X——Android序列化](https://www.cnblogs.com/wangle12138/p/8257016.html)  
-[Android开发之漫漫长途 XI——从I到X的小结](http://www.cnblogs.com/wangle12138/p/8303911.html)  
-[Android开发之漫漫长途 XII——Fragment详解](https://segmentfault.com/a/1190000012991082)  
-http://www.cnblogs.com/wangle12138/p/8351907.html  
-[Android开发之漫漫长途 XIII——Fragment最佳实践](https://www.tuicool.com/articles/BzYnaur)  
-http://www.cnblogs.com/wangle12138/p/8385990.html  
-源码地址：https://github.com/mafeibiao/TestApplication  
-
-[Android开发之漫漫长途 番外篇——自定义View的各种姿势1](https://www.jianshu.com/p/b9d3f56c71de)  
-[Android开发之漫漫长途 番外篇——自定义View的各种姿势2](https://www.jianshu.com/p/0a1ce27b4a7e)  
-[Android开发之漫漫长途 番外篇——内存泄漏分析与解决](https://www.jianshu.com/p/7bf61653ee16)  
+Android优秀博客
+---
+[郭霖的专栏 - CSDN博客](http://blog.csdn.net/guolin_blog)  
+[鸿洋](http://blog.csdn.net/lmj623565791)  
+[Trinea](http://www.trinea.cn/)  
+[赵凯强](http://blog.csdn.net/zhaokaiqiang1992)  
+[任玉刚](http://blog.csdn.net/singwhatiwanna/)  
+[一叶飘舟](http://blog.csdn.net/jdsjlzx)  
+[Scott](http://blog.csdn.net/liuhe688)  
+[张兴业的博客](http://blog.csdn.net/xyz_lmn)  
+[夏安明](http://blog.csdn.net/xiaanming)  
+[刘望舒](http://blog.csdn.net/itachi85)  
 
 [GitHub上受欢迎的Android UI Library](https://www.jianshu.com/p/2a9cd3cbee6a)  
 
@@ -72,5 +63,28 @@ https://www.jianshu.com/p/bc0ec28a2b57
 [Android 开发从入门到精通-学习文档](https://www.jianshu.com/p/8e73248d52f5)  
 
 [《Android编程权威指南》读书笔记](https://www.jianshu.com/p/f29680c9fd40)  
+
+
+[Android开发之漫漫长途](http://www.cnblogs.com/wangle12138/tag/Android/)  
+[Android开发之漫漫长途 Ⅰ——Android系统的创世之初以及Activity的生命周期](https://www.jianshu.com/p/5ae787cbb480)  
+[Android开发之漫漫长途 Ⅱ——Activity的显示之Window和View（1）](https://www.jianshu.com/p/70cf64d3a74a)  
+[Android开发之漫漫长途 Ⅲ——Activity的显示之Window和View（2）](https://www.jianshu.com/p/cb14219e6d5c)  
+[Android开发之漫漫长途 Ⅳ——Activity的显示之ViewRootImpl初探](https://www.jianshu.com/p/4f3b22ed24c4)  
+[Android开发之漫漫长途 Ⅴ——Activity的显示之ViewRootImpl的PreMeasure、WindowLayout、EndMeasure、Layout、Draw](https://www.jianshu.com/p/c41c9db830cf)  
+[Android开发之漫漫长途 Ⅵ——图解Android事件分发机制](https://www.cnblogs.com/wangle12138/p/7929068.html)  
+[Android开发之漫漫长途 Ⅶ——Android消息机制(Looper Handler MessageQueue Message)](http://www.cnblogs.com/wangle12138/p/8032687.html)  
+[Android开发之漫漫长途 Ⅷ——Android Binder（也许是最容易理解的）](https://www.cnblogs.com/wangle12138/p/8087709.html)  
+[Android开发之漫漫长途 IX——彻底掌握Binder](http://www.cnblogs.com/wangle12138/p/8192638.html)  
+[Android开发之漫漫长途 X——Android序列化](https://www.cnblogs.com/wangle12138/p/8257016.html)  
+[Android开发之漫漫长途 XI——从I到X的小结](http://www.cnblogs.com/wangle12138/p/8303911.html)  
+[Android开发之漫漫长途 XII——Fragment详解](https://segmentfault.com/a/1190000012991082)  
+http://www.cnblogs.com/wangle12138/p/8351907.html  
+[Android开发之漫漫长途 XIII——Fragment最佳实践](https://www.tuicool.com/articles/BzYnaur)  
+http://www.cnblogs.com/wangle12138/p/8385990.html  
+源码地址：https://github.com/mafeibiao/TestApplication  
+
+[Android开发之漫漫长途 番外篇——自定义View的各种姿势1](https://www.jianshu.com/p/b9d3f56c71de)  
+[Android开发之漫漫长途 番外篇——自定义View的各种姿势2](https://www.jianshu.com/p/0a1ce27b4a7e)  
+[Android开发之漫漫长途 番外篇——内存泄漏分析与解决](https://www.jianshu.com/p/7bf61653ee16)  
 
 [七本一下午就能读完的经典小说](https://www.jianshu.com/p/9d716371de0d)  
