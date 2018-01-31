@@ -1,5 +1,7 @@
 [常用网址](https://github.com/hncgc/Android/wiki/%E5%B8%B8%E7%94%A8%E7%BD%91%E5%9D%80)  
 
+[Android 收藏](https://github.com/hncgc/Android/wiki/Android-%E6%94%B6%E8%97%8F)  
+
 [Git教程](https://github.com/hncgc/pccbAndroidApp/wiki/Git%E6%95%99%E7%A8%8B)
 
 [Lambda](https://github.com/hncgc/Android/wiki/Lambda)  
