@@ -70,5 +70,7 @@ Android Gradle权威指南
 
 [Gradle编译生成不同的版本，动态设定应用标题 / 应用图标 / 替换常量](http://blog.csdn.net/xx326664162/article/details/51508132)  
 
+[Android Studio -使用 Gradle打包多版本APK——buildTypes和productFlavors](http://blog.csdn.net/xx326664162/article/details/48467343)
+
 
 
