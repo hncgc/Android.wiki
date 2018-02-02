@@ -76,6 +76,7 @@ Android Gradle权威指南
 
 [Android Studio系列教程六--Gradle多渠道打包](http://blog.csdn.net/ljchlx/article/details/43059467)  
 
+[使用gradle的productFlavors实现Android项目多渠道打包](http://blog.csdn.net/lj402159806/article/details/54947658)  
 
 
 
