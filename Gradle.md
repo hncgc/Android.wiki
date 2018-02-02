@@ -58,6 +58,8 @@ Android Gradle权威指南
 
 [第九章 Android Gradle高级自定义](https://www.jianshu.com/p/8b2c3a3789e4)  
 
+------------
+
 [Gradle之使用BuildConfig自定义常量](http://blog.csdn.net/joy_whale/article/details/51858459)  
 
 [Android Studio之BuildConfig类](http://blog.csdn.net/LVXIANGAN/article/details/71601451)  
