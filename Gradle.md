@@ -58,6 +58,15 @@ Android Gradle权威指南
 
 [第九章 Android Gradle高级自定义](https://www.jianshu.com/p/8b2c3a3789e4)  
 
+[Gradle之使用BuildConfig自定义常量](http://blog.csdn.net/joy_whale/article/details/51858459)  
+
+[Android Studio之BuildConfig类](http://blog.csdn.net/LVXIANGAN/article/details/71601451)  
+
+[Gradle构建控制Log开关——BuildConfig\自定义](http://blog.csdn.net/xx326664162/article/details/50553945)  
+
+[使用 gradle 在编译时动态设置 Android resValue / BuildConfig / Manifes中<meta-data>变量的值](http://blog.csdn.net/xx326664162/article/details/49247815)  
+
+[Gradle编译生成不同的版本，动态设定应用标题 / 应用图标 / 替换常量](http://blog.csdn.net/xx326664162/article/details/51508132)  
 
 
 
