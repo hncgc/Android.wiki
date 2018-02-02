@@ -72,5 +72,10 @@ Android Gradle权威指南
 
 [Android Studio -使用 Gradle打包多版本APK——buildTypes和productFlavors](http://blog.csdn.net/xx326664162/article/details/48467343)
 
+[AndroidStudio下BuildTypes和ProductFlavors动态编译并重命名apk](http://blog.csdn.net/angusing/article/details/47721765) 
+
+[Android Studio系列教程六--Gradle多渠道打包](http://blog.csdn.net/ljchlx/article/details/43059467)  
+
+
 
 
