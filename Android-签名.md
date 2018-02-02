@@ -1,4 +1,4 @@
-Android签名
+Android 签名
 ---
 [Android Studio 使用Eclipse中的keystore为App签名](http://blog.csdn.net/kangear/article/details/52069726)  
 >最终在Project Structure中配置一个Signing，store文件还是Eclipse中使用的那个
