@@ -42,6 +42,8 @@ Android优秀博客
 [Android 开源组件和第三方库汇总](https://www.jianshu.com/p/ecce85b3ef70)  
 https://www.jianshu.com/p/634f18d74ab0
 
+[【新版】Android技术博客精华汇总](http://www.apkbus.com/thread-313856-1-1.html)  
+
 [Android开发者的收藏夹](https://github.com/ruijun/Android-Dev-Favorites)  
 
 [Android - 收藏集](https://www.jianshu.com/p/dad51f6c9c4d)  
