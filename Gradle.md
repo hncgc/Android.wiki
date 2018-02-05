@@ -97,21 +97,21 @@ GRADLE下载、安装、配置与检查
 
 [DOWNLOAD GRADLE 3.1 ](https://gradle.org/gradle-download/)  
 
-GRADLE_HOME:D:\gradle-3.1
-Path: ......;D:\gradle-3.1\bin
-gradle -v
-C:\Users\Administrator>gradle -v
-------------------------------------------------------------
-Gradle 3.1
-------------------------------------------------------------
-Build time:   2016-09-19 10:53:53 UTC
-Revision:     13f38ba699afd86d7cdc4ed8fd7dd3960c0b1f97
+    GRADLE_HOME:D:\gradle-3.1
+    Path: ......;D:\gradle-3.1\bin
+gradle -v  
+    C:\Users\Administrator>gradle -v
+    ------------------------------------------------------------
+    Gradle 3.1
+    ------------------------------------------------------------
+    Build time:   2016-09-19 10:53:53 UTC
+    Revision:     13f38ba699afd86d7cdc4ed8fd7dd3960c0b1f97
 
-Groovy:       2.4.7
-Ant:          Apache Ant(TM) version 1.9.6 compiled on June 29 2015
-JVM:          1.8.0_101 (Oracle Corporation 25.101-b13)
-OS:           Windows 7 6.1 amd64
+    Groovy:       2.4.7
+    Ant:          Apache Ant(TM) version 1.9.6 compiled on June 29 2015
+    JVM:          1.8.0_101 (Oracle Corporation 25.101-b13)
+    OS:           Windows 7 6.1 amd64
 
-C:\Users\Administrator>
+    C:\Users\Administrator>
 
 
