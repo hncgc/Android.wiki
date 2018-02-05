@@ -1,5 +1,9 @@
 Android 库及开发工具类
 ---
+[Android 流行框架查速表](http://www.ctolib.com/cheatsheets-Android-ch.html)  
+
+[像大牛一样写代码: 31个Android 开发者工具](http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2017/0526/7973.html)  
+
 [Android开发人员不得不收集的代码(持续更新中)](https://www.jianshu.com/p/72494773aace)  
 [ndroid工具类](http://www.apkbus.com/blog-901770-76998.html)  
  
