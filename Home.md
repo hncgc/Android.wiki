@@ -92,17 +92,20 @@
 
 [国内顶尖团队的开源地址](https://github.com/hncgc/pccbAndroidApp/wiki/%E5%9B%BD%E5%86%85%E9%A1%B6%E5%B0%96%E5%9B%A2%E9%98%9F%E7%9A%84%E5%BC%80%E6%BA%90%E5%9C%B0%E5%9D%80)
 
-[输入过滤](https://github.com/hncgc/pccbAndroidApp/wiki/%E8%BE%93%E5%85%A5%E8%BF%87%E6%BB%A4)
-
-[抓包专题](https://github.com/hncgc/pccbAndroidApp/wiki/%E6%8A%93%E5%8C%85%E4%B8%93%E9%A2%98)
-
 [Android 权限管理](https://github.com/hncgc/pccbAndroidApp/wiki/%E6%9D%83%E9%99%90%E7%AE%A1%E7%90%86)
 
 [Android 热修复](https://github.com/hncgc/pccbAndroidApp/wiki/Android-%E7%83%AD%E4%BF%AE%E5%A4%8D)
-
-[沉浸式状态栏](https://github.com/hncgc/pccbAndroidApp/wiki/%E6%B2%89%E6%B5%B8%E5%BC%8F%E7%8A%B6%E6%80%81%E6%A0%8F) 
 
 [Android 签名](https://github.com/hncgc/Android/wiki/Android-%E7%AD%BE%E5%90%8D)  
 
 [Android 优化](https://github.com/hncgc/Android/wiki/Android-%E4%BC%98%E5%8C%96)  
   
+[Android 消息处理机制](https://github.com/hncgc/Android/wiki/Android-%E6%B6%88%E6%81%AF%E5%A4%84%E7%90%86%E6%9C%BA%E5%88%B6)  
+
+[沉浸式状态栏](https://github.com/hncgc/pccbAndroidApp/wiki/%E6%B2%89%E6%B5%B8%E5%BC%8F%E7%8A%B6%E6%80%81%E6%A0%8F)  
+
+[输入过滤](https://github.com/hncgc/pccbAndroidApp/wiki/%E8%BE%93%E5%85%A5%E8%BF%87%E6%BB%A4)
+
+[抓包专题](https://github.com/hncgc/pccbAndroidApp/wiki/%E6%8A%93%E5%8C%85%E4%B8%93%E9%A2%98)
+
+
