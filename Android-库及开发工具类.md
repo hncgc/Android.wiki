@@ -5,9 +5,9 @@ Android 库及开发工具类
 [像大牛一样写代码: 31个Android 开发者工具](http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2017/0526/7973.html)  
 
 [Android开发人员不得不收集的代码(持续更新中)](https://www.jianshu.com/p/72494773aace)  
-[ndroid工具类](http://www.apkbus.com/blog-901770-76998.html)  
+[Android工具类](http://www.apkbus.com/blog-901770-76998.html)  
  
-[开发人员不得不用的工具这里几乎都已经总结，在这里面很好的一个库 
+[开发人员不得不用的工具这里几乎都已经总结，在这里面很好的一个库  
 Android开发人员不得不收集的代码(持续更新中)](https://github.com/Blankj/AndroidUtilCode)  
 
 [utilcode](https://github.com/Blankj/AndroidUtilCode/blob/master/utilcode/README-CN.md)  
