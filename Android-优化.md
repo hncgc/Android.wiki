@@ -1,5 +1,6 @@
 Android 优化
 ---
+[小细节，大用途，35 个 Java 代码性能优化总结！](https://segmentfault.com/p/1210000008638186/read)  
 
 [Android的性能优化](http://www.jianshu.com/p/be05874965d4)  
 
