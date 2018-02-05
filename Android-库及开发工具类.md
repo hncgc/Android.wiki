@@ -8,7 +8,7 @@ Android 库及开发工具类
 [Android工具类](http://www.apkbus.com/blog-901770-76998.html)  
  
 [开发人员不得不用的工具这里几乎都已经总结，在这里面很好的一个库  
-Android开发人员不得不收集的代码(持续更新中)](https://github.com/Blankj/AndroidUtilCode)  
+Android开发人员不得不收集的代码(持续更新中)AndroidUtilCode](https://github.com/Blankj/AndroidUtilCode)  
 
 [utilcode](https://github.com/Blankj/AndroidUtilCode/blob/master/utilcode/README-CN.md)  
 
