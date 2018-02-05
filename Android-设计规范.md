@@ -33,4 +33,9 @@ Android 设计规范
 
 [project_and_code_guidelines](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md)  
 
- 
+[Google Java编程风格指南](http://www.hawstein.com/posts/google-java-style.html)  
+
+Categories
+http://www.hawstein.com/categories.html
+
+[google官方android编码风格规范](http://www.360sdn.com/2013/android_0517/144.html)  
