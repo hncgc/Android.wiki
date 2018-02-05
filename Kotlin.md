@@ -1,5 +1,6 @@
 Kotlin
 ===
+[《Kotlin for android developers》中文版翻译](https://www.ctolib.com/docs//sfile/kotlin-for-android-developers-zh/index.html)  
 
 [Kotlin 资源大全 - 学 Kotlin 看这一篇教程就够了](http://blog.csdn.net/cenzr/article/details/72674849)  
 
