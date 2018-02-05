@@ -70,13 +70,24 @@ Android Gradle权威指南
 
 [Gradle编译生成不同的版本，动态设定应用标题 / 应用图标 / 替换常量](http://blog.csdn.net/xx326664162/article/details/51508132)  
 
-[Android Studio -使用 Gradle打包多版本APK——buildTypes和productFlavors](http://blog.csdn.net/xx326664162/article/details/48467343)
-
 [AndroidStudio下BuildTypes和ProductFlavors动态编译并重命名apk](http://blog.csdn.net/angusing/article/details/47721765) 
 
+多渠道打包
+---  
 [Android Studio系列教程六--Gradle多渠道打包](http://blog.csdn.net/ljchlx/article/details/43059467)  
 
 [使用gradle的productFlavors实现Android项目多渠道打包](http://blog.csdn.net/lj402159806/article/details/54947658)  
 
+[Android Studio -使用 Gradle打包多版本APK——buildTypes和productFlavors](http://blog.csdn.net/xx326664162/article/details/48467343)
+
+[Android高阶之Android studio-友盟多渠道打包方式](http://blog.csdn.net/chenliguan/article/details/51066933)
+
+[[Android Studio] Android studio 多渠道打包(超简洁版)](http://www.cnblogs.com/0616--ataozhijia/p/4203997.html)  
+
+[在AS中gradle多渠道打包应用](https://my.oschina.net/gef/blog/603991)  
+
+[Android Proguard混淆打包经验总结](http://blog.csdn.net/u011459799/article/details/52637214?hmsr=toutiao.io&utm_medium=toutiao.io&utm_source=toutiao.io)  
+
+[Android Studio利用Gradle删除没有使用到的资源和代码文件](http://www.cnblogs.com/tianzhijiexian/p/4457763.html)  
 
 
