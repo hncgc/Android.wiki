@@ -31,9 +31,8 @@ https://github.com/Carson-Ho/Demo_Service
 https://github.com/Carson-Ho/Demo_Service/tree/719e3b9ffd5017c334cdfdaf45b6a72776a2066a  
 
 [Android：远程服务Service（含AIDL & IPC讲解）](https://www.jianshu.com/p/34326751b2c6)  
-
-[•客户端：Github_RemoteService_Client] (https://github.com/Carson-Ho/Service_Client)  
-[•服务端：Github_RemoteService_Server] (https://github.com/Carson-Ho/Service_Server)  
+[客户端：Github_RemoteService_Client] (https://github.com/Carson-Ho/Service_Client)  
+[服务端：Github_RemoteService_Server] (https://github.com/Carson-Ho/Service_Server)  
 
 [Android 多线程 解析：IntentService（含源码解析）](https://www.jianshu.com/p/8a3c44a9173a)  
 
