@@ -20,3 +20,7 @@ diycode
 [Android 业务组件化开发实践](https://www.diycode.cc/topics/362)  
 
 [Android-Session-Slides](https://github.com/MDCC2016/Android-Session-Slides/blob/master/02-From.Containerization.To.Modularity.pdf)  
+
+[Android MVVM 应用框架](https://juejin.im/entry/58c63e64ac502e00620b98b5)  
+
+
