@@ -1,5 +1,7 @@
 Android 控件与自定义控件
 ---
+[android设置Activity背景色为透明的3种方法](http://blog.csdn.net/lily9/article/details/11983221)  
+
 xmlCustomView
 https://github.com/ctmwd/xmlCustomView
 
