@@ -104,6 +104,8 @@
   
 [Android 消息处理机制](https://github.com/hncgc/Android/wiki/Android-%E6%B6%88%E6%81%AF%E5%A4%84%E7%90%86%E6%9C%BA%E5%88%B6)  
 
+[Android 消息推送](https://github.com/hncgc/Android/wiki/Android-%E6%B6%88%E6%81%AF%E6%8E%A8%E9%80%81)  
+
 [沉浸式状态栏](https://github.com/hncgc/pccbAndroidApp/wiki/%E6%B2%89%E6%B5%B8%E5%BC%8F%E7%8A%B6%E6%80%81%E6%A0%8F)  
 
 [输入过滤](https://github.com/hncgc/pccbAndroidApp/wiki/%E8%BE%93%E5%85%A5%E8%BF%87%E6%BB%A4)
