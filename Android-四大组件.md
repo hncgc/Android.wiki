@@ -10,6 +10,8 @@ Activity
 
 [Android：手把手教你 实现Activity 与 Fragment 相互通信（含Demo）](https://www.jianshu.com/p/825eb1f98c19)  
 
+[Android开发：5分钟解析Activity&Fragment生命周期](https://www.jianshu.com/p/b1ff03a7bb1f)  
+
 BroadcastReceiver
 ---
 [Android四大组件：BroadcastReceiver史上最全面解析](https://www.jianshu.com/p/ca3d87a4cdf3)  
