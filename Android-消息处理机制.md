@@ -66,5 +66,11 @@ http://blog.csdn.net/lucifer821031/article/details/2064541
 
 [runOnUiThread更新主线程](https://www.cnblogs.com/wanqieddy/p/4153203.html) 
 
+AsyncTask
+---
+[Android ：AsyncTask最详细使用教程](https://juejin.im/entry/5a78fba3f265da4e9673d4b8)  
+建议先下载源码再看：Carson_Ho的Github地址：AsyncTask https://github.com/Carson-Ho/MultiThread_learning
 
-[android设置Activity背景色为透明的3种方法]（http://blog.csdn.net/lily9/article/details/11983221）  
+[Android 多线程：AsyncTask的原理 及其源码分析](https://www.jianshu.com/p/37502bbbb25a)
+
+
