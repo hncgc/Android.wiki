@@ -27,6 +27,8 @@ Android优秀博客
 [张兴业的博客](http://blog.csdn.net/xyz_lmn)  
 [夏安明](http://blog.csdn.net/xiaanming)  
 [刘望舒](http://blog.csdn.net/itachi85)  
+[Carson_Ho的安卓开发笔记](https://www.jianshu.com/u/383970bef0a0)  
+Github：https://github.com/Carson-Ho
 
 [GitHub上受欢迎的Android UI Library](https://www.jianshu.com/p/2a9cd3cbee6a)  
 
