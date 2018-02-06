@@ -1,5 +1,23 @@
 Android 收藏
 ---
+[Googlesamples源码网站](https://github.com/googlesamples)  
+Android系统每次推出一些新特性，Google都会写一些Demo放在Github上，对于想要了解新特性怎么玩的同学，肯定不能错过它。  
+
+https://www.codota.com/  
+如果你不知道一个Android的类怎么用，可以在Codota上面快速的找到很多不错的示例代码。
+
+https://android-arsenal.com/  
+你是否还在为找不到合适的开源库而苦恼，Android Arsenal这个网站已经帮你做了一定的分类，可以帮你提高不少效率。  
+
+https://android.googlesource.com/  
+Android所有的源代码都在这里，只需找到对应想要的模块，用Git克隆下来即可。比如，我想要的framework代码。  
+
+https://github.com/google/android-classyshark  
+Classyshark，轻松查看apk内部每个包的方法数，用了哪些开源库，同样拿知乎开刀做例子。  
+
+性能优化  
+http://hukai.me/  
+胡凯，腾讯开发者，翻译了一系列的Google Android性能优化典范的文章。  
 
 [ETTody新闻云](https://www.ettoday.net/)  
 
