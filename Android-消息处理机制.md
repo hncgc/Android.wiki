@@ -14,4 +14,57 @@ Android 消息处理机制
 
 [Android Handler详细使用方法实例](http://www.codeceo.com/article/android-handler-usage.html)  
 
+
+Java Message Service （JMS）介绍
+http://blog.csdn.net/lucifer821031/article/details/2064541
+
+[Android中Message参数传递](http://blog.csdn.net/generallizhong/article/details/53018783)  
+
+[Bundle数据通过Message传送](http://blog.csdn.net/baidu_24169397/article/details/44921827)  
+
+[Android中Message传递参数(bundle setData方式传递)](http://blog.csdn.net/rongwenbin/article/details/46983757)  
+
+[Android 异步消息处理机制 让你深入理解 Looper、Handler、Message三者关系](http://blog.csdn.net/lmj623565791/article/details/38377229)
+
+[Android 基于Message的进程间通信 Messenger完全解析](http://blog.csdn.net/lmj623565791/article/details/47017485)  
+
+[Android事件分发机制详解：史上最全面、最易懂](https://www.jianshu.com/p/38015afcdb58)  
+
+[android Activity runOnUiThread() 方法使用](https://www.cnblogs.com/zhaoyanjun/archive/2016/05/11/5483221.html)  
+
+    public class MainActivity extends AppCompatActivity {
+ 
+        @Override
+        protected void onCreate(Bundle savedInstanceState) {
+            super.onCreate(savedInstanceState);
+            setContentView(R.layout.activity_main);
+     
+            //创建一个线程
+            new Thread(new Runnable() {
+     
+                @Override
+                public void run() {
+ 
+                    //延迟两秒
+                    try {
+                        Thread.sleep( 2000 );
+                    } catch (InterruptedException e) {
+                        e.printStackTrace();
+                    }
+ 
+                    runOnUiThread(new Runnable() {
+                        @Override
+                        public void run() {
+                            Toast.makeText(MainActivity.this, "hah", Toast.LENGTH_SHORT).show();
+                        }
+                    });
+ 
+                }
+            }).start();
+        }
+    }
+
+[runOnUiThread更新主线程](https://www.cnblogs.com/wanqieddy/p/4153203.html) 
+
+
 [android设置Activity背景色为透明的3种方法]（http://blog.csdn.net/lily9/article/details/11983221）  
