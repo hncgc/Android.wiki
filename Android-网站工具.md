@@ -203,45 +203,69 @@ Android 网站工具
 
 [Android Interview](http://www.jackywang.tech/AndroidInterview-Q-A/)  
 
-
-（12）屏幕适配  
-
-[]()  
-
-[]()  
-
-[]()  
-
-[]()  
-
-[]()  
-
 （11）快速开发经验  
 
-[]()  
+[Android 开发最佳实践，让你少走弯路](https://mp.weixin.qq.com/s/p811AN6BnYkYpHVuS0Adaw)  
 
-[]()  
+[整洁代码之道——重构 - OPEN 开发经验库](http://www.open-open.com/lib/view/open1498721238426.html)  
 
-[]()  
+[15个技术类公众微信号](https://mp.weixin.qq.com/s?__biz=MjM5NzA1MTcyMA==&mid=402665544&idx=4&sn=4b9ec51c14d3d2969ba3c3aa5035a900&scene=21#wechat_redirect)  
 
-[]()  
+（12）屏幕适配  
+重点推荐我总结的Android适配那三篇文章，请点击链接：  
 
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
+[Android适配全面详解](https://www.jianshu.com/c/b5d1ce82ee2d)  
+
+[Android 屏幕适配解决方案 - 简书](https://www.jianshu.com/p/ec5a1a30694b)  
+
+[Android屏幕适配全攻略(最权威的官方适配指导) - CSDN博客](http://blog.csdn.net/zhaokaiqiang1992/article/details/45419023)  
+
+[Android屏幕适配全攻略(最权威的官方适配指导) - 享受技术带来的快乐 - CSDN博客](http://blog.csdn.net/jdsjlzx/article/details/45891551)  
+
+[android机型适配终极篇 - CSDN博客](http://blog.csdn.net/dfskhgalshgkajghljgh/article/details/50564682)  
+
+[mmin18/FlexLayout:适配屏幕的库](https://github.com/mmin18/FlexLayout)  
+
+（13）Android应用右上角的角标的库
+
+[为应用添加角标（Badge）](https://www.jianshu.com/p/230736ba5e0d)  
+
+[Android系统 应用图标显示未读消息数(BadgeNumber) 桌面app图标的角标显示](http://blog.csdn.net/xx326664162/article/details/51082574)  
+
+[leolin310148/ShortcutBadger](https://github.com/leolin310148/ShortcutBadger)  
+
+[xuyisheng/ShortcutHelper](https://github.com/xuyisheng/ShortcutHelper)  
+
+（14）使用安卓原生功能实现的一些效果  
+
+[利用 Android 系统原生 API 实现分享功能 - 简书](https://www.jianshu.com/p/1d4bd2c5ef69)  
+
+[SocialHelper: 不使用三方sdk实现QQ,微信,微博登陆和分享](https://github.com/arvinljw/SocialHelper?utm_source=gank.io&utm_medium=email)  
+
+（15）三方SDK  
+
+[友盟分享和登陆问题汇总](http://bbs.umeng.com/thread-17764-1-1.html)  
+
+[友盟+ SDK和文档](http://www.umeng.com/codecenter.html)  
+
+[Mob官网 - 中国最大的移动开发者服务平台](http://www.mob.com/)  
+
+[快速集成 | Mob文档中心](http://wiki.mob.com/sdk-share-android-3-0-0/)  
+
+[腾讯QQ登陆分享接入开放平台|众创空间](http://open.qq.com/)  
+
+[移动应用接入wiki索引 - 腾讯开放平台](http://wiki.open.qq.com/wiki/%E7%A7%BB%E5%8A%A8%E5%BA%94%E7%94%A8%E6%8E%A5%E5%85%A5wiki%E7%B4%A2%E5%BC%95)  
+
+[环信即时通讯云](http://www.easemob.com/download/im)  
+
+[环信EaseUI 使用指南 [环信开发文档]](http://docs.easemob.com/im/200androidclientintegration/135easeuiuseguide)  
+
+[Bmob后端云](https://www.bmob.cn/)  
+
+[涂图 TUTUCLOUD- 领先的视频图像服务商](https://tutucloud.com/)  
+
+（16）kotlin学习  
+
 []()  
 []()  
 []()  
