@@ -212,8 +212,8 @@ Android 网站工具
 [15个技术类公众微信号](https://mp.weixin.qq.com/s?__biz=MjM5NzA1MTcyMA==&mid=402665544&idx=4&sn=4b9ec51c14d3d2969ba3c3aa5035a900&scene=21#wechat_redirect)  
 
 （12）屏幕适配  
-重点推荐我总结的Android适配那三篇文章，请点击链接：  
 
+重点推荐我总结的Android适配那三篇文章，请点击链接：  
 [Android适配全面详解](https://www.jianshu.com/c/b5d1ce82ee2d)  
 
 [Android 屏幕适配解决方案 - 简书](https://www.jianshu.com/p/ec5a1a30694b)  
@@ -406,14 +406,13 @@ Android 网站工具
 
 [新版Bintray-极简上传Library到JCenter，可上传自定义maven仓库 | yangjiang](http://yangchaojiang.cn/2017/08/26/bintray-release-blog/)  
 
-
 （7）eclipse下载和使用有关  
 
 [Eclipse Luna SR2 Packages | eclipse官网](http://www.eclipse.org/downloads/packages/release/Luna/SR2)  
 
-[最新Android开发环境（Eclipse+ADT+5.0）](http://blog.csdn.net/lincyang/article/details/42029257  
+[最新Android开发环境（Eclipse+ADT+5.0）](http://blog.csdn.net/lincyang/article/details/42029257)  
 
-[Eclipse搭建Android开发环境（安装ADT，Android4.4.2） - CSDN博客](http://blog.csdn.net/zht666/article/details/29837777   
+[Eclipse搭建Android开发环境（安装ADT，Android4.4.2） - CSDN博客](http://blog.csdn.net/zht666/article/details/29837777)   
 
 [在Eclipse添加Android兼容包( v4、v7 appcompat ) - 陈哈哈 - 博客园](http://www.cnblogs.com/kissazi2/p/3644848.html)  
 
@@ -431,9 +430,9 @@ Android 网站工具
 
 （9）git及github有关  
 
-[Git及GitHub快速入门图文全面详解（30分钟学会）]https://www.jianshu.com/p/3f12bd3ccf2a)  
+[Git及GitHub快速入门图文全面详解（30分钟学会）](https://www.jianshu.com/p/3f12bd3ccf2a)  
 
-[Git客户端 下载官网]https://git-scm.com/downloads)  
+[Git客户端 下载官网](https://git-scm.com/downloads)  
 
 [TortoiseGit 下载官网（可视化的git管理工具）](https://tortoisegit.org/)  
 
