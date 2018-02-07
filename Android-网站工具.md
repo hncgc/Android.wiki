@@ -537,23 +537,115 @@ Android 网站工具
 
 [在线XML转JSON,JSON转XML-BeJSON.com](https://www.bejson.com/xml2json/)  
 
+（14）混合开发框架（html5开发Android app，web app开发）  
 
-[]()  
+[谷歌官方的Web app开发文档网站](https://developers.google.cn/web/)  
 
-[]()  
+[DCloud - HBuilder、5+、mui、流应用、HTML5专家](http://www.dcloud.io/)  
 
-[]()  
+[腾讯的QMUI官网，支持web,ios,android开发](http://qmuiteam.com/)  
 
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
+[前端MUI框架（做APP专用）](http://dev.dcloud.net.cn/mui/)  
+
+[github: dcloudio/mui: 框架](https://github.com/dcloudio/mui/)  
+
+[Amaze UI | 中国首个开源 HTML5 跨屏前端框架](http://amazeui.org/)  
+
+[大前端_关注前端开发](http://www.daqianduan.com/)  
+
+[前端框架 | Element 做web app框架](http://element.eleme.io/#/zh-CN/component/installation)  
+
+[FrozenUI - 专注于移动web的UI框架](http://frozenui.github.io/)  
+
+[前端框架--Discover Meteor 中文版](http://zh.discovermeteor.com/chapters/introduction/)  
+
+[最适合小团队的移动WebApp框架](https://w3ctech.com/topic/1646)  
+
+[PhoneGap中文网](http://www.phonegap100.com/)  
+
+[TGuide web前端代码规范](http://tguide.qq.com/main/index.htm)  
+
+[layui开发使用文档 - 入门指南](http://www.layui.com/doc/)  
+
+
+三、Java  
+
+（1）unicode编码有关  
+
+[Unicode®字符百科](https://unicode-table.com/cn/#control-character)  
+
+[Emoji unicode 查询](https://apps.timwhitlock.info/emoji/tables/unicode#block-2-dingbats)  
+
+[完整的 Emoji V5.0 列表查询](http://www.unicode.org/emoji/charts/full-emoji-list.html)  
+
+[Emoji 样式表](https://www.webpagefx.com/tools/emoji-cheat-sheet/)  
+
+（2）注解、依赖注入学习  
+
+[Android中使用AbstractProcessor在编译时生成代码 - CSDN博客](http://blog.csdn.net/industriously/article/details/53932425)  
+
+（3）多线程  
+
+[深入剖析java并发之阻塞队列LinkedBlockingQueue与ArrayBlockingQueue](http://blog.csdn.net/javazejian/article/details/77410889)  
+
+[Java多线程学习（吐血超详细总结）](http://blog.csdn.net/evankaka/article/details/44153709#t0)  
+
+（4）其他  
+
+[正则表达式说明_w3cschool](https://www.w3cschool.cn/regexp/tfua1pq5.html)  
+
+[Java 正则表达式详解 - 程序员干货 - SegmentFault](https://segmentfault.com/a/1190000009162306)  
+
+[知道这20个正则表达式 能让你少写1,000行代码_慕课手记](http://www.imooc.com/article/7615)  
+
+[8种常见的Java不规范代码 - 51CTO.COM](http://developer.51cto.com/art/201209/357242.htm)  
+
+[30分钟入门Java8之lambda表达式_慕课手记](http://www.imooc.com/article/9303)  
+
+[Android后端服务器的搭建 - farley-fu - 博客园](https://www.cnblogs.com/fuyangyang/p/5479217.html)  
+
+[JetBrains官网](https://www.jetbrains.com/)  
+
+[Base64 in Java 8 - It's Not Too Late To Join In The Fun](https://www.javacodegeeks.com/2014/04/base64-in-java-8-its-not-too-late-to-join-in-the-fun.html)  
+
+[外网访问自己的tomcat - zhujiaxing666666的专栏 - 博客频道 - CSDN.NET](http://blog.csdn.net/zhujiaxing666666/article/details/8997373)  
+
+[开源jar包学习 - 成长的道路我们一起走过…… - 博客频道 - CSDN.NET](http://blog.csdn.net/songyongfeng/article/category/918233)  
+
+四、图标  
+
+（1）思维导图，UML图，原型图  
+
+[ProcessOn - 免费在线作图，实时协作](https://www.processon.com/)  
+
+[Sketch--易用的矢量设计工具，UI设计更简单高效](http://www.sketchcn.com/)  
+
+[Mockplus 做原型，更快，更简单！](https://www.mockplus.cn/)  
+
+[墨刀 — 强大易用的原型设计与协同工具](https://modao.cc/)  
+
+[幕布 - 极简大纲笔记 | 一键生成思维导图](https://mubu.com/)  
+
+[百度脑图－便捷的思维工具](http://naotu.baidu.com/home)  
+
+[Zeplin：为设计师和前端而生的协作应用_36氪](http://36kr.com/p/5036576.html)  
+
+[Cacoo 产品经理第一制图神器](https://cacoo.com/)  
+
+[告别切图标注-Sketch/PS+Zeplin-UI中国-专业用户体验设计平台](http://www.ui.cn/detail/151088.html)  
+
+[PxCook - 自动标注工具](http://www.fancynode.com.cn/pxcook)  
+
+（2）在线图标  
+
+[Iconfont-阿里巴巴矢量图标库](http://iconfont.cn/plus/search/index?q=%E6%B0%94%E6%B3%A1&page=3)  
+
+[IconPng.com 爱看图标网，免费中文图标搜索引擎！](http://www.iconpng.com/)  
+
+
+
+
+
+
+
+
