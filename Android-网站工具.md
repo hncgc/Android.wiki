@@ -643,6 +643,49 @@ Android 网站工具
 [IconPng.com 爱看图标网，免费中文图标搜索引擎！](http://www.iconpng.com/)  
 
 
+（3）图形转换和制作有关  
+
+[Online Image Vectorizer](https://www.vectorizer.io/)  
+
+[Android Button Maker](http://angrytools.com/android/button/)  
+
+[位图快速转矢量图的5种方法 - 简书](http://www.jianshu.com/p/456157dfe0b0#)  
+
+[在线免费位图转矢量图-vectormagic | 有趣网址之家 – 收藏全球最有趣的网站](http://youquhome.com/1030/)  
+
+[位图转矢量图软件_Vector MagicV1.15下载_飞翔下载](http://www.52z.com/soft/97687.html)  
+
+[使用SVG图片格式 - Android移动开发技术文章_手机开发 - 红黑联盟](http://www.2cto.com/kf/201512/455638.html)  
+
+[Android SVG to VectorDrawable](http://inloop.github.io/svg2android/)  
+
+[8个实用的SVG工具_网页设计_酷勤网](http://www.kuqin.com/shuoit/20141111/343160.html)  
+
+[智图--在线制作webp](http://zhitu.isux.us/)  
+
+[在线压缩图片和GIF动画文件](http://www.iloveimg.com/zh_cn/compress-image/compress-gif)  
+
+[图片压缩，在线图片压缩，GIF压缩，PNG压缩，在线压缩](http://www.tuhaokuai.com/)  
+
+[在线图片压缩工具(jpg、png、gif)无损压缩50%](http://www.yasuotu.com/)  
+
+[ico图标制作,在线Favicon.ico制作转换工具,实时预览ico生成效果,ico图标下载](http://www.faviconico.org/)  
+
+[GIF5官网-gif在线制作_gif制作软件_搞笑gif动态图片制作](http://www.gif5.net/)  
+
+（4）数学公式有关  
+
+[趣涂在线函数画图 - 小巧灵活的在线绘图应用，支持不等式与隐函数作图！在线探索各种函数图形](http://www.zizhujy.com/zh-cn/FunctionGrapher)  
+
+[Desmos图形计算器](https://www.desmos.com/calculator)  
+
+[在线数学函数图形计算器_uahoo_新浪博客](http://blog.sina.com.cn/s/blog_4bc7d49f01014r1u.html)  
+
+[在线尝试绘制贝塞尔曲线](http://bezier.method.ac/)  
+
+
+
+
 
 
 
