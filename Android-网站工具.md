@@ -296,7 +296,7 @@ Android 网站工具
 
 [AndroidStudio插件 -- LayoutFormat,格式化你的xml并将硬编码的字... - 简书](http://www.jianshu.com/p/87a413d7c8a7)  
 
-[Android Studio 插件整理 - duboo - 博客园](http://www.cnblogs.com/dubo-/p/5649446.html  
+[Android Studio 插件整理 - duboo - 博客园](http://www.cnblogs.com/dubo-/p/5649446.html)  
 
 [Android Studio插件整理 - 宏亮的专栏 - 博客频道 - CSDN.NET](http://blog.csdn.net/liang5630/article/details/51867553)  
 
@@ -309,6 +309,26 @@ Android 网站工具
 [Genymotion的安装与使用（附百度云盘下载地址，全套都有，无需注册Genymotion即可使用） - CSDN博客](http://blog.csdn.net/scythe666/article/details/70216144)  
 
 [Genymotion下载新的版本无法使用的解决方法 - 简书](http://www.jianshu.com/p/f8fe6ab1e03c#)  
+
+（2）gradle使用有关  
+
+[Gradle官网下载地址](http://services.gradle.org/distributions/)  
+
+[谷歌官方开发文档关于gradle介绍](https://developer.android.google.cn/studio/releases/gradle-plugin.html)  
+
+[Gradle 项目自动化建构工具下载/教程/网盘地址 - Gradle for Android Studio](http://gradle.android-studio.org/)  
+
+[android studio gradle 两种更新方法更新 - 罗锐原 - 博客园](http://www.cnblogs.com/luoruiyuan/p/6527995.html)  
+
+[Gradle User Guide 中文版](https://dongchuan.gitbooks.io/gradle-user-guide-/)  
+
+[深入理解Android之Gradle - Innost的专栏 - CSDN博客](http://blog.csdn.net/innost/article/details/48228651)  
+
+[Gradle学习系列](http://www.cnblogs.com/davenkin/p/gradle-learning-1.html)  
+
+[用AndroidStudio开发自定义 Gradle plugin](http://www.iot-online.com/art/2017/030651634.html)  
+
+[Gradle实践之自定义打包jar+Log开关自动关闭 | UncleChen的博客](http://unclechen.github.io/2015/10/25/Gradle%E5%AE%9E%E8%B7%B5%E4%B9%8B%E6%89%93%E5%8C%85jar+Log%E5%BC%80%E5%85%B3%E8%87%AA%E5%8A%A8%E5%85%B3%E9%97%AD/)  
 
 []()  
 
