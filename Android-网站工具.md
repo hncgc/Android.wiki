@@ -155,23 +155,77 @@ Android 网站工具
 
 [OPPO开放平台](https://open.oppomobile.com/)  
 
-（7）自定义View博客
+（7）自定义View博客  
+
+[自定义View绘制“折线图” - danfengw的博客 - CSDN博客](http://blog.csdn.net/danfengw/article/details/49105599)  
+
+（8）二维码,条码处理的库及文章  
+
+[BGAQRCode-Android: 扫描二维码、条形码、相册获取图片后识别、生成带Logo二维码、支持微博微信,QQ二维码扫描样式](https://github.com/bingoogolapple/BGAQRCode-Android)  
+
+（9）安卓开发遇到的问题汇总  
+
+[eclipse开发中经常遇到的问题汇总](http://blog.csdn.net/breeze666/article/details/8690022)  
+
+[使用Google Volley及遇到的坑](http://blog.csdn.net/shareus/article/details/51644516)  
+
+[Android冷知识点（持续更新）](https://zhuanlan.zhihu.com/p/30879859?utm_medium=social&utm_source=qq)  
+
+[Android进程保活招式大全 - DEV CLUB](http://dev.qq.com/topic/57ac4a0ea374c75371c08ce8)  
+
+[Android 开发中，有哪些坑需要注意？](https://www.zhihu.com/question/27818921)  
+
+[GodBlessYou----修复app崩溃异常](https://github.com/ximsfei/GodBlessYou/blob/master/README_CN.md)  
+
+[Android权限问题整理 非常全面_慕课手记](http://www.imooc.com/article/8853)  
+
+（10）面试+求职  
+
+[阿里、腾讯、百度、华为、京东、搜狗和滴滴最新面试题汇集](http://mp.weixin.qq.com/s?__biz=MzIyMjQ0MTU0NA==&mid=2247484617&idx=1&sn=3734e643d241ac9615424dd44462ee2d&chksm=e82c3deedf5bb4f82e7be0823739774a0a2cf8372284c8409471c2752fea1f367ca3f6857795&mpshare=1&scene=23&srcid=1128DKotEvTe4dheaTextbqp#rd)  
+
+[2017 年初、阿里、腾讯、百度、华为、京东、搜狗和滴滴面试题汇集（更新篇）](https://zhuanlan.zhihu.com/p/26327485)  
+
+[2017 年初、阿里、腾讯、百度、华为、京东、搜狗和滴滴面试题汇集（更新篇）](https://mp.weixin.qq.com/s/pw_R5ItIXYtGFMaX1ig-6w)  
+
+[2017下半年，一二线互联网公司Android面试题汇总](https://zhuanlan.zhihu.com/p/30016683?utm_source=qq&utm_medium=social)  
+
+[Android 开发面试 “108” 问 - DiyCode](https://www.diycode.cc/topics/993)  
+
+[面试题汇总LRH1993/android_interview: gitbook地址](https://github.com/LRH1993/android_interview)  
+
+[Android 面试指南：我们需要怎样的工程师，我们需要成为怎样的工程师？](https://mp.weixin.qq.com/s?__biz=MzU4MjAzNTAwMA==&mid=2247483781&idx=2&sn=c5ef46cea309df058d2b168fada6dec0&chksm=fdbf32d2cac8bbc4b7f373c76bfc4d2447717634fdbc5afae565cca92551bfd152b329d5e103#rd)  
+
+[如何写好技术简历 —— 实例、模板及工具 | @Get社区](http://get.ftqq.com/744.get)  
+
+[大龄程序员的界定 - zhangtian6691844的博客 - CSDN博客](http://blog.csdn.net/zhangtian6691844/article/details/51741271)  
+
+[AweiLoveAndroid/AndroidInterview-Q-A:](https://github.com/AweiLoveAndroid/AndroidInterview-Q-A)  
+
+[Android Interview](http://www.jackywang.tech/AndroidInterview-Q-A/)  
+
+
+（12）屏幕适配  
 
 []()  
+
 []()  
+
 []()  
+
 []()  
+
 []()  
+
+（11）快速开发经验  
+
 []()  
+
 []()  
+
 []()  
+
 []()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
+
 []()  
 []()  
 []()  
