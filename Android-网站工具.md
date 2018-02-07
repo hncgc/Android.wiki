@@ -330,6 +330,38 @@ Android 网站工具
 
 [Gradle实践之自定义打包jar+Log开关自动关闭 | UncleChen的博客](http://unclechen.github.io/2015/10/25/Gradle%E5%AE%9E%E8%B7%B5%E4%B9%8B%E6%89%93%E5%8C%85jar+Log%E5%BC%80%E5%85%B3%E8%87%AA%E5%8A%A8%E5%85%B3%E9%97%AD/)  
 
+（3）成为经理必看网站  
+
+[人人都是产品经理 | 产品经理、产品爱好者学习交流平台](http://www.woshipm.com/)  
+
+[产品大牛 | 让产品工作更简单,原型托管,在线PRD,需求池](http://www.pmdaniu.com/navigate)  
+
+[中国第一产品经理人气组织](http://www.pmcaff.com/)  
+
+[互联网的一些事-最有料的互联网资讯!](http://www.yixieshi.com/)  
+
+[经理人分享-职场人不可或缺的行动指引，经理人创新思维的共享平台](http://www.managershare.com/)  
+
+[程序师](http://www.techug.com/)  
+
+[1024搜索-程序员专用搜索引擎](https://1024ss.com/)  
+
+[看雪学院](https://www.pediy.com/)  
+
+[吾爱破解 - LCG - LSG|安卓破解|病毒分析|破解软件|www.52pojie.cn](https://www.52pojie.cn/forum.php)  
+
+[在线工具 - 程序员的工具箱](http://tool.lu/)  
+
+[在线编程及其学习平台 - 推酷](http://www.tuicool.com/articles/3eUVRn)  
+
+[产品大牛-汇聚产品经理常用网站及资源](http://pmdaniu.com/)  
+
+[Mockplus 做原型，更快，更简单！](https://www.mockplus.cn/)  
+
+[2014-2015中国Android手机市场研究报告（全文）_调研中心专项研究-中关村在线](http://zdc.zol.com.cn/505/5056019_all.html)  
+
+[Principle - Animated Design](http://principleformac.com/)  
+
 []()  
 
 []()  
