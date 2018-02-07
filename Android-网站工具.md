@@ -487,6 +487,55 @@ Android 网站工具
 
 [倍洽--团队沟通与智能化工作流工具](https://bearychat.com/)  
 
+（12） 免费接口  
+
+[快速在线制作json接口，从此写项目引入接口就简单多了](https://www.jianshu.com/p/3b8a7faf3bf6)  
+
+[快递接口demo](http://www.kuaidi100.com/query?type=yuantong&postid=11111111111)  
+
+[京东万象_API数据接口](https://wx.jcloud.com/api)  
+
+[菜谱大全_应用开发_API数据_京东万象](https://wx.jcloud.com/market/datas/18/11072)  
+
+[和风天气 | 更专业的天气预报服务接口](https://www.heweather.com/)  
+
+[apicloud 开放api数据接口平台](http://www.apicloud.com/modulestore)  
+
+[有道翻译API说明文档](http://ai.youdao.com/docs/api.html)  
+
+[JSON API免费接口-BeJSON.com](http://www.bejson.com/knownjson/webInterface/)  
+
+[各大音乐网站接口](https://mrxn.net/yyshare/343.html)  
+
+[免费接口API - AndyLizh的专栏 - 博客频道 - CSDN.NET](http://blog.csdn.net/gebitan505/article/details/14122707)  
+
+[API Store_为开发者提供最全面的API服务](http://apistore.baidu.com/)  
+
+[兑吧－运营积分商城免费接口](http://www.duiba.com.cn/)  
+
+（13）json工具  
+
+[Mocky: 在线编写http返回的json数据](https://www.mocky.io/)  
+
+[JSON在线编辑器](http://www.qqe2.com/)  
+
+[校验和格式化json的网站](http://jsonlint.qqe2.com/)  
+
+[JSON在线视图查看器(Online JSON Viewer)](http://www.bejson.com/jsonviewernew/)  
+
+[在线代码格式化](http://tool.oschina.net/codeformat/json)  
+
+[在线JSON校验格式化工具（Be JSON）](https://www.bejson.com/)  
+
+[开发工具箱 - 走南闯北，千锤百炼](http://www.box3.cn/)  
+
+[在线工具 - 程序员的工具箱](http://tool.lu/)  
+
+[dp和px换算工具](http://labs.rampinteractive.co.uk/android_dp_px_calculator/)  
+
+[在线JSON字符串转Java实体类(POJO)-BeJSON.com](https://www.bejson.com/json2javapojo/)  
+
+[在线XML转JSON,JSON转XML-BeJSON.com](https://www.bejson.com/xml2json/)  
 
 
 []()  
