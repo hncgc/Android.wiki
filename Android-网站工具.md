@@ -362,6 +362,134 @@ Android 网站工具
 
 [Principle - Animated Design](http://principleformac.com/)  
 
+（4）Android源码分析网站  
+
+[Android OS 在线源代码 - https://androidos.codingsky.com](https://www.androidos.net.cn/)  
+
+[源码在线AndroidXRef](http://androidxref.com/)  
+
+[Android系统源码极速搜索引擎（OpenGrok） - michaelpp的专栏 - CSDN博客](http://blog.csdn.net/michaelpp/article/details/9258563)  
+
+[清华大学开源软件镜像站 | Tsinghua Open Source Mirror](https://mirrors.tuna.tsinghua.edu.cn/help/AOSP/)  
+
+[在线读安卓源码AndroidXRef](http://androidxref.com/)  
+
+[v7包所有代码演示demo](http://code.taobao.org/p/zhanghongliubase/diff/240/samples/Support7Demos/src/com/example)  
+
+[Android中文API合集--嵌入式linux中文站](http://www.embeddedlinux.org.cn/androidapi/)  
+
+[序言 | Android官方培训课程中文版(v0.9.5)](http://hukai.me/android-training-course-in-chinese/index.html)  
+
+（5）算法刷题网站  
+
+[LeetCode算法网站](https://leetcode.com/)  
+
+[VisuAlgo - 数据结构和算法可视化](https://visualgo.net/en)  
+
+[Codewars--在线编程挑战的网站](https://www.codewars.com/)  
+
+[猿助猿--在线编程评测学习网站](http://www.dadio.xyz/)  
+
+[exercism.io提高编程技能的网站，各种语言都有](http://exercism.io/)  
+
+[IT技术自测-ITPUB技术社区](http://selftest.itpub.net/list_15_0_0_0.html)  
+
+[一些算法刷题的网站 - Grandyang - 博客园](https://www.cnblogs.com/grandyang/p/4294788.html)  
+
+[程序员常用的刷题网站 - 简书](http://www.jianshu.com/p/df4fabc5dc74)  
+
+[GIF演示排序算法 - LuckyBrown的博客 - CSDN博客](http://blog.csdn.net/u011464124/article/details/70054204)  
+
+（6）maven工具有关  
+
+[Maven教程™](http://www.yiibai.com/maven/)  
+
+[新版Bintray-极简上传Library到JCenter，可上传自定义maven仓库 | yangjiang](http://yangchaojiang.cn/2017/08/26/bintray-release-blog/)  
+
+
+（7）eclipse下载和使用有关  
+
+[Eclipse Luna SR2 Packages | eclipse官网](http://www.eclipse.org/downloads/packages/release/Luna/SR2)  
+
+[最新Android开发环境（Eclipse+ADT+5.0）](http://blog.csdn.net/lincyang/article/details/42029257  
+
+[Eclipse搭建Android开发环境（安装ADT，Android4.4.2） - CSDN博客](http://blog.csdn.net/zht666/article/details/29837777   
+
+[在Eclipse添加Android兼容包( v4、v7 appcompat ) - 陈哈哈 - 博客园](http://www.cnblogs.com/kissazi2/p/3644848.html)  
+
+[eclipse全部版本下载](http://www.eclipse.org/downloads/packages/)  
+
+[ADT Bundle & Plugin 百度网盘下载](http://tools.android-studio.org/index.php/adt-bundle-plugin)  
+
+[Android 开发环境下载地址 -- 百度网盘 adt-bundle android-studio sdk adt 下载 - hechenghai - 博客频道 - CSDN.NET](http://blog.csdn.net/hechenghai/article/details/44724861)  
+
+[FindBugs插件的安装与使用 - - ITeye博客](http://beee.iteye.com/blog/1470698)  
+
+（8）版本控制工具  
+
+[Android Studio SVN 配置和使用方法 - 代码之家](http://www.123si.org/android/288.html)  
+
+（9）git及github有关  
+
+[Git及GitHub快速入门图文全面详解（30分钟学会）]https://www.jianshu.com/p/3f12bd3ccf2a)  
+
+[Git客户端 下载官网]https://git-scm.com/downloads)  
+
+[TortoiseGit 下载官网（可视化的git管理工具）](https://tortoisegit.org/)  
+
+[github desktop 客户端下载](https://desktop.github.com/)  
+
+
+下面的是github搭建个人博客的相关介绍，感兴趣的可以看看：
+
+[GitHub Pages | github上面的博客创建](https://pages.github.com/?spm=5176.100239.blogcont320109.32.2a59c13cNuA8Oi)  
+
+[GitLab](https://about.gitlab.com/?spm=5176.100239.blogcont320109.44.2a59c13cqYhC5u)  
+
+[如何使用10个小时搭建出个人域名而又Geek的独立博客](https://www.zhihu.com/question/39183612)  
+
+[搭建一个免费的，无限流量的Blog](http://www.ruanyifeng.com/blog/2012/08/blogging_with_jekyll.html)  
+
+[Hexo搭建技术博客](https://hexo.io/)  
+
+[WordPress简体中文网---免费搭建博客平台](https://cn.wordpress.org/)  
+
+[jekyll用法](http://jekyllrb.com/)  
+
+（10）chrome插件  
+
+[ChromeFor浏览器插件下载中心](https://www.chromefor.com/)  
+
+[35 款优雅的 Chrome 插件，不看就亏了-搜狐科技!!!](http://it.sohu.com/20170428/n491058149.shtml)  
+
+[可能是迄今为止最好的GitHub代码浏览插件](http://www.geeksense.cn/plugin/)  
+
+（11）接口文档&团队协作开发托管  
+
+[fir.im - 免费应用内测托管平台|iOS应用Beta测试分发|Android应用内测分发](https://fir.im/)  
+
+[小幺鸡，简单好用的接口文档管理工具](http://www.xiaoyaoji.cn/)  
+
+[淘宝出品的RAP文档托管平台，开源的，打开之后有详细配置文档，照着做就ok了](http://rapapi.org/platform/home.do)  
+
+[码市，代码托管平台](https://coding.net/git)  
+
+[eolinker 接口管理平台 | 业内领先的接口管理平台，让专业的接口管理变简单！](https://www.eolinker.com/#/index)  
+
+[easyapi 接口管理平台](https://www.easyapi.com/)  
+
+[MinDoc 接口文档在线管理系统，这个比较麻烦，不推荐，可以了解一下](https://www.iminho.me/)  
+
+[ShowDoc 接口托管工具，功能比较少，仅作为了解](https://www.showdoc.cc/)  
+
+[apizza 极客专属的api协作管理工具，免费的团队协作，在线模拟调试，快速生成api文档，导出离线版文档，可以试试看](http://apizza.cc/)  
+
+[CrapApi 主要是一些常用接口收集和测试之类的](http://api.crap.cn/index.do#/web/article/detail/web/PAGE/WELCOME)  
+
+[倍洽--团队沟通与智能化工作流工具](https://bearychat.com/)  
+
+
+
 []()  
 
 []()  
