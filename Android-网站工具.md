@@ -266,14 +266,26 @@ Android 网站工具
 
 （16）kotlin学习  
 
+[kotlin中文社区](http://www.kotlin.cn/)  
+
+[为什么我要改用Kotlin - kotlin社区](http://kotlinnet.com/?/article/11)  
+
+[Android Studio安装Kotlin插件 - 、不二的专栏 - CSDN博客](http://blog.csdn.net/u010675012/article/details/72590946)  
+
+[Kotlin（一）-->Android Studio配置Kotlin开发环境 - CSDN博客](http://blog.csdn.net/qq_23547831/article/details/52857346)  
+
+[Kotlin 中文文档 - 推酷](https://www.tuicool.com/articles/faqyMzE)  
+
+二、编程工具  
+
+（1）AS好用的插件，模板，模拟器  
+
 []()  
+
 []()  
+
 []()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
+
 []()  
 []()  
 []()  
