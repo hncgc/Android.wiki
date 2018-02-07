@@ -280,6 +280,36 @@ Android 网站工具
 
 （1）AS好用的插件，模板，模拟器  
 
+[全面总结Android Studio2.X的填坑指南](https://www.jianshu.com/p/965088a13333)  
+
+[全面总结Android Studio3.0填坑指南](https://www.jianshu.com/p/b45d68c98828)  
+
+[模板配置详解(提高开发效率必备技能)](https://www.jianshu.com/p/1fe87050c1ff)  
+
+[第一次使用Android Studio时做的配置](http://www.cnblogs.com/smyhvae/p/4390905.html)  
+
+[AndroidStudio设置使用 - duboo - 博客园](http://www.cnblogs.com/dubo-/p/5571515.html)  
+
+[Android Studio 模板用法与自定义模板](http://blog.csdn.net/qjay_dev/article/details/51278713)  
+
+[自定义AS模板](http://www.jcodecraeer.com/a/opensource/2015/0205/2418.html)  
+
+[AndroidStudio插件 -- LayoutFormat,格式化你的xml并将硬编码的字... - 简书](http://www.jianshu.com/p/87a413d7c8a7)  
+
+[Android Studio 插件整理 - duboo - 博客园](http://www.cnblogs.com/dubo-/p/5649446.html  
+
+[Android Studio插件整理 - 宏亮的专栏 - 博客频道 - CSDN.NET](http://blog.csdn.net/liang5630/article/details/51867553)  
+
+[Android Studio插件整理 - 简书](http://www.jianshu.com/p/c76b0d8a642d)  
+
+[吐血推荐珍藏的 Chrome 插件二 - stormzhang的专栏 - CSDN博客](http://blog.csdn.net/googdev/article/details/75024325)  
+
+[拿走不谢！22 个 Android Studio 优秀插件汇总 - FMDN - 博客园](http://www.cnblogs.com/fengmin/p/5518737.html)  
+
+[Genymotion的安装与使用（附百度云盘下载地址，全套都有，无需注册Genymotion即可使用） - CSDN博客](http://blog.csdn.net/scythe666/article/details/70216144)  
+
+[Genymotion下载新的版本无法使用的解决方法 - 简书](http://www.jianshu.com/p/f8fe6ab1e03c#)  
+
 []()  
 
 []()  
