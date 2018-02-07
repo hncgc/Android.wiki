@@ -9,79 +9,154 @@ Android 网站工具
 这些都是可以直接打开的，无需翻墙！是不是很爽？  
 
 [Android Studio 中文社区(官网)](http://www.android-studio.org/)  
+
 [Android Studio中文社区论坛](http://forum.android-studio.org/forum.php)  
+
 [Google开发者的自频道-优酷视频](http://i.youku.com/GoogleDevelopers)  
+
 [谷歌公司为中国开发者提供的视频](http://list.youku.com/albumlist/show/id_51314721.html)  
+
 [Material Design官方介绍](https://material.io/guidelines/material-design/introduction.html)  
+
 [Google Material Design的库以及文档](https://github.com/AweiLoveAndroid/material-design-icons)  
+
 [谷歌中国开发者福利：这里有你需要的所有网站和插件 | 雷锋网](https://www.leiphone.com/news/201701/kjhFnJrMJfRlL8Et.html)  
+
 [Android Developers安卓开发者文档官网中文版](https://developer.android.google.cn/index.html)  
+
 [Android Developers 谷歌官方sdk 的所有api文档](https://developer.android.google.cn/reference/classes.html)  
+
 [Google Developers](https://developers.google.cn/)  
+
 [AndroidDevTools安卓开发工具网站，开发有关的啥都有](http://www.androiddevtools.cn/)  
+
 [Android开发-Android Studio教程 - 网易云课堂](http://study.163.com/course/introduction.htm?courseId=1003130007#/courseDetail?tab=1)  
+
 [讲解Android开发的小网站，网站内容很少](http://www.android-doc.com/)  
+
 [Android开发社区 | 码库CTOLib](https://www.ctolib.com/android/)  
+
 [使用Android Studio搭建Android集成开发环境 - 资源分享 - 传智播客论坛_传智播客旗下社区 ](http://bbs.itcast.cn/thread-87055-1-1.html?rss)  
+
 [Android Studio 奇技淫巧 - CSDN博客](http://blog.csdn.net/dj0379/article/details/53350457)  
 
 （2）学习Android技术好网站  
-首先我要推荐的是腾讯课堂里面的动脑学院，一个在线教育机构，教的都是干货，我在那里听了半年，收获很大，满满的干货，也希望大家多去听听。  
+首先我要推荐的是腾讯课堂里面的动脑学院，一个在线教育机构，教的都是干货，我在那里听了半年，收获很大，满满的干货，也希望大家多去听听。 
+ 
 [Android/安卓/UI/NDK/架构/数据结构算法/性能优化 啥都有](https://ke.qq.com/course/143145&from_uin=2497727771)  
+
 [安卓巴士-安卓开发-Android开发-安卓-移动互联网门户](http://www.apkbus.com/forum.php)  
+
 [开源中国 - 找到您想要的开源项目，分享和交流](http://www.oschina.net/)  
+
 [深度开源 -- 我很喜欢的一个网站，干货满满的](http://www.open-open.com/lib/list/177)  
+
 [简书 - 创作你的创作](https://www.jianshu.com/)  
+
 [掘金 - juejin.im - 一个帮助开发者成长的社区](https://juejin.im/timeline)  
+
 [开源代码 - 泡在网上的日子](http://www.jcodecraeer.com/plus/list.php?tid=31&TotalResult=1476&PageNo=6)  
+
 [SegmentFault 一个技术问答和学习干货的网站](https://segmentfault.com/)  
+
 [AndroidXY--专门收集Android开源组件,UI,工具集合的网站](http://androidxy.com/zh)  
+
 [DiyCode - 致力于构建开发工程师高端交流分享社区](https://www.diycode.cc/)  
+
 [Android 开源项目集合](http://p.codekk.com/)  
+
 [@Get社区](http://get.ftqq.com/)  
+
 [IT大咖说 - 大咖干货，不再错过](http://www.itdks.com/)  
+
 [page15-安卓PDF书籍下载(30页之后下载不了)](http://www.java1234.com/a/javabook/andriod/list_68_15.html)  
+
 [Yalantis – 移动App开发公司. 顶级 iOS 和 Android App开发者和设计者](https://yalantis.com/)  
+
 [随便看看 - 推酷](https://www.tuicool.com/ah)  
+
 [看源社区 - 移动开发社区](http://www.see-source.com/)  
+
 [内存溢出 OutOfMemory.CN 代码分享 技术聚客 - 为程序员服务](http://outofmemory.cn/#csdn)  
+
 [开发技术前线-知乎专栏](https://zhuanlan.zhihu.com/tech-frontier)  
+
 [调试九法—软硬件错误的排查之道 - Android书籍PDF](http://www.apkbus.com/forum.php?mod=viewthread&tid=242164)  
+
 [【新版】Android技术博客精华汇总](http://www.apkbus.com/thread-313856-1-1.html)  
+
 [我赌两包辣条你没见过，实战无接口写安卓巴士博客App端](http://www.apkbus.com/blog-944603-77017.html)  
+
 [这可能是最好的RxJava 2.x 教程（完结版）](http://www.apkbus.com/blog-898535-68185.html)  
+
 [Android应用分身功能介绍 - maetelibom的博客](http://blog.csdn.net/maetelibom/article/details/52084085)  
+
 [尚硅谷《全套Java、Android、HTML5前端视频》](https://www.cnblogs.com/ios9/p/7818947.html)  
 
 （3）大神的博客网站  
 
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
+[张鸿洋大神做的网站 -玩Android- 每日推荐优质文章](http://wanandroid.com/)  
+
+[张鸿洋- CSDN博客](http://blog.csdn.net/lmj623565791/)  
+
+[郭霖的专栏](http://blog.csdn.net/guolin_blog?viewmode=contents)  
+
+[任玉刚 - CSDN博客](http://blog.csdn.net/singwhatiwanna)  
+
+[HenCoder 自定义View](http://hencoder.com/ui-1-1/)  
+
+[wolfking0608的博客 - CSDN博客](http://blog.csdn.net/wolfking0608)  
+
+[Android MultiMedia框架总结(基于6.0源码)](http://blog.csdn.net/column/details/12812.html)  
+
+（4）ndk开发  
+
+[Cygwin中文站点](http://www.cygwin.cn/)  
+
+[Cygwin安装教程(图文)_百度经验](https://jingyan.baidu.com/article/6b97984d83dfe51ca2b0bf0e.html)  
+
+[Cygwin Installation](https://cygwin.com/install.html)  
+
+[opencv之仿射变换 - OpenCV知识库](http://lib.csdn.net/article/opencv/28862)  
+
+[如果看了此文你还不懂傅里叶变换，那就过来掐死我吧【完整版】 - 文章 - 伯乐在线](http://blog.jobbole.com/70549/)  
+
+[tesseract-ocr/tesseract: OCR识别库](https://github.com/tesseract-ocr/tesseract)  
+
+（5）外包平台  
+
+[快码 - 软件开发，就找快码！认准域名Kuai.ma](https://www.kuai.ma/)  
+
+[众包就要事了了](http://www.thingok.com/)  
+
+[码市 - 基于云技术的软件外包服务平台](https://mart.coding.net/)  
+
+[欢迎来到外包通缉令 - 帮开发者赚钱，帮公司省钱](http://waibao.io/)  
+
+（6）Android应用市场  
+
+[小米应用商店](http://app.mi.com/)  
+
+[小米开放平台 - 消息推送](https://dev.mi.com/console/appservice/push.html)  
+
+[华为应用市场 - 华为官方安卓市场](http://app.hicloud.com/)  
+
+[应用宝官网](http://sj.qq.com/)  
+
+[百度手机助手](http://shouji.baidu.com/)  
+
+[豌豆荚](http://www.wandoujia.com/apps)  
+
+[安智官网](http://www.anzhi.com/)  
+
+[应用汇安卓市场](http://www.appchina.com/)  
+
+[vivo开发者平台](https://dev.vivo.com.cn/)  
+
+[OPPO开放平台](https://open.oppomobile.com/)  
+
+（7）自定义View博客
+
 []()  
 []()  
 []()  
