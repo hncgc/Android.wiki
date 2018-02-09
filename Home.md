@@ -50,6 +50,8 @@
 
 [Android 设计规范](https://github.com/hncgc/Android/wiki/Android-%E8%AE%BE%E8%AE%A1%E8%A7%84%E8%8C%83)  
 
+[Android 设计模式](https://github.com/hncgc/Android/wiki/Android-%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F)  
+
 [GreenDao3.0](https://github.com/hncgc/pccbAndroidApp/wiki/GreenDao3.0)  
 
 [Butter-Knife](https://github.com/hncgc/pccbAndroidApp/wiki/Butter-Knife)  
