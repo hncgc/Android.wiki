@@ -63,6 +63,9 @@ com
     -keepnames class com.pccb.app.bean.** { *; }
 
 ---------------------------------
+[[Android] Proguard And DexGuard](http://blog.csdn.net/arui319/article/details/18360147)
+
+[Android Proguard工具使用和配置详解   ](http://blog.csdn.net/ccpat/article/details/52059344)  
 
 
 
