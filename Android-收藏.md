@@ -15,8 +15,12 @@ Android所有的源代码都在这里，只需找到对应想要的模块，用G
 https://github.com/google/android-classyshark  
 Classyshark，轻松查看apk内部每个包的方法数，用了哪些开源库，同样拿知乎开刀做例子。  
 
-性能优化  
-http://hukai.me/  
+[Android最佳library的列表](https://snowdream.github.io/awesome-android/)  
+
+[所有开源安卓app的列表](https://github.com/pcqpcq/open-source-android-apps)  
+
+
+[性能优化](http://hukai.me/)  
 胡凯，腾讯开发者，翻译了一系列的Google Android性能优化典范的文章。  
 
 [ETTody新闻云](https://www.ettoday.net/)  
@@ -110,5 +114,18 @@ http://www.cnblogs.com/wangle12138/p/8385990.html
 [Android开发之漫漫长途 番外篇——自定义View的各种姿势1](https://www.jianshu.com/p/b9d3f56c71de)  
 [Android开发之漫漫长途 番外篇——自定义View的各种姿势2](https://www.jianshu.com/p/0a1ce27b4a7e)  
 [Android开发之漫漫长途 番外篇——内存泄漏分析与解决](https://www.jianshu.com/p/7bf61653ee16)  
+
+[jay的安卓屋-APP冷启动and热启动 ，你懂吗？](http://www.apkbus.com/blog-561682-77060.html)  
+
+[移动端APP设计趋势](http://www.apkbus.com/blog-822717-76955.html)  
+
+Retrofit2 + OkHttp3 配置及Interceptor原理
+http://www.apkbus.com/blog-847095-77045.html
+
+http://www.apkbus.com/myspaceblog-847095.html
+
+一个多年安卓开发者的一些感悟与忠告
+http://www.apkbus.com/blog-847095-72728.html
+
 
 [七本一下午就能读完的经典小说](https://www.jianshu.com/p/9d716371de0d)  
