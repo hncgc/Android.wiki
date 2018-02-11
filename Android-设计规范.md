@@ -39,3 +39,5 @@ Categories
 http://www.hawstein.com/categories.html
 
 [google官方android编码风格规范](http://www.360sdn.com/2013/android_0517/144.html)  
+
+[安卓项目指南Project guidelines](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md)  
