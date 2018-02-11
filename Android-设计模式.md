@@ -26,6 +26,7 @@ Java设计模式之20_Observer(观察者模式)()
 Java设计模式之21_Visitor(访问者模式)()  
 Java设计模式之22_Command(命令模式()  
 
+[设计模式java-design-patterns Demo 一个演示了所有已知设计模式的的Github项目](https://github.com/iluwatar/java-design-patterns)
 
 Android 工厂模式
 ---
