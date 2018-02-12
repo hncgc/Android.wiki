@@ -63,15 +63,16 @@ https://github.com/AweiLoveAndroid/HttpRequestProcessor
 
 ## 单例模式
 
+[Android中的单例模式使用场景](http://blog.csdn.net/nuobabijie730/article/details/52191150)  
+
 [Android设计模式之单例模式](https://www.cnblogs.com/zhangqie/p/6408388.html)  
-```
-定义
-单例模式是一种常用的软件设计模式。在它的核心结构中只包含一个被称为单例的特殊类。通过单例模式可以保证系统中一个类只有一个实例 。
-```
+> 定义
+> 单例模式是一种常用的软件设计模式。在它的核心结构中只包含一个被称为单例的特殊类。通过单例模式可以保证系统中一个类只有一个实例 。
 
 [Android 设计模式之 单例模式](Android 设计模式之 单例模式)  
 
 [ANDROID设计模式之单例模式的五种实现方式](http://blog.csdn.net/joeleedreamer/article/details/71717379)  
+
 > 般单例模式包含了5种写法，分别是饿汉、懒汉、双重校验锁、静态内部类和枚举
 
 [结合Android看看单例模式怎么写](https://www.jianshu.com/p/9f28b62bc206)  
