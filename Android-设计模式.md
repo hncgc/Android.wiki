@@ -28,6 +28,8 @@ Java设计模式之22_Command(命令模式()
 
 [设计模式java-design-patterns Demo 一个演示了所有已知设计模式的的Github项目](https://github.com/iluwatar/java-design-patterns)
 
+------------------
+
 Android 工厂模式
 ---
 
@@ -60,6 +62,8 @@ https://github.com/AweiLoveAndroid/HttpRequestProcessor
 ---
 
 ### 抽象工厂模式
+
+------------------
 
 ## 单例模式
 
@@ -100,6 +104,30 @@ https://github.com/AweiLoveAndroid/HttpRequestProcessor
 •单例模式一般没有接口，拓展很困难，基本都要修改源代码。
 •在Android中，如果单例模式持有Activity的Context，容易产生内存泄漏。所以尽量用ApplicationContext。
 ```
+
+------------------
+
+## 建造者模式
+
+[Android设计模式之建造者模式(Builder Pattern)](http://blog.csdn.net/hp910315/article/details/49405311)  
+
+[Android中的设计模式--建造者模式](http://blog.csdn.net/fofu33/article/details/50973172)  
+
+[浅谈Android移动架构(四)创建模式之建造者模式](https://www.jianshu.com/p/8171c5395d9b)  
+
+[Android 中的建造者模式](https://www.jianshu.com/p/a0435bbc8681)  
+
+[java/android 设计模式学习笔记（10）---建造者模式](Android建造者模式)  
+
+[android 建造者模式简单认识](https://www.cnblogs.com/xxss0903/p/5967651.html)  
+
+[Android建造者模式](http://blog.csdn.net/sw950729/article/details/53309752)  
+
+[android设计模式（1）建造者模式](https://jingyan.baidu.com/article/0eb457e533a9a803f0a9056f.html)  
+
+
+
+------------------
 
 ## 观察者模式
 
