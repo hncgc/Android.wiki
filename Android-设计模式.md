@@ -1,6 +1,12 @@
 Android 设计模式
 ===
 
+[Android的设计模式-设计模式的六大原则](https://www.jianshu.com/p/bf92927c9d22)  
+
+[一句话总结23种设计模式](https://www.jianshu.com/p/a3e844619ed2)  
+
+[java/android 设计模式学习笔记目录](http://blog.csdn.net/self_study/article/details/51234377)  
+
 [Java设计模式-目录](https://www.jianshu.com/p/abc97e7539d6)  
 
 [Java设计模式之01_Factory（工厂模式）](https://www.jianshu.com/p/6939416ecfa3)  
@@ -150,6 +156,23 @@ https://github.com/AweiLoveAndroid/HttpRequestProcessor
 [Java设计模式之原型模式与深浅拷贝](http://blog.csdn.net/wbwjx/article/details/52151581)  
 
 [原型模式的java实现例子](http://blog.csdn.net/pnjlc/article/details/52712901)  
+
+------------------
+
+## 享元模式/共享模式
+
+[Android设计模式之（23）----享元模式](https://www.jianshu.com/p/6fbb358cf728)  
+
+[Android中的享元模式](http://blog.csdn.net/hp910315/article/details/50810405)  
+
+[ Android设计模式之享元模式(Flyweight Pattern)](http://blog.csdn.net/happy_horse/article/details/51152232)  
+
+[Android设计模式系列--之享元模式](https://www.cnblogs.com/it-tomorrow/archive/2013/06/09/3128790.html)  
+
+[java/android 设计模式学习笔记（13）---享元模式](http://blog.csdn.net/self_study/article/details/51870660)  
+
+[Android的设计模式-享元模式](https://www.jianshu.com/p/1dc997737dd3?utm_source=oschina-app)  
+
 
 ------------------
 
