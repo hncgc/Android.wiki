@@ -69,7 +69,7 @@ https://github.com/AweiLoveAndroid/HttpRequestProcessor
 > 定义
 > 单例模式是一种常用的软件设计模式。在它的核心结构中只包含一个被称为单例的特殊类。通过单例模式可以保证系统中一个类只有一个实例 。
 
-[Android 设计模式之 单例模式](Android 设计模式之 单例模式)  
+[Android 设计模式之 单例模式](https://www.jianshu.com/p/93dfb78d292f)  
 
 [ANDROID设计模式之单例模式的五种实现方式](http://blog.csdn.net/joeleedreamer/article/details/71717379)  
 
