@@ -17,6 +17,20 @@ Android 多线程
 [Android开发：Handler异步通信机制全面解析（包含Looper、Message Queue）](https://www.jianshu.com/p/9fe944ee02f7)  
 
 
+同步锁synchronized 
+---
+
+[Android学习synchronized(一)](http://blog.sina.com.cn/s/blog_5f99444c01017wjp.html)  
+
+[java同步机制：synchronized](http://blog.csdn.net/cjjky/article/details/7353390)  
+
+[android synchronized 关键字用法](http://blog.csdn.net/w46434137/article/details/10221279)  
+
+[Android多线程-----同步锁](http://blog.csdn.net/a992036795/article/details/51372272)  
+
+[Android中三种锁的用法]()  
+
+[Android进阶——多线程系列之wait、notify、sleep、join、yield、synchronized关键字、ReentrantLock锁](http://blog.csdn.net/qq_30379689/article/details/53863082)  
 
 
 
