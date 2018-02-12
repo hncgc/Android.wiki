@@ -28,6 +28,8 @@ Java设计模式之22_Command(命令模式()
 
 [设计模式java-design-patterns Demo 一个演示了所有已知设计模式的的Github项目](https://github.com/iluwatar/java-design-patterns)
 
+[从Android代码中来记忆23种设计模式](https://www.jianshu.com/p/1a9f571ad7c0)  
+
 ------------------
 
 Android 工厂模式
@@ -125,7 +127,29 @@ https://github.com/AweiLoveAndroid/HttpRequestProcessor
 
 [android设计模式（1）建造者模式](https://jingyan.baidu.com/article/0eb457e533a9a803f0a9056f.html)  
 
+------------------
 
+## 原型模式
+
+[Android中的原型模式](https://www.jianshu.com/p/8388ebb363ba)  
+
+[Android开发中无处不在的设计模式——原型模式](http://blog.csdn.net/sbsujjbcy/article/details/49302717)  
+
+[Android 原型模式](http://blog.csdn.net/zhi184816/article/details/51318728)  
+
+[《Android源码设计模式》--原型模式](https://www.cnblogs.com/anni-qianqian/p/7760573.html)  
+
+[Android_原型模式_项目应用](http://blog.csdn.net/givemeacondom/article/details/50896635)  
+
+[Android编程设计模式之原型模式实例详解](http://www.jb51.net/article/131265.htm)  
+
+[Android 原型模式](https://www.2cto.com/kf/201605/505754.html)  
+
+[Java设计模式（五） 原型模式详解](http://blog.csdn.net/u013916933/article/details/51584913)  
+
+[Java设计模式之原型模式与深浅拷贝](http://blog.csdn.net/wbwjx/article/details/52151581)  
+
+[原型模式的java实现例子](http://blog.csdn.net/pnjlc/article/details/52712901)  
 
 ------------------
 
