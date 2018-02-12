@@ -62,9 +62,16 @@ https://github.com/AweiLoveAndroid/HttpRequestProcessor
 ### 抽象工厂模式
 
 
+## 观察者模式
 
+[Android观察者模式实例分析](http://www.apkbus.com/thread-593696-1-1.html)  
 
+[Android观察者模式的理解](https://www.jianshu.com/p/bd833ba613fb)  
 
+[Android之观察者模式](https://www.jianshu.com/p/0cc67847ff96)  
 
+[android实现观察者模式的几种方法](http://blog.csdn.net/dsc114/article/details/52104688)  
+
+[《Android APP一定有的东西》之架构篇：观察者模式](https://www.jianshu.com/p/6953fca332cf)  
 
 
