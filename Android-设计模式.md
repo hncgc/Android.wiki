@@ -61,6 +61,44 @@ https://github.com/AweiLoveAndroid/HttpRequestProcessor
 
 ### 抽象工厂模式
 
+## 单例模式
+
+[Android设计模式之单例模式](https://www.cnblogs.com/zhangqie/p/6408388.html)  
+```
+定义
+单例模式是一种常用的软件设计模式。在它的核心结构中只包含一个被称为单例的特殊类。通过单例模式可以保证系统中一个类只有一个实例 。
+```
+
+[Android 设计模式之 单例模式](Android 设计模式之 单例模式)  
+
+[ANDROID设计模式之单例模式的五种实现方式](http://blog.csdn.net/joeleedreamer/article/details/71717379)  
+> 般单例模式包含了5种写法，分别是饿汉、懒汉、双重校验锁、静态内部类和枚举
+
+[结合Android看看单例模式怎么写](https://www.jianshu.com/p/9f28b62bc206)  
+
+[Android 常用设计模式(二) -- 单例模式(详解)](http://blog.csdn.net/u011418943/article/details/60139644)  
+```
+常用的场景为 数据库的访问，文件流的访问以及网络连接池的访问等等，在这些场景中，我们都希望实例只有一个，除了减少内存开销之外，也防止防止多进程修改文件错乱和数据库锁住的问题。 
+```
+
+[Android设计模式之单例模式的七种写法](http://blog.csdn.net/happy_horse/article/details/51164262)  
+
+[Android设计模式（一）-单例模式](http://blog.csdn.net/qq_25806863/article/details/66236371)  
+```
+使用场景
+
+需要确保一个类只有一个实例的场景，避免产生多个对象小号过多的资源，或者是这个类只应该有一个实例。比如创建一个对象要消耗的资源过多,或者要访问IO和数据库等资源. 
+配置文件,工具类,线程池,缓存,日志对象等。
+优点：
+•由于单例模式在内存中只有一个实例，减少了内存开支，特别是一个对象需要频繁创建，或者创建或销毁时性能无法优化，单例模式的优势就很明显了。
+•由于只生成一个实例，减少了系统性能开销。
+•可以避免对资源的多重占用，如文件操作等。
+•单例模式可以设置为全局的访问点，优化和共享资源访问。
+
+缺点
+•单例模式一般没有接口，拓展很困难，基本都要修改源代码。
+•在Android中，如果单例模式持有Activity的Context，容易产生内存泄漏。所以尽量用ApplicationContext。
+```
 
 ## 观察者模式
 
@@ -77,6 +115,7 @@ https://github.com/AweiLoveAndroid/HttpRequestProcessor
 [Android设计模式---观察者模式小demo（一）](https://www.cnblogs.com/wjtaigwh/p/5956753.html)  
 
 [Android设计模式之观察者模式初体验](http://blog.sina.com.cn/s/blog_15c93232b0102w7iy.html)  
+
 
 
 
