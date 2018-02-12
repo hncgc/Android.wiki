@@ -74,4 +74,9 @@ https://github.com/AweiLoveAndroid/HttpRequestProcessor
 
 [《Android APP一定有的东西》之架构篇：观察者模式](https://www.jianshu.com/p/6953fca332cf)  
 
+[Android设计模式---观察者模式小demo（一）](https://www.cnblogs.com/wjtaigwh/p/5956753.html)  
+
+[Android设计模式之观察者模式初体验](http://blog.sina.com.cn/s/blog_15c93232b0102w7iy.html)  
+
+
 
