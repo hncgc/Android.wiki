@@ -3,6 +3,8 @@ Retrofit 2.0
 
 [很详细的 Retrofit 2.0 使用教程](http://www.apkbus.com/blog-822717-76639.html)  
 
+[Android：手把手带你 深入读懂 Retrofit 2.0 源码](https://www.jianshu.com/p/0c055ad46b6c)  
+
 [Retrofit 2.0 超能实践（一），okHttp完美支持Https传输](http://blog.csdn.net/sk719887916/article/details/51597816)  
 
 [Retrofit2.0 ，OkHttp3完美同步持久Cookie实现免登录(二)](http://blog.csdn.net/sk719887916/article/details/51700659)  
