@@ -2,6 +2,13 @@ Android 库及开发工具类
 ---
 [开发者不可错过的开源工具 —— Android 篇](https://my.oschina.net/editorial-story/blog/1581616?nocache=1519785675506)  
 
+[微信开源的 Android 热修复框架 Tinker](https://www.oschina.net/p/tinker)  
+https://github.com/Tencent/tinker  
+https://github.com/Tencent/tinker/wiki  
+
+[Android 图片加载和缓存库 Glide](https://www.oschina.net/p/glide)  
+https://github.com/bumptech/glide  
+
 [Android 流行框架查速表](http://www.ctolib.com/cheatsheets-Android-ch.html)  
 
 [史上最完整的Android开发工具集合](http://www.apkbus.com/thread-252748-1-1.html)  
@@ -16,6 +23,9 @@ Android开发人员不得不收集的代码(持续更新中)
 工具库AndroidUtilCode](https://github.com/Blankj/AndroidUtilCode)  
 [utilcode](https://github.com/Blankj/AndroidUtilCode/blob/master/utilcode/README-CN.md)  
 [subutil](https://github.com/Blankj/AndroidUtilCode/blob/master/subutil/README-CN.md)  
+
+[强大易用的安卓工具类库 AndroidUtilCode](https://www.oschina.net/p/androidutilcode)  
+
 
 CommonUtilLibrary
 [快速开发工具类收集，史上最全的开发工具类](https://github.com/AbrahamCaiJin/CommonUtilLibrary)
