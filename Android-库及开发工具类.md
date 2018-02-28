@@ -32,14 +32,13 @@ https://github.com/rubensousa/ViewPagerCards
 [Android开发人员不得不收集的代码(持续更新中)](https://www.jianshu.com/p/72494773aace)  
 [ndroid工具类](http://www.apkbus.com/blog-901770-76998.html)  
  
-[开发人员不得不用的工具这里几乎都已经总结，在这里面很好的一个库  
-Android开发人员不得不收集的代码(持续更新中)  
+[开发人员不得不用的工具这里几乎都已经总结，在这里面很好的一个库 Android开发人员不得不收集的代码(持续更新中)  
 工具库AndroidUtilCode](https://github.com/Blankj/AndroidUtilCode)  
 [utilcode](https://github.com/Blankj/AndroidUtilCode/blob/master/utilcode/README-CN.md)  
 [subutil](https://github.com/Blankj/AndroidUtilCode/blob/master/subutil/README-CN.md)  
 
 [强大易用的安卓工具类库 AndroidUtilCode](https://www.oschina.net/p/androidutilcode)  
-
+https://github.com/Blankj/AndroidUtilCode  
 
 CommonUtilLibrary
 [快速开发工具类收集，史上最全的开发工具类](https://github.com/AbrahamCaiJin/CommonUtilLibrary)
