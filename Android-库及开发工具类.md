@@ -9,6 +9,20 @@ https://github.com/Tencent/tinker/wiki
 [Android 图片加载和缓存库 Glide](https://www.oschina.net/p/glide)  
 https://github.com/bumptech/glide  
 
+[Android 排版库 FlexboxLayout](https://www.oschina.net/p/flexboxlayout)  
+https://github.com/google/flexbox-layout  
+
+[Facebook 开源图形库 KeyFrames](https://github.com/facebookincubator/Keyframes)  
+
+[Android 切换效果实现 InfiniteCycleViewPager](https://github.com/Devlight/InfiniteCycleViewPager)  
+
+[基于 RecyclerView 实现的 Android 库 Epoxy](https://www.oschina.net/p/epoxy)  
+
+[卡片式 ViewPager ViewPagerCards](https://www.oschina.net/p/viewpager-cards)  
+https://github.com/rubensousa/ViewPagerCards  
+
+[Android 开源音频播放器 StylishMusicPlayer](https://github.com/ryanhoo/StylishMusicPlayer)  
+
 [Android 流行框架查速表](http://www.ctolib.com/cheatsheets-Android-ch.html)  
 
 [史上最完整的Android开发工具集合](http://www.apkbus.com/thread-252748-1-1.html)  
