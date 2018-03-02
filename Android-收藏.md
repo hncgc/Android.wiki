@@ -39,6 +39,7 @@ https://gitee.com/
 
 Android优秀博客
 ---
+- [Jack-Chan博客](http://blog.csdn.net/axi295309066)  
 - [郭霖的专栏 - CSDN博客](http://blog.csdn.net/guolin_blog)  
 - [鸿洋](http://blog.csdn.net/lmj623565791)  
 - [Trinea](http://www.trinea.cn/)  
