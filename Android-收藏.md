@@ -1,5 +1,13 @@
 Android 收藏
 ---
+[各类PDF书下载地址](http://blog.csdn.net/jiongyi1/article/list)  
+
+[Head First Java.第二版.中文完整高清版.pdf](http://download.csdn.net/download/u010963246/9649485)  
+
+[Android开发权威指南 第二版.pdf 免费下载](http://blog.csdn.net/jiongyi1/article/details/79348130)  
+
+[Android编程权威指南(第3版).pdf(中文高清版)及源码](http://download.csdn.net/download/towangjindian/10113191)  
+
 [Googlesamples源码网站](https://github.com/googlesamples)  
 Android系统每次推出一些新特性，Google都会写一些Demo放在Github上，对于想要了解新特性怎么玩的同学，肯定不能错过它。  
 
