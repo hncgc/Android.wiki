@@ -68,6 +68,8 @@ interface IMyAidlInterface {
 
 [Android中的Service：Binder，Messenger，AIDL（2）](http://blog.csdn.net/luoyanglizi/article/details/51594016)  
 
+[Android AIDL -通过一个比较完整的Demo快速运用](http://blog.csdn.net/Singleton1900/article/details/8434643)  
+
 ---
 
 runOnUiThread()
