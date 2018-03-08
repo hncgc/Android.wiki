@@ -1,5 +1,32 @@
 Android 优化
+===
+
+Android App优化系列
 ---
+
+[1.背景:Android App优化, 要怎么做?](https://www.jianshu.com/p/f7006ab64da7)  
+
+[2.Android App优化之性能分析工具](https://www.jianshu.com/p/da2a4bfcba68)  
+
+[3.Android App优化之提升你的App启动速度之理论基础](https://www.jianshu.com/p/98c1656a357a)  
+
+[4.Android App优化之提升你的App启动速度之实例挑战](https://www.jianshu.com/p/4f10c9a10ac9)  
+
+[5.Android App优化之Layout怎么摆](https://www.jianshu.com/p/4943dae4c333)  
+
+[6.Android App优化之ANR详解](https://www.jianshu.com/p/6d855e984b99)  
+
+[7.Android App优化之消除卡顿](https://www.jianshu.com/p/1fb065c806e6)  
+
+[8.Android App优化之内存优化](https://www.jianshu.com/p/48475df838d9)  
+
+[9.Android App优化之持久电量](https://www.jianshu.com/p/c55ef05c0047)  
+
+[10.Android App优化之如何高效网络请求](https://www.jianshu.com/p/d4c2c62ffc35)  
+
+---
+
+
 [小细节，大用途，35 个 Java 代码性能优化总结！](https://segmentfault.com/p/1210000008638186/read)  
 
 [Android的性能优化](http://www.jianshu.com/p/be05874965d4)  
