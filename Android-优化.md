@@ -24,6 +24,8 @@ Android App优化系列
 
 [10.Android App优化之如何高效网络请求](https://www.jianshu.com/p/d4c2c62ffc35)  
 
+[App性能优化系列结语篇](http://blog.lmj.wiki/2016/11/06/app-opti/app_opt_summary/)  
+
 ---
 
 
