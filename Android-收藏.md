@@ -1,5 +1,9 @@
 Android 收藏
 ---
+
+[Android 6.0 内核源码](http://androidxref.com/6.0.1_r10/xref/)  
+
+
 [各类PDF书下载地址](http://blog.csdn.net/jiongyi1/article/list)  
 
 [Head First Java.第二版.中文完整高清版.pdf](http://download.csdn.net/download/u010963246/9649485)  
