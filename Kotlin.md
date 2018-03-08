@@ -57,3 +57,9 @@ Kotlin-github地址: https://github.com/JetBrains/kotlin
 
 [Kotlin API](https://kotlinlang.org/api/latest/jvm/stdlib/index.html)   
 [Kotlin中文文档](https://www.gitbook.com/book/canglangwenyue/kotlin-/details)   
+
+
+[Android KTX简介](http://www.apkbus.com/blog-866962-77173.html)  
+
+
+
