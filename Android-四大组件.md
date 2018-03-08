@@ -56,12 +56,12 @@ Android跨进程通信IPC
 [•8、Android跨进程通信IPC之8——Binder驱动](https://www.jianshu.com/p/2efc0971c3e0)  
 [•9、Android跨进程通信IPC之9——Binder之Framework层C++篇1](https://www.jianshu.com/p/b72c67e09653)  
 [•9、Android跨进程通信IPC之9——Binder之Framework层C++篇2](https://www.jianshu.com/p/c8580977f132)  
-[•10、Android跨进程通信IPC之10——Binder之Framework层Java篇(https://www.jianshu.com/p/e360b00d0d29)  
-[•11、Android跨进程通信IPC之11——AIDL]((https://www.jianshu.com/p/375e3873b1f4)  
+[•10、Android跨进程通信IPC之10——Binder之Framework层Java篇](https://www.jianshu.com/p/e360b00d0d29)  
+[•11、Android跨进程通信IPC之11——AIDL](https://www.jianshu.com/p/375e3873b1f4)  
 [•12、Android跨进程通信IPC之12——Binder补充](https://www.jianshu.com/p/e360b00d0d29)  
 [•13、Android跨进程通信IPC之13——Binder总结](https://www.jianshu.com/p/485233919c15)  
 [•14、Android跨进程通信IPC之14——其他IPC方式](https://www.jianshu.com/p/485233919c15)  
-[•15、Android跨进程通信IPC之15——感谢(https://www.jianshu.com/p/1136e8fed186)  
+[•15、Android跨进程通信IPC之15——感谢](https://www.jianshu.com/p/1136e8fed186)  
 
 AIDL（Android接口定义语言）
 ---
