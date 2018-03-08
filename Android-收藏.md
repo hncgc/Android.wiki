@@ -62,9 +62,9 @@ Android优秀博客
 Github：https://github.com/Carson-Ho
 - [ruijun's blog](http://blog.liangruijun.com/)  
 - [anly_jun](http://blog.lmj.wiki/)  
-> https://github.com/mingjunli
-> http://blog.lmj.wiki/
-> https://www.jianshu.com/u/bc1dacc65fae
+> https://github.com/mingjunli  
+> http://blog.lmj.wiki/  
+> https://www.jianshu.com/u/bc1dacc65fae  
 
 开源库
 ---
