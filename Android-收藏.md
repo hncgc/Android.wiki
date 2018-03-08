@@ -142,3 +142,19 @@ http://www.apkbus.com/myspaceblog-847095.html
 [一个多年安卓开发者的一些感悟与忠告](http://www.apkbus.com/blog-847095-72728.html)  
 
 [七本一下午就能读完的经典小说](https://www.jianshu.com/p/9d716371de0d)  
+
+Android 面试
+---
+
+Android2017-2018最新面试题（3-5年经验个人面试经历）
+http://blog.csdn.net/huangqili1314/article/details/72792682
+
+Android(2017-2018)BAT面试题整理（java篇，含答案）： 
+http://blog.csdn.net/huangqili1314/article/details/79448187 
+
+2018年Android面试题全解   
+http://blog.csdn.net/angel_w/article/details/79259115
+
+2018Android面试题和答案
+http://blog.csdn.net/wds1181977/article/details/79412605
+
