@@ -32,3 +32,10 @@ http://bbs.csdn.net/topics/390790742
 
 安卓居然比苹果更费流量?轻松几招教你如何节省流量
 http://www.360doc.com/content/16/0404/22/11613470_547885459.shtml
+
+ANR(Application Not Responding)
+---
+
+[ANR](https://baike.baidu.com/item/ANR/1585630?fr=aladdin)  
+
+[Android App优化之ANR详解](https://www.jianshu.com/p/6d855e984b99)  
