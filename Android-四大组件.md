@@ -43,6 +43,12 @@ https://github.com/Carson-Ho/Demo_Service/tree/719e3b9ffd5017c334cdfdaf45b6a7277
 AIDL（Android接口定义语言）
 ---
 
+> 用于两个APP间通讯  
+
+[Android中AIDL的使用详解](https://www.jianshu.com/p/d1fac6ccee98)  
+
+[Android中AIDL的工作原理](https://www.jianshu.com/p/e0c583ea9289)  
+
 [Android 中AIDL的使用与理解](http://blog.csdn.net/u011974987/article/details/51243539)  
 
 [Android：学习AIDL，这一篇文章就够了(上)](http://blog.csdn.net/luoyanglizi/article/details/51980630)  
