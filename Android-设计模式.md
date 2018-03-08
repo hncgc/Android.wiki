@@ -1,6 +1,8 @@
 Android 设计模式
 ===
 
+[设计模式系列文章目录](http://blog.lmj.wiki/categories/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/)  
+
 [Android的设计模式-设计模式的六大原则](https://www.jianshu.com/p/bf92927c9d22)  
 
 [一句话总结23种设计模式](https://www.jianshu.com/p/a3e844619ed2)  
