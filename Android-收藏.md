@@ -61,6 +61,10 @@ Android优秀博客
 - [Carson_Ho的安卓开发笔记](https://www.jianshu.com/u/383970bef0a0)  
 Github：https://github.com/Carson-Ho
 - [ruijun's blog](http://blog.liangruijun.com/)  
+- [anly_jun](http://blog.lmj.wiki/)  
+> https://github.com/mingjunli
+> http://blog.lmj.wiki/
+> https://www.jianshu.com/u/bc1dacc65fae
 
 开源库
 ---
