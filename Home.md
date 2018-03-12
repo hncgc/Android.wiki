@@ -6,8 +6,6 @@
 
 [Android 源码](https://github.com/hncgc/Android/wiki/Android-%E6%BA%90%E7%A0%81)  
 
-[Android 收藏](https://github.com/hncgc/Android/wiki/Android-%E6%94%B6%E8%97%8F)  
-
 [Android 键盘](https://github.com/hncgc/Android/wiki/Android-%E9%94%AE%E7%9B%98)  
 
 [Git教程](https://github.com/hncgc/pccbAndroidApp/wiki/Git%E6%95%99%E7%A8%8B)
