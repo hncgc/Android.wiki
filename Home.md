@@ -1,4 +1,3 @@
-[常用网址](https://github.com/hncgc/Android/wiki/%E5%B8%B8%E7%94%A8%E7%BD%91%E5%9D%80)  
 
 [Android 官方文档](https://github.com/hncgc/Android/wiki/Android-%E5%AE%98%E6%96%B9%E6%96%87%E6%A1%A3)  
 
