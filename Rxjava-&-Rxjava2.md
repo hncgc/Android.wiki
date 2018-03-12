@@ -107,6 +107,9 @@ compile 'com.jakewharton.retrofit:retrofit2-rxjava2-adapter:1.0.0'
 
 RxJava
 ------
+
+[深入浅出RxJava就这一篇就够了](http://blog.csdn.net/caihongdao123/article/details/51897793)  
+
 [给 Android 开发者的 RxJava 详解](http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2015/1012/3572.html)  
 
 http://blog.csdn.net/lzyzsd?viewmode=contents
