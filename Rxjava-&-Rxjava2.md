@@ -118,32 +118,7 @@ compile 'com.jakewharton.retrofit:retrofit2-rxjava2-adapter:1.0.0'
 
 RxJava
 ------
-[我所理解的RxJava——上手其实很简单（一）](http://www.jianshu.com/p/5e93c9101dc5)  
 
-[RxJava 创建操作符 timer与interval](http://blog.csdn.net/axuanqq/article/details/50687490)  
-
-[王学岗RxJava(十二)————————interval，timer，取消Observable](http://blog.csdn.net/qczg_wxg/article/details/53131146)  
-
-V - Layout：淘宝、天猫都在用的Android UI框架 完全解析
-https://juejin.im/post/5a0107816fb9a0452b48a205
-https://github.com/alibaba/vlayout
-
-Android Tangram模型：连淘宝、天猫都在用的UI框架模型你一定要懂
-http://www.jianshu.com/p/b339c2d2d500
-
-
-RxJava/RxAndroid 使用实例实践
-http://www.jianshu.com/p/031745744bfa
-
-[Learning RxJava(RxJava详解)](https://github.com/xinghongfei/Hello-RxJava)  
-https://github.com/xinghongfei/Hello-RxJava  
-[给 Android 开发者的 RxJava 详解](http://gank.io/post/560e15be2dca930e00da1083)  
-在正文开始之前的最后，放上 GitHub 链接和引入依赖的 gradle 代码： Github： 
-https://github.com/ReactiveX/RxJava 
-https://github.com/ReactiveX/RxAndroid 
-引入依赖： 
-compile 'io.reactivex:rxjava:1.0.14' 
-compile 'io.reactivex:rxandroid:1.0.1' 
 
 http://blog.csdn.net/lzyzsd?viewmode=contents
 
@@ -172,3 +147,30 @@ https://github.com/ReactiveX/RxJava
 https://github.com/ReactiveX
 https://github.com/ReactiveX/RxAndroid
 
+
+[我所理解的RxJava——上手其实很简单（一）](http://www.jianshu.com/p/5e93c9101dc5)  
+
+[RxJava 创建操作符 timer与interval](http://blog.csdn.net/axuanqq/article/details/50687490)  
+
+[王学岗RxJava(十二)————————interval，timer，取消Observable](http://blog.csdn.net/qczg_wxg/article/details/53131146)  
+
+V - Layout：淘宝、天猫都在用的Android UI框架 完全解析
+https://juejin.im/post/5a0107816fb9a0452b48a205
+https://github.com/alibaba/vlayout
+
+Android Tangram模型：连淘宝、天猫都在用的UI框架模型你一定要懂
+http://www.jianshu.com/p/b339c2d2d500
+
+
+RxJava/RxAndroid 使用实例实践
+http://www.jianshu.com/p/031745744bfa
+
+[Learning RxJava(RxJava详解)](https://github.com/xinghongfei/Hello-RxJava)  
+https://github.com/xinghongfei/Hello-RxJava  
+[给 Android 开发者的 RxJava 详解](http://gank.io/post/560e15be2dca930e00da1083)  
+在正文开始之前的最后，放上 GitHub 链接和引入依赖的 gradle 代码： Github： 
+https://github.com/ReactiveX/RxJava 
+https://github.com/ReactiveX/RxAndroid 
+引入依赖： 
+compile 'io.reactivex:rxjava:1.0.14' 
+compile 'io.reactivex:rxandroid:1.0.1' 
