@@ -1,6 +1,4 @@
 
-[Android 官方文档](https://github.com/hncgc/Android/wiki/Android-%E5%AE%98%E6%96%B9%E6%96%87%E6%A1%A3)  
-
 [Android 源码](https://github.com/hncgc/Android/wiki/Android-%E6%BA%90%E7%A0%81)  
 
 [Android 键盘](https://github.com/hncgc/Android/wiki/Android-%E9%94%AE%E7%9B%98)  
