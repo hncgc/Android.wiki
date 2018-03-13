@@ -23,8 +23,6 @@
 
 [Android 网络编程](https://github.com/hncgc/Android/wiki/Android-%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B)  
 
-[Rxjava & Rxjava2](https://github.com/hncgc/pccbAndroidApp/wiki/Rxjava-&-Rxjava2)  
-
 [Rxandroid](https://github.com/hncgc/pccbAndroidApp/wiki/Rxandroid)  
 
 [Retrofit-2.0](https://github.com/hncgc/pccbAndroidApp/wiki/Retrofit-2.0)  
