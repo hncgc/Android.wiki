@@ -17,8 +17,6 @@
 
 [JUnit教程](https://github.com/hncgc/pccbAndroidApp/wiki/JUnit%E6%95%99%E7%A8%8B)  
 
-[Kotlin](https://github.com/hncgc/pccbAndroidApp/wiki/Kotlin)  
-
 [老罗Android](https://github.com/hncgc/pccbAndroidApp/wiki/%E8%80%81%E7%BD%97Android)  
 
 [Android 网络编程](https://github.com/hncgc/Android/wiki/Android-%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B)  
@@ -29,7 +27,7 @@
 
 [Dagger2](https://github.com/hncgc/pccbAndroidApp/wiki/Dagger2)  
 
-[RxJava-RxAndroid-RxBus-Retrofit2-OkHttp3-Dagger2](https://github.com/hncgc/pccbAndroidApp/wiki/RxJava-RxAndroid-RxBus-Retrofit2-OkHttp3-Dagger2)  
+[Retrofit2-OkHttp3-Dagger2](https://github.com/hncgc/pccbAndroidApp/wiki/RxJava-RxAndroid-RxBus-Retrofit2-OkHttp3-Dagger2)  
 
 [MVP专题](https://github.com/hncgc/pccbAndroidApp/wiki/MVP%E4%B8%93%E9%A2%98)  
 
