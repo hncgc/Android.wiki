@@ -27,12 +27,20 @@ Android 设计模式
 [Java设计模式之14_ChainOfResponsibility(责任链模式)](https://www.jianshu.com/p/d3c84290e424)  
 [Java设计模式之15_Memento(备忘录模式)](https://www.jianshu.com/p/dc6c145c0106)  
 [Java设计模式之16_Mediator(中介模式)](https://www.jianshu.com/p/c45ebc41e50d)  
-Java设计模式之17_Interpreter(解释器模式)()  
-Java设计模式之18_Strategy(策略模式)()  
-Java设计模式之19_State(状态模式)()  
-Java设计模式之20_Observer(观察者模式)()  
-Java设计模式之21_Visitor(访问者模式)()  
-Java设计模式之22_Command(命令模式()  
+Java设计模式之17_Interpreter(解释器模式)(https://www.jianshu.com/p/abc97e7539d6#)  
+Java设计模式之18_Strategy(策略模式)(https://www.jianshu.com/p/abc97e7539d6#)  
+Java设计模式之19_State(状态模式)(https://www.jianshu.com/p/abc97e7539d6#)  
+Java设计模式之20_Observer(观察者模式)(https://www.jianshu.com/p/abc97e7539d6#)  
+Java设计模式之21_Visitor(访问者模式)(https://www.jianshu.com/p/abc97e7539d6#)  
+Java设计模式之22_Command(命令模式(https://www.jianshu.com/p/abc97e7539d6#)  
+
+[设计模式汇总](https://www.jianshu.com/p/f7f9553ba2ba)  
+
+[史上最全设计模式导学目录（完整版）]http://blog.csdn.net/lovelion/article/details/17517213)  
+
+[设计模式 | 菜鸟教程](http://www.runoob.com/design-pattern/design-pattern-tutorial.html)  
+
+[图说设计模式](http://design-patterns.readthedocs.io/zh_CN/latest/index.html)  
 
 [设计模式java-design-patterns Demo 一个演示了所有已知设计模式的的Github项目](https://github.com/iluwatar/java-design-patterns)
 
