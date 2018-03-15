@@ -36,7 +36,7 @@ Android 设计模式
 
 [设计模式汇总](https://www.jianshu.com/p/f7f9553ba2ba)  
 
-[史上最全设计模式导学目录（完整版）]http://blog.csdn.net/lovelion/article/details/17517213)  
+[史上最全设计模式导学目录（完整版）](http://blog.csdn.net/lovelion/article/details/17517213)  
 
 [设计模式 | 菜鸟教程](http://www.runoob.com/design-pattern/design-pattern-tutorial.html)  
 
