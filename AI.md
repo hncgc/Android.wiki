@@ -28,5 +28,17 @@ AI 人工智能 GitHub
 
 [人工智能。本来是YRSSF的附属项目，结果越玩越大，现在连逻辑思维都有了](https://github.com/Erblocker/atulocher)  
 
+[人工智能领域研究资料](https://github.com/ThassarianJohn/AI)  
+
+[深度学习 人工智能助手 自动微信跳一跳](https://github.com/lyffly/AI_for_Wechat_tiaoyitiao)  
+
+[斗地主人工智能的Python实现方案](https://github.com/zhozhou/DouDizhuAI)  
+
+[人工智能](https://github.com/talengu/AI)  
+
+[人工智能](zyxcambridge/AI)  
+
+
+
 
 
