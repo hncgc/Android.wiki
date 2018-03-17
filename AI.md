@@ -1,9 +1,7 @@
 AI 人工智能 （Artificial Intelligence） 
 ===
 
-[人工智能--计算机科学的一个分支](https://baike.baidu.com/item/%E4%BA%BA%E5%B7%A5%E6%99%BA
-
-%E8%83%BD/9180?fr=aladdin)
+[人工智能--计算机科学的一个分支](https://baike.baidu.com/item/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/9180?fr=aladdin)
 
 [人工智能学习网](http://www.aihot.net/)  
 
@@ -14,9 +12,7 @@ AI 人工智能 （Artificial Intelligence）
 AI 人工智能 GitHub  
 ---
 
-[AI 人工智能 GitHub](https://github.com/search?utf8=%E2%9C%93&q=AI+%E4%BA%BA
-
-%E5%B7%A5%E6%99%BA%E8%83%BD&type=)  
+[AI 人工智能 GitHub](https://github.com/search?utf8=%E2%9C%93&q=AI+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD&type=)  
 
 [人工智能](https://github.com/szm2019/AI)  
 
