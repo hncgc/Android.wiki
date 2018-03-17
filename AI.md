@@ -20,19 +20,13 @@ AI 人工智能 GitHub
 
 [佳蓝PHP快速开发框架](https://github.com/onezcn/onezphp)  
 
-[像laravel,yii查询数据库一样优雅调用百度，face++，腾讯优图人工智能API]
+[像laravel,yii查询数据库一样优雅调用百度，face++，腾讯优图人工智能API](https://github.com/huanghe/ai)  
 
-(https://github.com/huanghe/ai)  
-
-[用python做计算机视觉，人工智能，机器学习，深度学习等]
-
-(https://github.com/DragonFive/python_cv_AI_ML)  
+[用python做计算机视觉，人工智能，机器学习，深度学习等](https://github.com/DragonFive/python_cv_AI_ML)  
 
 [人工智能聊天机器人](https://github.com/Qiware/aibot)  
 
-[人工智能。本来是YRSSF的附属项目，结果越玩越大，现在连逻辑思维都有了]
-
-(https://github.com/Erblocker/atulocher)  
+[人工智能。本来是YRSSF的附属项目，结果越玩越大，现在连逻辑思维都有了](https://github.com/Erblocker/atulocher)  
 
 
 
