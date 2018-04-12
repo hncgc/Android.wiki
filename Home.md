@@ -9,8 +9,6 @@
 
 [Android-Studio-3](https://github.com/hncgc/pccbAndroidApp/wiki/Android-Studio-3)
 
-[Glide](https://github.com/hncgc/pccbAndroidApp/wiki/Glide)
-
 [Gradle](https://github.com/hncgc/pccbAndroidApp/wiki/Gradle)  
 
 [Android 混淆](https://github.com/hncgc/Android/wiki/Android-%E6%B7%B7%E6%B7%86)  
