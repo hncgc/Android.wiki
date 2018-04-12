@@ -583,3 +583,6 @@ ANDROID 实现布局动态加载
 --------------------------
 [ANDROID 实现布局动态加载](http://www.cnblogs.com/Greenwood/archive/2011/03/02/1969340.html)  
 
+
+
+[我们为什么要使用RecyclerView](http://www.apkbus.com/blog-705730-61699.html)  
