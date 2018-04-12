@@ -17,8 +17,6 @@
 
 [老罗Android](https://github.com/hncgc/pccbAndroidApp/wiki/%E8%80%81%E7%BD%97Android)  
 
-[MVP专题](https://github.com/hncgc/pccbAndroidApp/wiki/MVP%E4%B8%93%E9%A2%98)  
-
 [MVP+Clean](https://github.com/hncgc/pccbAndroidApp/wiki/MVP-Clean)  
 
 [VPN镜像服务器资源](https://github.com/hncgc/pccbAndroidApp/wiki/VPN%E9%95%9C%E5%83%8F%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%B5%84%E6%BA%90)  
