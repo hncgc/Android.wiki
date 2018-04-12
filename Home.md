@@ -21,10 +21,6 @@
 
 [Android 网络编程](https://github.com/hncgc/Android/wiki/Android-%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B)  
 
-[Retrofit-2.0](https://github.com/hncgc/pccbAndroidApp/wiki/Retrofit-2.0)  
-
-[Retrofit2-OkHttp3-Dagger2](https://github.com/hncgc/pccbAndroidApp/wiki/RxJava-RxAndroid-RxBus-Retrofit2-OkHttp3-Dagger2)  
-
 [MVP专题](https://github.com/hncgc/pccbAndroidApp/wiki/MVP%E4%B8%93%E9%A2%98)  
 
 [MVP+Clean](https://github.com/hncgc/pccbAndroidApp/wiki/MVP-Clean)  
