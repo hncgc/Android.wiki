@@ -21,8 +21,6 @@
 
 [安卓专栏](https://github.com/hncgc/pccbAndroidApp/wiki/%E5%AE%89%E5%8D%93%E4%B8%93%E6%A0%8F)  
 
-[Android 指纹识别](https://github.com/hncgc/Android/wiki/Android-%E6%8C%87%E7%BA%B9%E8%AF%86%E5%88%AB)  
-
 [Android UI](https://github.com/hncgc/Android/wiki/Android-UI)  
 
 [Material Design](https://github.com/hncgc/pccbAndroidApp/wiki/Material-Design)  
