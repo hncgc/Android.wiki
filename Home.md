@@ -66,10 +66,6 @@
 [Android 签名](https://github.com/hncgc/Android/wiki/Android-%E7%AD%BE%E5%90%8D)  
 
 [Android 优化](https://github.com/hncgc/Android/wiki/Android-%E4%BC%98%E5%8C%96)  
-  
-[Android 消息处理机制](https://github.com/hncgc/Android/wiki/Android-%E6%B6%88%E6%81%AF%E5%A4%84%E7%90%86%E6%9C%BA%E5%88%B6)  
-
-[Android 多线程](https://github.com/hncgc/Android/wiki/Android-%E5%A4%9A%E7%BA%BF%E7%A8%8B)  
 
 [Android 消息推送](https://github.com/hncgc/Android/wiki/Android-%E6%B6%88%E6%81%AF%E6%8E%A8%E9%80%81)  
 
