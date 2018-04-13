@@ -1,5 +1,3 @@
-[Android 键盘](https://github.com/hncgc/Android/wiki/Android-%E9%94%AE%E7%9B%98)  
-
 [老罗Android](https://github.com/hncgc/pccbAndroidApp/wiki/%E8%80%81%E7%BD%97Android)  
 
 [VPN镜像服务器资源](https://github.com/hncgc/pccbAndroidApp/wiki/VPN%E9%95%9C%E5%83%8F%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%B5%84%E6%BA%90)  
