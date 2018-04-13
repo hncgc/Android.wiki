@@ -1,7 +1,5 @@
 [Android 键盘](https://github.com/hncgc/Android/wiki/Android-%E9%94%AE%E7%9B%98)  
 
-[Lambda](https://github.com/hncgc/Android/wiki/Lambda)  
-
 [Android-Studio-3](https://github.com/hncgc/pccbAndroidApp/wiki/Android-Studio-3)
 
 [Gradle](https://github.com/hncgc/pccbAndroidApp/wiki/Gradle)  
