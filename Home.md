@@ -4,8 +4,6 @@
 
 [Android UI](https://github.com/hncgc/Android/wiki/Android-UI)  
 
-[Material Design](https://github.com/hncgc/pccbAndroidApp/wiki/Material-Design)  
-
 [Fragment](https://github.com/hncgc/pccbAndroidApp/wiki/Fragment)
 
 [Android 动画](https://github.com/hncgc/pccbAndroidApp/wiki/Android-%E5%8A%A8%E7%94%BB)
