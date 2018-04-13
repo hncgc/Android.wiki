@@ -9,6 +9,10 @@ https://github.com/ctmwd/xmlCustomView
 
 [Android 自定义view 基本实现方式和自定义属性](http://blog.csdn.net/jjwwmlp456/article/details/38728519)  
 
+[Android 自定义view(二) 如何实现自定义组件](https://blog.csdn.net/jjwwmlp456/article/details/41076699)  
+
+["Android自定义控件"-Android面试必问"精华技能点"汇总](https://blog.csdn.net/nzfxx/article/details/51926998)  
+
 [简单易用的星级控件](http://www.apkbus.com/thread-268891-1-1.html)  
 
 [android一个可以上拉下滑的Ui效果源码](http://www.apkbus.com/thread-465680-1-1.html)  
