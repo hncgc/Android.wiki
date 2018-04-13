@@ -16,8 +16,6 @@
 
 [SSL HTTPS连接](https://github.com/hncgc/pccbAndroidApp/wiki/SSL-HTTPS%E8%BF%9E%E6%8E%A5)  
 
-[Android 权限管理](https://github.com/hncgc/pccbAndroidApp/wiki/%E6%9D%83%E9%99%90%E7%AE%A1%E7%90%86)
-
 [Android 热修复](https://github.com/hncgc/pccbAndroidApp/wiki/Android-%E7%83%AD%E4%BF%AE%E5%A4%8D)
 
 [Android 消息推送](https://github.com/hncgc/Android/wiki/Android-%E6%B6%88%E6%81%AF%E6%8E%A8%E9%80%81)  
