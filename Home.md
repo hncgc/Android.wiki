@@ -6,10 +6,6 @@
 
 [Fragment](https://github.com/hncgc/pccbAndroidApp/wiki/Fragment)
 
-[Android 动画](https://github.com/hncgc/pccbAndroidApp/wiki/Android-%E5%8A%A8%E7%94%BB)
-
-[矢量图 & 动画](https://github.com/hncgc/pccbAndroidApp/wiki/%E7%9F%A2%E9%87%8F%E5%9B%BE-&-%E5%8A%A8%E7%94%BB)
-
 [Android-vector](https://github.com/hncgc/pccbAndroidApp/wiki/Android-vector)  
 
 [Android WebView](https://github.com/hncgc/pccbAndroidApp/wiki/WebView)  
