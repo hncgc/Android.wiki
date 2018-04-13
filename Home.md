@@ -14,8 +14,6 @@
 
 [VPN镜像服务器资源](https://github.com/hncgc/pccbAndroidApp/wiki/VPN%E9%95%9C%E5%83%8F%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%B5%84%E6%BA%90)  
 
-[安卓专栏](https://github.com/hncgc/pccbAndroidApp/wiki/%E5%AE%89%E5%8D%93%E4%B8%93%E6%A0%8F)  
-
 [Android UI](https://github.com/hncgc/Android/wiki/Android-UI)  
 
 [Material Design](https://github.com/hncgc/pccbAndroidApp/wiki/Material-Design)  
