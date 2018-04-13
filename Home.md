@@ -6,10 +6,6 @@
 
 [Fragment](https://github.com/hncgc/pccbAndroidApp/wiki/Fragment)
 
-[Android-vector](https://github.com/hncgc/pccbAndroidApp/wiki/Android-vector)  
-
-[Android WebView](https://github.com/hncgc/pccbAndroidApp/wiki/WebView)  
-
 [百度地图开发资源](https://github.com/hncgc/pccbAndroidApp/wiki/%E7%99%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE%E5%BC%80%E5%8F%91%E8%B5%84%E6%BA%90)  
 
 [Android-Image](https://github.com/hncgc/pccbAndroidApp/wiki/Android-Image)
