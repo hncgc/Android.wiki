@@ -24,8 +24,6 @@
 
 [Android-vector](https://github.com/hncgc/pccbAndroidApp/wiki/Android-vector)  
 
-[Android 控件与自定义控件](https://github.com/hncgc/Android/wiki/Android-%E6%8E%A7%E4%BB%B6%E4%B8%8E%E8%87%AA%E5%AE%9A%E4%B9%89%E6%8E%A7%E4%BB%B6)  
-
 [Android WebView](https://github.com/hncgc/pccbAndroidApp/wiki/WebView)  
 
 [百度地图开发资源](https://github.com/hncgc/pccbAndroidApp/wiki/%E7%99%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE%E5%BC%80%E5%8F%91%E8%B5%84%E6%BA%90)  
